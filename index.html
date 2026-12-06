@@ -32,6 +32,8 @@ tr.thai td{background:rgba(255,211,61,.06)}tr.thai td:first-child{border-left:3p
 .g{color:var(--mute);font-size:13px}.src{font-size:12px;color:var(--mute)}
 .spark{display:flex;align-items:flex-end;gap:2px;height:40px;margin-top:6px}.spark i{flex:1;background:var(--acc);opacity:.7;min-height:2px;border-radius:1px}
 footer{margin-top:28px;color:var(--mute);font-size:13px;text-align:center}
+.disc{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin-top:28px;color:var(--mute);font-size:13.5px}
+.disc h2{color:var(--text);font-size:16px;margin:0 0 8px}.disc li{margin:4px 0}
 .more{display:block;margin:12px auto;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px 16px;cursor:pointer}
 </style>
 </head>
@@ -42,7 +44,7 @@ footer{margin-top:28px;color:var(--mute);font-size:13px;text-align:center}
   <a class="bmc" href="https://buymeacoffee.com/srayuth" target="_blank" rel="noopener">☕ Buy me a coffee</a>
 </header>
 
-<div class="note">⚠️ These are <b>claims published by criminal groups</b>, not verified facts. We deliberately do not link to leak sites or forums and never host stolen data — only who was named, by whom, and when, so organisations can respond and the public is informed.</div>
+<div class="note">⚠️ These are <b>claims published by criminal groups</b>, not verified facts (<a href="#disclaimer">disclaimer</a>). We deliberately do not link to leak sites or forums and never host stolen data — only who was named, by whom, and when, so organisations can respond and the public is informed.</div>
 
 <div class="cards" id="cards"></div>
 
@@ -54,10 +56,29 @@ footer{margin-top:28px;color:var(--mute);font-size:13px;text-align:center}
   <label><input type="checkbox" id="thai" style="min-width:0;flex:0"> 🇹🇭 Thailand only</label>
 </div>
 <table>
-  <thead><tr><th>Victim</th><th>Group</th><th>Claimed</th><th>First seen here</th><th>Source</th></tr></thead>
+  <thead><tr><th>Organisation named</th><th>Group (claimant)</th><th>Claimed on</th><th>Confirmed by</th><th>First seen here</th></tr></thead>
   <tbody id="rows"><tr><td colspan="5">Loading…</td></tr></tbody>
 </table>
 <button class="more" id="more" hidden>Show more</button>
+
+<section class="disc" id="disclaimer">
+  <h2>Disclaimer</h2>
+  <ul>
+    <li><b>Claims, not facts.</b> Every entry is an allegation published by a criminal group and reported by public trackers. Inclusion does <b>not</b> mean an organisation was breached, that data is genuine, or that the organisation did anything wrong. Groups regularly exaggerate, recycle old data or name the wrong organisation.</li>
+    <li><b>No stolen data.</b> This site does not host, link to, sell or help obtain leaked data, and does not link to criminal leak sites or forums. Only the organisation name, the claimant, the date and the public tracker are shown.</li>
+    <li><b>Purpose.</b> Public-interest awareness and early warning, so affected organisations and the public can respond. Nothing here is security, legal or investment advice.</li>
+    <li><b>Accuracy.</b> Data is collected automatically from third-party sources and may be incomplete, late or wrong. It is provided “as is” without warranty of any kind. Verify with the organisation concerned or official sources before acting.</li>
+    <li><b>Corrections &amp; removal.</b> If you represent a listed organisation and the claim is false, resolved, or should be updated, <a href="https://github.com/srayuth089/leak-watch/issues/new">open an issue</a> and it will be reviewed promptly.</li>
+    <li><b>No affiliation.</b> Not affiliated with any group, tracker or organisation listed. Trademarks belong to their owners.</li>
+  </ul>
+  <h2>ข้อจำกัดความรับผิดชอบ</h2>
+  <ul>
+    <li>ข้อมูลทั้งหมดเป็น<b>คำกล่าวอ้างของกลุ่มอาชญากร</b>ที่รวบรวมจากแหล่งติดตามสาธารณะ <b>ไม่ใช่ข้อเท็จจริงที่ยืนยันแล้ว</b> การมีชื่ออยู่ในรายการไม่ได้หมายความว่าองค์กรนั้นถูกเจาะจริงหรือกระทำผิด</li>
+    <li>เว็บนี้<b>ไม่เก็บ ไม่เผยแพร่ ไม่ลิงก์</b>ไปยังข้อมูลที่รั่วไหล เว็บไซต์ หรือฟอรั่มของกลุ่มอาชญากร</li>
+    <li>จัดทำเพื่อการแจ้งเตือนและประโยชน์สาธารณะเท่านั้น ข้อมูลรวบรวมอัตโนมัติ อาจไม่ครบถ้วนหรือคลาดเคลื่อน โปรดตรวจสอบกับองค์กรหรือหน่วยงานทางการก่อนใช้อ้างอิง</li>
+    <li>หากท่านเป็นตัวแทนองค์กรที่ปรากฏชื่อและต้องการแก้ไขหรือขอลบ <a href="https://github.com/srayuth089/leak-watch/issues/new">แจ้งได้ที่นี่</a></li>
+  </ul>
+</section>
 
 <footer>
   Data: <a href="https://www.ransomlook.io">RansomLook</a> · <a href="https://www.ransomware.live">ransomware.live</a> · <a href="https://ddosecrets.org">DDoSecrets</a> · leak-site front pages checked via Tor<br>
@@ -89,7 +110,7 @@ Promise.all([fetch("data/latest.json").then(r=>r.json()),fetch("data/feed.json")
 function render(){
   const q=$("#q").value.toLowerCase(), g=$("#grp").value, t=$("#thai").checked;
   const list=feed.filter(r=>(!t||r.thai)&&(!g||r.group===g)&&(!q||(r.victim+" "+r.group).toLowerCase().includes(q)));
-  $("#rows").innerHTML=list.slice(0,shown).map(r=>`<tr class="${r.thai?"thai":""}"><td>${r.thai?"🇹🇭 ":""}${esc(r.victim)}</td><td class="g">${esc(r.group)}</td><td>${esc(r.date)}</td><td class="g">${esc(r.seen)}</td><td class="src">${esc((r.sources||[]).join(", "))}</td></tr>`).join("")||`<tr><td colspan=5>No matches</td></tr>`;
+  $("#rows").innerHTML=list.slice(0,shown).map(r=>`<tr class="${r.thai?"thai":""}"><td>${r.thai?"🇹🇭 ":""}${esc(r.victim)}</td><td class="g">${esc(r.group)}</td><td>${esc(r.date)}</td><td class="src">${"●".repeat(r.confirm||1)} ${esc((r.sources||[]).join(", "))}${r.onsite?" · ✓ on leak site":""}</td><td class="g">${esc(r.seen)}</td></tr>`).join("")||`<tr><td colspan=5>No matches</td></tr>`;
   $("#more").hidden=list.length<=shown;
 }
 ["#q","#grp","#thai"].forEach(s=>$(s).addEventListener("input",()=>{shown=100;render()}));
