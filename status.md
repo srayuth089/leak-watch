@@ -1,4 +1,4 @@
-# Status 2026-12-06
+# Status 2026-12-07
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -37,7 +37,8 @@
 | everstake | 🟢 |
 | falcon | 🟢 |
 | global_secret_group | 🟢 |
-| handsome_boy_hacking_club | 🟢 |
+| h4x0r_laab | 🟢 |
+| handsome_boy_hacking_club | 🔴 |
 | hyflock | 🟢 |
 | iah647 | 🟢 |
 | inc_ransom | 🟢 |
@@ -45,13 +46,14 @@
 | insomnia | 🟢 |
 | interlock | 🔴 |
 | kotik | 🟢 |
-| lamashtu | 🔴 |
+| lamashtu | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
 | metaencryptor | 🟢 |
 | n0n | 🟢 |
 | netrunner | 🟢 |
 | nightspire | 🔴 |
+| obsoft | 🟢 |
 | orova | 🟢 |
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
@@ -60,7 +62,7 @@
 | pear | 🟢 |
 | pixelleaks | 🔴 |
 | play | 🟢 |
-| puppeteer | 🟢 |
+| puppeteer | 🔴 |
 | qilin | 🔴 |
 | ransomhouse | 🟢 |
 | redwire | 🟢 |

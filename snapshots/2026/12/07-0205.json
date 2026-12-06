@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-07",
+ "count": 15,
+ "items": [
+  {
+   "victim": "Triangle Industries",
+   "group": "qilin",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "Arnold Thomas & Becker",
+   "group": "2027 dataleaks",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "Velocity Trade",
+   "group": "2027 dataleaks",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "Ackroyd Legal LLP",
+   "group": "2027 dataleaks",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "Ashtons Legal",
+   "group": "2027 dataleaks",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "Connective.ca",
+   "group": "2027 dataleaks",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "Berry Smith",
+   "group": "2027 dataleaks",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "42br.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "SUPERYACHTSCREW (MarineMax / Northrop and Johnson)",
+   "group": "h4x0r laab",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "Company #7 me*****le*****co.***",
+   "group": "obsoft",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "Kurume Intelligence System",
+   "group": "spirals",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "Company #7 me*****le*****co.com",
+   "group": "obsoft",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "Spine Institute of Central Florida",
+   "group": "qilin",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "Estia Health Pty Ltd",
+   "group": "2027 dataleaks",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-07 02:05"
+  },
+  {
+   "victim": "L",
+   "group": "incransom",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-07 02:05"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "akira": true,
+   "alduin": false,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "beast": false,
+   "black_eris": false,
+   "black_x": true,
+   "blackout": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "byod": true,
+   "climax": true,
+   "clop": true,
+   "dark_project": true,
+   "deadlock": true,
+   "direwolf": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "eraleign_(apt73)": false,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "global_secret_group": true,
+   "h4x0r_laab": true,
+   "handsome_boy_hacking_club": false,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "metaencryptor": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "orova": true,
+   "osiris2026": true,
+   "panzer": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "pixelleaks": false,
+   "play": true,
+   "puppeteer": false,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "safepay": false,
+   "scarlettgroup": true,
+   "secp0": true,
+   "securotrop": true,
+   "space_bears": false,
+   "spirals": true,
+   "takahashi": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}

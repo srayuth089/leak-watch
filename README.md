@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/06-1620.md](snapshots/2026/12/06-1620.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/07-0205.md](snapshots/2026/12/07-0205.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-06 16:20 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-07 02:05 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,7 +32,22 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (0 new)
+## This run (15 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
+|  | Triangle Industries | qilin | 2026-12-06 | ransomlook, ransomware.live |
+|  | Arnold Thomas & Becker | 2027 dataleaks | 2026-12-06 | ransomlook, ransomware.live |
+|  | Velocity Trade | 2027 dataleaks | 2026-12-06 | ransomlook, ransomware.live |
+|  | Ackroyd Legal LLP | 2027 dataleaks | 2026-12-06 | ransomlook, ransomware.live |
+|  | Ashtons Legal | 2027 dataleaks | 2026-12-06 | ransomlook, ransomware.live |
+|  | Connective.ca | 2027 dataleaks | 2026-12-06 | ransomlook, ransomware.live |
+|  | Berry Smith | 2027 dataleaks | 2026-12-06 | ransomlook, ransomware.live |
+|  | 42br.com | 2027 dataleaks | 2026-12-06 | ransomlook, ransomware.live |
+|  | SUPERYACHTSCREW (MarineMax / Northrop and Johnson) | h4x0r laab | 2026-12-06 | ransomlook |
+|  | Company #7 me*****le*****co.*** | obsoft | 2026-12-06 | ransomlook, ransomware.live |
+|  | Kurume Intelligence System | spirals | 2026-12-06 | ransomlook, ransomware.live |
+|  | Company #7 me*****le*****co.com | obsoft | 2026-12-06 | ransomlook |
+|  | Spine Institute of Central Florida | qilin | 2026-12-06 | ransomlook, ransomware.live |
+|  | Estia Health Pty Ltd | 2027 dataleaks | 2026-12-06 | ransomware.live |
+|  | L | incransom | 2026-12-06 | ransomware.live |
