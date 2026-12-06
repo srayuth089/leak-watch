@@ -88,7 +88,8 @@ footer{margin-top:28px;color:var(--mute);font-size:13px;text-align:center}
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let feed=[],shown=100;
-Promise.all([fetch("data/latest.json").then(r=>r.json()),fetch("data/feed.json").then(r=>r.json()),fetch("data/runs.json").then(r=>r.json()).catch(()=>[])])
+const J=(u,d)=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():d).catch(()=>d);
+Promise.all([J("data/latest.json",{time:"—",count:0,thai:0,pipes:{},gangs_online:0,gangs_total:0}),J("data/feed.json",[]),J("data/runs.json",[])])
 .then(([L,F,R])=>{
   feed=F;
   const th=F.filter(r=>r.thai).length, spark=R.slice(0,30).reverse();
