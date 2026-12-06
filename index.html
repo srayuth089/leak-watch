@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>leak-watch — ransomware &amp; data-leak claims tracker</title>
+<meta name="description" content="Twice-daily snapshot of publicly announced ransomware and data-leak claims. Thai organisations flagged.">
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#e6edf3;--mute:#8b949e;--ok:#3fb950;--bad:#f85149;--warn:#d29922;--acc:#58a6ff;--th:#ffd33d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,Segoe UI,Roboto,"Noto Sans Thai",sans-serif}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1150px;margin:0 auto;padding:24px 16px 60px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+h1{margin:0;font-size:26px}h1 span{color:var(--mute);font-weight:400;font-size:15px;margin-left:8px}
+.bmc{background:#ffdd00;color:#000;padding:8px 14px;border-radius:8px;font-weight:600}
+.note{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--warn);padding:10px 14px;border-radius:6px;color:var(--mute);margin:16px 0;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px}
+.card b{display:block;font-size:26px}.card small{color:var(--mute)}
+.line{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px;margin-bottom:18px}
+.st{padding:6px 10px;border-radius:6px;border:1px solid var(--line);font-size:13px;white-space:nowrap}
+.st.ok{border-color:var(--ok);color:var(--ok)}.st.bad{border-color:var(--bad);color:var(--bad)}
+.arrow{color:var(--mute)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+input,select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font:inherit}
+input{flex:1;min-width:200px}
+label{display:flex;align-items:center;gap:6px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:500;font-size:13px;position:sticky;top:0;background:var(--panel)}
+tr.thai td{background:rgba(255,211,61,.06)}tr.thai td:first-child{border-left:3px solid var(--th)}
+.g{color:var(--mute);font-size:13px}.src{font-size:12px;color:var(--mute)}
+.spark{display:flex;align-items:flex-end;gap:2px;height:40px;margin-top:6px}.spark i{flex:1;background:var(--acc);opacity:.7;min-height:2px;border-radius:1px}
+footer{margin-top:28px;color:var(--mute);font-size:13px;text-align:center}
+.more{display:block;margin:12px auto;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px 16px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>🔎 leak-watch <span>ransomware &amp; data-leak claims · updated 06:00 / 18:00 Bangkok</span></h1>
+  <a class="bmc" href="https://buymeacoffee.com/srayuth" target="_blank" rel="noopener">☕ Buy me a coffee</a>
+</header>
+
+<div class="note">⚠️ These are <b>claims published by criminal groups</b>, not verified facts. We deliberately do not link to leak sites or forums and never host stolen data — only who was named, by whom, and when, so organisations can respond and the public is informed.</div>
+
+<div class="cards" id="cards"></div>
+
+<div class="line" id="line"></div>
+
+<div class="tools">
+  <input id="q" placeholder="Search victim or group…">
+  <select id="grp"><option value="">All groups</option></select>
+  <label><input type="checkbox" id="thai" style="min-width:0;flex:0"> 🇹🇭 Thailand only</label>
+</div>
+<table>
+  <thead><tr><th>Victim</th><th>Group</th><th>Claimed</th><th>First seen here</th><th>Source</th></tr></thead>
+  <tbody id="rows"><tr><td colspan="5">Loading…</td></tr></tbody>
+</table>
+<button class="more" id="more" hidden>Show more</button>
+
+<footer>
+  Data: <a href="https://www.ransomlook.io">RansomLook</a> · <a href="https://www.ransomware.live">ransomware.live</a> · <a href="https://ddosecrets.org">DDoSecrets</a> · leak-site front pages checked via Tor<br>
+  <a href="thailand.md">Thailand (cumulative)</a> · <a href="status.md">Status</a> · <a href="https://github.com/srayuth089/leak-watch">GitHub</a> · <a href="data/feed.json">JSON feed</a>
+</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let feed=[],shown=100;
+Promise.all([fetch("data/latest.json").then(r=>r.json()),fetch("data/feed.json").then(r=>r.json()),fetch("data/runs.json").then(r=>r.json()).catch(()=>[])])
+.then(([L,F,R])=>{
+  feed=F;
+  const th=F.filter(r=>r.thai).length, spark=R.slice(0,30).reverse();
+  const mx=Math.max(1,...spark.map(r=>r.count));
+  $("#cards").innerHTML=`
+   <div class="card"><small>Last run</small><b>${esc(L.time)}</b><small>Bangkok time</small></div>
+   <div class="card"><small>New this run</small><b>${L.count}</b><small>${L.thai} Thai</small></div>
+   <div class="card"><small>Leak sites reachable</small><b>${L.gangs_online}/${L.gangs_total}</b><small>checked via Tor</small></div>
+   <div class="card"><small>🇹🇭 Thai in feed</small><b>${th}</b><small>of ${F.length} tracked</small></div>
+   <div class="card"><small>New claims per run</small><div class="spark">${spark.map(r=>`<i title="${esc(r.time)}: ${r.count}" style="height:${Math.max(4,r.count/mx*100)}%"></i>`).join("")}</div></div>`;
+  const P=L.pipes, st=(k,label)=>{const p=P[k]||{};const extra=p.total!=null?` ${p.online}/${p.total}`:(p.rows!=null?` ${p.rows}`:"");return `<span class="st ${p.ok?"ok":"bad"}">${p.ok?"✓":"✗"} ${label}${extra}${p.via&&p.via!=="clearnet"?" ("+esc(p.via)+")":""}</span>`};
+  $("#line").innerHTML=`<span class="st ok">① start</span><span class="arrow">→</span>
+    ${st("ransomlook","RansomLook")}${st("ransomware.live","ransomware.live")}${st("ddosecrets","DDoSecrets")}${st("leak-sites","leak sites")}
+    <span class="arrow">→</span><span class="st ok">③ merge</span><span class="arrow">→</span><span class="st ok">④ publish</span>`;
+  const groups=[...new Set(F.map(r=>r.group))].sort();
+  $("#grp").innerHTML+=groups.map(g=>`<option>${esc(g)}</option>`).join("");
+  render();
+}).catch(e=>{$("#rows").innerHTML=`<tr><td colspan=5>Could not load data (${esc(e)})</td></tr>`});
+function render(){
+  const q=$("#q").value.toLowerCase(), g=$("#grp").value, t=$("#thai").checked;
+  const list=feed.filter(r=>(!t||r.thai)&&(!g||r.group===g)&&(!q||(r.victim+" "+r.group).toLowerCase().includes(q)));
+  $("#rows").innerHTML=list.slice(0,shown).map(r=>`<tr class="${r.thai?"thai":""}"><td>${r.thai?"🇹🇭 ":""}${esc(r.victim)}</td><td class="g">${esc(r.group)}</td><td>${esc(r.date)}</td><td class="g">${esc(r.seen)}</td><td class="src">${esc((r.sources||[]).join(", "))}</td></tr>`).join("")||`<tr><td colspan=5>No matches</td></tr>`;
+  $("#more").hidden=list.length<=shown;
+}
+["#q","#grp","#thai"].forEach(s=>$(s).addEventListener("input",()=>{shown=100;render()}));
+$("#more").onclick=()=>{shown+=200;render()};
+</script>
+</body>
+</html>
