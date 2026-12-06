@@ -45,7 +45,7 @@
 | insomnia | 🟢 |
 | interlock | 🔴 |
 | kotik | 🟢 |
-| lamashtu | 🟢 |
+| lamashtu | 🔴 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
 | metaencryptor | 🟢 |
