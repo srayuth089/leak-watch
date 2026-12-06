@@ -1,9 +1,9 @@
 # Status 2026-12-06
 
 ## Pipes
+- ✅ **ddosecrets** via `clearnet`
 - ✅ **ransomlook** via `clearnet`
 - ✅ **ransomware.live** via `clearnet`
-- ✅ **ddosecrets** via `clearnet`
 - ✅ **leak-sites**
 
 ## Leak sites (top active groups)
