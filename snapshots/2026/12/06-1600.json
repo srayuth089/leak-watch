@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-06",
+ "count": 6,
+ "items": [
+  {
+   "victim": "Casey Gerry",
+   "group": "qilin",
+   "date": "2026-12-06",
+   "sources": [
+    "leak-site (direct)"
+   ],
+   "thai": false
+  },
+  {
+   "victim": "Centext Legal Services",
+   "group": "qilin",
+   "date": "2026-12-06",
+   "sources": [
+    "leak-site (direct)"
+   ],
+   "thai": false
+  },
+  {
+   "victim": "Duckor Metzger & Wynne",
+   "group": "qilin",
+   "date": "2026-12-06",
+   "sources": [
+    "leak-site (direct)"
+   ],
+   "thai": false
+  },
+  {
+   "victim": "Sunland RV Resorts",
+   "group": "qilin",
+   "date": "2026-12-06",
+   "sources": [
+    "leak-site (direct)"
+   ],
+   "thai": false
+  },
+  {
+   "victim": "Antonyan Miranda",
+   "group": "qilin",
+   "date": "2026-12-06",
+   "sources": [
+    "leak-site (direct)"
+   ],
+   "thai": false
+  },
+  {
+   "victim": "Grebing Law",
+   "group": "qilin",
+   "date": "2026-12-06",
+   "sources": [
+    "leak-site (direct)"
+   ],
+   "thai": false
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "akira": true,
+   "alduin": false,
+   "aoqin leaks": true,
+   "booba team": true,
+   "emperador": true,
+   "everest": true,
+   "inception": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "m3rx": true,
+   "n0n": true,
+   "netrunner": true,
+   "pear": true,
+   "qilin": true,
+   "redwire": true,
+   "takahashi": true,
+   "vexy": true
+  }
+ }
+}

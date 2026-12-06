@@ -6,9 +6,9 @@ Thai-related entries are flagged 🇹🇭 and collected in [thailand.md](thailan
 > ⚠️ These are **claims made by criminal groups**, not verified facts. No leaked data is collected or hosted here —
 > only victim names, group names, dates and the public tracker that reported them.
 
-- Latest: [snapshots/2026/12/06.md](snapshots/2026/12/06.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/06-1600.md](snapshots/2026/12/06-1600.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-06
+- Updated: 2026-12-06 16:00 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -20,7 +20,7 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ddosecrets** via `clearnet`
 - ✅ **leak-sites**
 
-## Today (6 new)
+## This run (6 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
