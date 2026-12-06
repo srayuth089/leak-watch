@@ -10,6 +10,10 @@ Thai-related entries are flagged 🇹🇭 and collected in [thailand.md](thailan
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
 - Updated: 2026-12-06
 
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
+
+If this feed is useful to you, you can support the running costs at **[buymeacoffee.com/srayuth](https://buymeacoffee.com/srayuth)**.
+
 ## Pipes
 - ✅ **ransomlook** via `clearnet`
 - ✅ **ransomware.live** via `clearnet`
