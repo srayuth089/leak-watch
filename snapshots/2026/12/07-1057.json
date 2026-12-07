@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-07",
+ "count": 13,
+ "items": [
+  {
+   "victim": "Destin Solutions Ltd",
+   "group": "spirals",
+   "date": "2026-12-07",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "Lauderdale County",
+   "group": "soul",
+   "date": "2026-12-07",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "ShipMonk",
+   "group": "emperador",
+   "date": "2026-12-07",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "Nycers.org",
+   "group": "inc ransom",
+   "date": "2026-12-07",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "Lauderdale County",
+   "group": "soulgroup",
+   "date": "2026-12-07",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "Unknown - Spain",
+   "group": "vexy",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "Unknown - Belgium",
+   "group": "vexy",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "Nestle",
+   "group": "emperador",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "nycers.org",
+   "group": "incransom",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "Kotak",
+   "group": "medusalocker",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "Learnboost",
+   "group": "medusalocker",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "Unknown - Spain",
+   "group": "vexy ransomware",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-07 10:57"
+  },
+  {
+   "victim": "Unknown - Belgium",
+   "group": "vexy ransomware",
+   "date": "2026-12-06",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-07 10:57"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "beast": false,
+   "black_eris": false,
+   "black_x": true,
+   "blackout": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "byod": true,
+   "climax": true,
+   "clop": true,
+   "dark_project": true,
+   "deadlock": true,
+   "direwolf": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "eraleign_(apt73)": false,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "global_secret_group": true,
+   "h4x0r_laab": true,
+   "handsome_boy_hacking_club": false,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "metaencryptor": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "orova": true,
+   "osiris2026": true,
+   "panzer": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "pixelleaks": false,
+   "play": true,
+   "puppeteer": false,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "safepay": false,
+   "scarlettgroup": true,
+   "secp0": true,
+   "securotrop": true,
+   "space_bears": false,
+   "spirals": true,
+   "takahashi": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}

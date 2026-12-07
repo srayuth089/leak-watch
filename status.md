@@ -11,7 +11,7 @@
 | Group | Online |
 |---|---|
 | akira | 🟢 |
-| alduin | 🔴 |
+| alduin | 🟢 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
@@ -31,7 +31,6 @@
 | doommageddon | 🟢 |
 | eclipse | 🟢 |
 | emperador | 🟢 |
-| endzone | 🟢 |
 | eraleign_(apt73) | 🔴 |
 | everest | 🔴 |
 | everstake | 🟢 |
