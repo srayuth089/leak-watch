@@ -1,4 +1,4 @@
-# Status 2026-12-07
+# Status 2026-12-08
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -11,14 +11,13 @@
 | Group | Online |
 |---|---|
 | akira | 🟢 |
-| alduin | 🟢 |
+| alduin | 🔴 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
 | beast | 🔴 |
 | black_eris | 🔴 |
 | black_x | 🟢 |
-| blackout | 🟢 |
 | booba_team | 🟢 |
 | brain_cipher | 🟢 |
 | bravox | 🟢 |
@@ -31,18 +30,17 @@
 | doommageddon | 🟢 |
 | eclipse | 🟢 |
 | emperador | 🟢 |
-| eraleign_(apt73) | 🔴 |
+| eraleign_(apt73) | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
 | falcon | 🟢 |
 | global_secret_group | 🟢 |
-| h4x0r_laab | 🟢 |
+| h4x0r_laab | 🔴 |
 | handsome_boy_hacking_club | 🔴 |
 | hyflock | 🟢 |
 | iah647 | 🟢 |
 | inc_ransom | 🟢 |
 | inception | 🟢 |
-| insomnia | 🟢 |
 | interlock | 🔴 |
 | kotik | 🟢 |
 | lamashtu | 🟢 |
@@ -54,7 +52,7 @@
 | nightspire | 🔴 |
 | obsoft | 🟢 |
 | orova | 🟢 |
-| osiris2026 | 🟢 |
+| osiris2026 | 🔴 |
 | panzer | 🟢 |
 | payload | 🟢 |
 | payoutsking | 🟢 |
