@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-08",
+ "count": 9,
+ "items": [
+  {
+   "victim": "SAATI Deutschland GmbH",
+   "group": "payload",
+   "date": "2026-12-08",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-08 15:01"
+  },
+  {
+   "victim": "CeCon Computer Systems GmbH",
+   "group": "payload",
+   "date": "2026-12-08",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-08 15:01"
+  },
+  {
+   "victim": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG",
+   "group": "payload",
+   "date": "2026-12-08",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-08 15:01"
+  },
+  {
+   "victim": "familywall.com",
+   "group": "kotik",
+   "date": "2026-12-08",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-08 15:01"
+  },
+  {
+   "victim": "ExxonMobil",
+   "group": "whitearmor",
+   "date": "2026-12-08",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-08 15:01"
+  },
+  {
+   "victim": "SkyNet Italia",
+   "group": "emperador",
+   "date": "2026-12-08",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-08 15:01"
+  },
+  {
+   "victim": "SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP",
+   "group": "morpheus",
+   "date": "2026-12-08",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-08 15:01"
+  },
+  {
+   "victim": "SPG International, LLC",
+   "group": "silentvault",
+   "date": "2026-12-08",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-08 15:01"
+  },
+  {
+   "victim": "TOUCHMARK",
+   "group": "silentvault",
+   "date": "2026-12-08",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-08 15:01"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "beast": false,
+   "black_eris": false,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "byod": true,
+   "climax": true,
+   "clop": true,
+   "dark_project": true,
+   "deadlock": true,
+   "direwolf": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "eraleign_(apt73)": true,
+   "everest": false,
+   "everstake": false,
+   "falcon": true,
+   "global_secret_group": true,
+   "h4x0r_laab": true,
+   "handsome_boy_hacking_club": false,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "metaencryptor": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "orova": true,
+   "osiris2026": true,
+   "panzer": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "pixelleaks": false,
+   "play": true,
+   "puppeteer": false,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "safepay": false,
+   "scarlettgroup": true,
+   "secp0": true,
+   "securotrop": true,
+   "space_bears": false,
+   "spirals": false,
+   "takahashi": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}
