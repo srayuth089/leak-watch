@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/08-1501.md](snapshots/2026/12/08-1501.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/09-0513.md](snapshots/2026/12/09-0513.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-08 15:01 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-09 05:13 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,16 +32,57 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (9 new)
+## This run (57 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | SAATI Deutschland GmbH | payload | 2026-12-08 | ransomlook, ransomware.live |
-|  | CeCon Computer Systems GmbH | payload | 2026-12-08 | ransomlook, ransomware.live |
-|  | Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG | payload | 2026-12-08 | ransomlook, ransomware.live |
-|  | familywall.com | kotik | 2026-12-08 | ransomlook, ransomware.live |
-|  | ExxonMobil | whitearmor | 2026-12-08 | ransomlook, ransomware.live |
-|  | SkyNet Italia | emperador | 2026-12-08 | ransomlook, ransomware.live |
-|  | SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP | morpheus | 2026-12-08 | ransomware.live |
-|  | SPG International, LLC | silentvault | 2026-12-08 | ransomware.live |
-|  | TOUCHMARK | silentvault | 2026-12-08 | ransomware.live |
+|  | Enjo.ai | azur group | 2026-12-08 | ransomlook |
+|  | BLS Enterprises | play | 2026-12-08 | ransomlook, ransomware.live |
+|  | Sck Contractors | play | 2026-12-08 | ransomlook, ransomware.live |
+|  | AAMIL Group | play | 2026-12-08 | ransomlook, ransomware.live |
+|  | Tolmar Pharmaceuticals | vortex | 2026-12-08 | ransomlook, ransomware.live |
+|  | Arcomurray | vortex | 2026-12-08 | ransomlook, ransomware.live |
+|  | Freudenberg Medical | vortex | 2026-12-08 | ransomlook, ransomware.live |
+|  | everymind.ca | brain cipher | 2026-12-08 | ransomlook |
+|  | kidsability.ca | brain cipher | 2026-12-08 | ransomlook |
+|  | allenandallen.com | brain cipher | 2026-12-08 | ransomlook |
+|  | wcb.ns.ca | brain cipher | 2026-12-08 | ransomlook |
+|  | K... C... | leakeddata | 2026-12-08 | ransomlook |
+|  | Y... C... | leakeddata | 2026-12-08 | ransomlook |
+|  | grandviewkids.ca | brain cipher | 2026-12-08 | ransomlook |
+|  | cgmh.on.ca | brain cipher | 2026-12-08 | ransomlook |
+|  | 24hrcares.com | brain cipher | 2026-12-08 | ransomlook |
+|  | builderscapital.com | brain cipher | 2026-12-08 | ransomlook |
+|  | bdiplaw.com | brain cipher | 2026-12-08 | ransomlook |
+|  | creekmurwealth.com | brain cipher | 2026-12-08 | ransomlook |
+|  | stridestoronto.ca | brain cipher | 2026-12-08 | ransomlook |
+|  | Nhôm An Lập Phát | aoqin leaks | 2026-12-08 | ransomlook |
+|  | alvandigroup.com | brain cipher | 2026-12-08 | ransomlook |
+|  | dubinlawoffice.com | brain cipher | 2026-12-08 | ransomlook |
+|  | bestlawyers.com | brain cipher | 2026-12-08 | ransomlook |
+|  | ceto.com | brain cipher | 2026-12-08 | ransomlook |
+|  | chs.ca | brain cipher | 2026-12-08 | ransomlook |
+|  | FISOTEC | qilin | 2026-12-08 | ransomlook, ransomware.live |
+|  | 1stmile.com | brain cipher | 2026-12-08 | ransomlook |
+|  | axis.bc.ca | brain cipher | 2026-12-08 | ransomlook |
+|  | alanbiller.com | brain cipher | 2026-12-08 | ransomlook |
+|  | Energo | aurora | 2026-12-08 | ransomlook, ransomware.live |
+|  | H.J. Langdon & Co Pty Ltd | aurora | 2026-12-08 | ransomlook, ransomware.live |
+|  | M-Powered Solutions | ailock | 2026-12-08 | ransomlook, ransomware.live |
+|  | Benigar Corporación | wallstreet | 2026-12-08 | ransomlook, ransomware.live |
+|  | SAVANT CARE / OAK VIEW LAW GROUP /  GRMTECH GROUP | morpheus | 2026-12-08 | ransomlook |
+|  | K... C... | silentransomgroup | 2026-12-08 | ransomware.live |
+|  | Y... C... | silentransomgroup | 2026-12-08 | ransomware.live |
+|  | allenandallen.com | braincipher | 2026-12-08 | ransomware.live |
+|  | wcb.ns.ca | braincipher | 2026-12-08 | ransomware.live |
+|  | grandviewkids.ca | braincipher | 2026-12-08 | ransomware.live |
+|  | cgmh.on.ca | braincipher | 2026-12-08 | ransomware.live |
+|  | 24hrcares.com | braincipher | 2026-12-08 | ransomware.live |
+|  | builderscapital.com | braincipher | 2026-12-08 | ransomware.live |
+|  | bdiplaw.com | braincipher | 2026-12-08 | ransomware.live |
+|  | creekmurwealth.com | braincipher | 2026-12-08 | ransomware.live |
+|  | everymind.ca | braincipher | 2026-12-08 | ransomware.live |
+|  | kidsability.ca | braincipher | 2026-12-08 | ransomware.live |
+|  | stridestoronto.ca | braincipher | 2026-12-08 | ransomware.live |
+|  | Nhôm An Lập Phát | aoqin | 2026-12-08 | ransomware.live |
+|  | bestlawyers.com | braincipher | 2026-12-08 | ransomware.live |

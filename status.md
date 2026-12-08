@@ -1,4 +1,4 @@
-# Status 2026-12-08
+# Status 2026-12-09
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -10,11 +10,13 @@
 
 | Group | Online |
 |---|---|
+| ailock | 🟢 |
 | akira | 🟢 |
-| alduin | 🔴 |
+| alduin | 🟢 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
+| azur_group | 🟢 |
 | beast | 🔴 |
 | black_eris | 🔴 |
 | black_x | 🟢 |
@@ -23,7 +25,7 @@
 | bravox | 🟢 |
 | byod | 🟢 |
 | climax | 🟢 |
-| clop | 🟢 |
+| clop | 🔴 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
 | direwolf | 🟢 |
@@ -33,7 +35,7 @@
 | eraleign_(apt73) | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
-| falcon | 🟢 |
+| falcon | 🔴 |
 | global_secret_group | 🟢 |
 | h4x0r_laab | 🔴 |
 | handsome_boy_hacking_club | 🔴 |
@@ -47,12 +49,13 @@
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
 | metaencryptor | 🟢 |
+| morpheus | 🟢 |
 | n0n | 🟢 |
 | netrunner | 🟢 |
 | nightspire | 🔴 |
 | obsoft | 🟢 |
 | orova | 🟢 |
-| osiris2026 | 🔴 |
+| osiris2026 | 🟢 |
 | panzer | 🟢 |
 | payload | 🟢 |
 | payoutsking | 🟢 |
