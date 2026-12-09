@@ -17,6 +17,7 @@
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
 | azur_group | 🟢 |
+| bavacai | 🟢 |
 | beast | 🔴 |
 | black_eris | 🔴 |
 | black_x | 🟢 |
@@ -25,7 +26,7 @@
 | bravox | 🟢 |
 | byod | 🟢 |
 | climax | 🟢 |
-| clop | 🔴 |
+| clop | 🟢 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
 | direwolf | 🟢 |
@@ -35,9 +36,9 @@
 | eraleign_(apt73) | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
-| falcon | 🔴 |
+| falcon | 🟢 |
 | global_secret_group | 🟢 |
-| h4x0r_laab | 🔴 |
+| h4x0r_laab | 🟢 |
 | handsome_boy_hacking_club | 🔴 |
 | hyflock | 🟢 |
 | iah647 | 🟢 |
@@ -67,9 +68,7 @@
 | ransomhouse | 🟢 |
 | redwire | 🟢 |
 | rhysida | 🟢 |
-| safepay | 🔴 |
 | scarlettgroup | 🟢 |
-| secp0 | 🟢 |
 | securotrop | 🟢 |
 | space_bears | 🔴 |
 | spirals | 🟢 |
