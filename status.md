@@ -1,7 +1,7 @@
-# Status 2026-12-09
+# Status 2026-12-10
 
 ## Pipes
-- ✅ **ddosecrets** via `clearnet`
+- ✅ **ddosecrets** via `tor:9050`
 - ✅ **ransomlook** via `clearnet`
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
@@ -18,14 +18,14 @@
 | aurora | 🟢 |
 | azur_group | 🟢 |
 | bavacai | 🟢 |
-| beast | 🔴 |
+| beast | 🟢 |
 | black_eris | 🔴 |
+| black_nevas | 🟢 |
 | black_x | 🟢 |
 | booba_team | 🟢 |
 | brain_cipher | 🟢 |
 | bravox | 🟢 |
 | byod | 🟢 |
-| climax | 🟢 |
 | clop | 🟢 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
@@ -37,6 +37,7 @@
 | everest | 🔴 |
 | everstake | 🟢 |
 | falcon | 🟢 |
+| genesis | 🟢 |
 | global_secret_group | 🟢 |
 | h4x0r_laab | 🟢 |
 | handsome_boy_hacking_club | 🔴 |
@@ -44,12 +45,13 @@
 | iah647 | 🟢 |
 | inc_ransom | 🟢 |
 | inception | 🟢 |
+| insomnia | 🟢 |
 | interlock | 🔴 |
 | kotik | 🟢 |
 | lamashtu | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
-| metaencryptor | 🟢 |
+| metaencryptor | 🔴 |
 | morpheus | 🟢 |
 | n0n | 🟢 |
 | netrunner | 🟢 |
@@ -61,7 +63,7 @@
 | payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
-| pixelleaks | 🔴 |
+| pixelleaks | 🟢 |
 | play | 🟢 |
 | puppeteer | 🔴 |
 | qilin | 🔴 |
@@ -70,7 +72,7 @@
 | rhysida | 🟢 |
 | scarlettgroup | 🟢 |
 | securotrop | 🟢 |
-| space_bears | 🔴 |
+| space_bears | 🟢 |
 | spirals | 🟢 |
 | takahashi | 🟢 |
 | termite | 🟢 |

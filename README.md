@@ -18,71 +18,71 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/09-1427.md](snapshots/2026/12/09-1427.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/10-0816.md](snapshots/2026/12/10-0816.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-09 14:27 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-10 08:16 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
 If this feed is useful to you, you can support the running costs at **[buymeacoffee.com/srayuth](https://buymeacoffee.com/srayuth)**.
 
 ## Pipes
-- ✅ **ddosecrets** via `clearnet`
+- ✅ **ddosecrets** via `tor:9050`
 - ✅ **ransomlook** via `clearnet`
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (50 new)
+## This run (121 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | baiapai | bavacai | 2026-12-09 | ransomlook |
-|  | Frisby Roofing (Frisby Construction LLC) | bavacai | 2026-12-09 | ransomlook |
-|  | Jatl | bavacai | 2026-12-09 | ransomlook |
-|  | Geetees | bavacai | 2026-12-09 | ransomlook |
-|  | Kde | bavacai | 2026-12-09 | ransomlook |
-|  | Praveg Caves Jawai | bavacai | 2026-12-09 | ransomlook |
-|  | Msn | bavacai | 2026-12-09 | ransomlook |
-|  | Capetown | bavacai | 2026-12-09 | ransomlook |
-|  | Dep | bavacai | 2026-12-09 | ransomlook |
-|  | Dian | bavacai | 2026-12-09 | ransomlook |
-|  | Abv | bavacai | 2026-12-09 | ransomlook |
-|  | Juntadeandalucia | bavacai | 2026-12-09 | ransomlook |
-|  | Jobmongers | bavacai | 2026-12-09 | ransomlook |
-|  | Lawter | bavacai | 2026-12-09 | ransomlook |
-|  | Qualisteel | bavacai | 2026-12-09 | ransomlook |
-|  | Servifruit | bavacai | 2026-12-09 | ransomlook |
-|  | Health | bavacai | 2026-12-09 | ransomlook |
-|  | Abourametals | bavacai | 2026-12-09 | ransomlook |
-|  | baeaqab | bavacai | 2026-12-09 | ransomlook |
-|  | Ulaval | bavacai | 2026-12-09 | ransomlook |
-|  | On | bavacai | 2026-12-09 | ransomlook |
-|  | Hirschinjurylaw | bavacai | 2026-12-09 | ransomlook |
-|  | Ruixiang Jidian | bavacai | 2026-12-09 | ransomlook |
-|  | BCH | bavacai | 2026-12-09 | ransomlook |
-|  | Seznam | bavacai | 2026-12-09 | ransomlook |
-|  | Aokkef | bavacai | 2026-12-09 | ransomlook |
-|  | Interativa Plasticos (Interplast) | bavacai | 2026-12-09 | ransomlook |
-|  | Licindia | bavacai | 2026-12-09 | ransomlook |
-|  | All Parts Dry Cleaning | bavacai | 2026-12-09 | ransomlook |
-|  | The Courier Guy | bavacai | 2026-12-09 | ransomlook |
-|  | Bija Industrie | bavacai | 2026-12-09 | ransomlook |
-|  | Twal Family IT Lab | bavacai | 2026-12-09 | ransomlook |
-|  | Jgsee | bavacai | 2026-12-09 | ransomlook |
-|  | Hungry Lion | bavacai | 2026-12-09 | ransomlook |
-|  | Premiumfruits | bavacai | 2026-12-09 | ransomlook |
-|  | Terminais | bavacai | 2026-12-09 | ransomlook |
-|  | F5A | bavacai | 2026-12-09 | ransomlook |
-|  | Moreth | bavacai | 2026-12-09 | ransomlook |
-|  | Kotak | bavacai | 2026-12-09 | ransomlook |
-|  | Yahoo | bavacai | 2026-12-09 | ransomlook |
-|  | O | bavacai | 2026-12-09 | ransomlook |
-|  | Islasnatura | bavacai | 2026-12-09 | ransomlook |
-|  | Tessilopera | bavacai | 2026-12-09 | ransomlook |
-|  | babaiai | bavacai | 2026-12-09 | ransomlook |
-|  | Millensys | bavacai | 2026-12-09 | ransomlook |
-|  | Learnboost | bavacai | 2026-12-09 | ransomlook |
-|  | baaahae | bavacai | 2026-12-09 | ransomlook |
-|  | Radiologie et Imagerie médicale de la Capitale | inc ransom | 2026-12-09 | ransomlook |
-|  | Radiologie et Imagerie médicale de la Capitale | incransom | 2026-12-09 | ransomware.live |
-|  | Sfera Global | qilin | 2026-12-08 | ransomlook, ransomware.live |
+| 🇹🇭 | Thai Corp International | qilin | 2026-12-09 | ransomlook, ransomware.live |
+| 🇹🇭 | cpm-agriculture.co.th | safepay | 2026-12-09 | ransomware.live |
+|  | PT. Royal Sutan Agung | orova | 2026-12-10 | ransomlook |
+|  | Bio Security | genesis | 2026-12-10 | ransomlook, ransomware.live |
+|  | Trillium PC | genesis | 2026-12-10 | ransomlook, ransomware.live |
+|  | formularios.intec.edu.do | lockbit5 | 2026-12-10 | ransomlook, ransomware.live |
+|  | eforms.ucsd.edu | lockbit5 | 2026-12-10 | ransomlook, ransomware.live |
+|  | tools.bard.edu | lockbit5 | 2026-12-10 | ransomlook, ransomware.live |
+|  | Zentria | qilin | 2026-12-09 | ransomlook, ransomware.live |
+|  | Parolapara Elektronik Para ve Ödeme Hizmetleri A.Ş | black nevas | 2026-12-09 | ransomlook |
+|  | Emterra Group | the gentlemen | 2026-12-09 | ransomlook |
+|  | Willamette Dental | the gentlemen | 2026-12-09 | ransomlook |
+|  | Praxis EMR | pear | 2026-12-09 | ransomlook, ransomware.live |
+|  | Accu Title Agency | pear | 2026-12-09 | ransomlook, ransomware.live |
+|  | milesdavison.com | brain cipher | 2026-12-09 | ransomlook |
+|  | Kane's Furniture | emperador | 2026-12-09 | ransomlook, ransomware.live |
+|  | Seguros Atlas | qilin | 2026-12-09 | ransomlook, ransomware.live |
+|  | W... W... H... | leakeddata | 2026-12-09 | ransomlook |
+|  | Unilever | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Experian | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Wolseley UK | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Wickes | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Tredz | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Travis Perkins plc | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | TradePoint | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | TK Maxx | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Tiso | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | The Fragrance Shop | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Ted Baker | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Standard Chartered PLC | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | SportsShoes.com Group Limited | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Reiss | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Primark | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Pets at Home | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Motorpoint | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | MKM | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Millets | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Marks & Spencer | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Kingfisher plc | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Joe Browns | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | JD Sports | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Interflora | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | HSBC Holdings plc | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | HobbyCraft | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Gumtree | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Graff | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | GO Outdoors | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Fat Face | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | Farnell | n0n | 2026-12-09 | ransomlook, ransomware.live |
+|  | DUSK | n0n | 2026-12-09 | ransomlook, ransomware.live |
