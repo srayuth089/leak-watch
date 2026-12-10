@@ -1,7 +1,7 @@
 # Status 2026-12-10
 
 ## Pipes
-- ✅ **ddosecrets** via `tor:9050`
+- ✅ **ddosecrets** via `clearnet`
 - ✅ **ransomlook** via `clearnet`
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
@@ -37,7 +37,7 @@
 | everest | 🔴 |
 | everstake | 🟢 |
 | falcon | 🟢 |
-| genesis | 🟢 |
+| genesis | 🔴 |
 | global_secret_group | 🟢 |
 | h4x0r_laab | 🟢 |
 | handsome_boy_hacking_club | 🔴 |
@@ -51,7 +51,7 @@
 | lamashtu | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
-| metaencryptor | 🔴 |
+| metaencryptor | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |
 | netrunner | 🟢 |
