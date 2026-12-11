@@ -26,7 +26,7 @@
 | brain_cipher | 🟢 |
 | bravox | 🟢 |
 | byod | 🟢 |
-| clop | 🔴 |
+| clop | 🟢 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
 | direwolf | 🟢 |
