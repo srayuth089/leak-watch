@@ -1,4 +1,4 @@
-# Status 2026-12-10
+# Status 2026-12-11
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -18,7 +18,7 @@
 | aurora | 🟢 |
 | azur_group | 🟢 |
 | bavacai | 🟢 |
-| beast | 🟢 |
+| beast | 🔴 |
 | black_eris | 🔴 |
 | black_nevas | 🟢 |
 | black_x | 🟢 |
@@ -26,7 +26,7 @@
 | brain_cipher | 🟢 |
 | bravox | 🟢 |
 | byod | 🟢 |
-| clop | 🟢 |
+| clop | 🔴 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
 | direwolf | 🟢 |
@@ -49,6 +49,7 @@
 | interlock | 🔴 |
 | kotik | 🟢 |
 | lamashtu | 🟢 |
+| leaknet | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
 | metaencryptor | 🟢 |
@@ -77,6 +78,7 @@
 | takahashi | 🟢 |
 | termite | 🟢 |
 | the_gentlemen | 🟢 |
+| ven0m | 🟢 |
 | vexy | 🟢 |
 | vortex | 🟢 |
 | wallstreet | 🟢 |

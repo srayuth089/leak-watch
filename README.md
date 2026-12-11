@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/10-1802.md](snapshots/2026/12/10-1802.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/11-1104.md](snapshots/2026/12/11-1104.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-10 18:02 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-11 11:04 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,57 +32,57 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (76 new)
+## This run (53 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | Intmed | rhysida | 2026-12-10 | ransomlook |
-|  | SG Consultants | vexy | 2026-12-10 | ransomlook |
-|  | Binh Duong Lottery | orova | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #380 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #379 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #378 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #377 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #376 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #375 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #374 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #373 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #372 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #371 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #370 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #369 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #368 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #367 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #366 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #365 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #364 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #363 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #362 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #361 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #360 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #359 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #358 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Company #357 | n0n | 2026-12-10 | ransomlook, ransomware.live |
-|  | Cartiera di Galliera | the gentlemen | 2026-12-10 | ransomlook |
-|  | SinoPhytoMed | the gentlemen | 2026-12-10 | ransomlook |
-|  | Table Rock | the gentlemen | 2026-12-10 | ransomlook |
-|  | Al Taiseer Aluminium | wallstreet | 2026-12-10 | ransomlook, ransomware.live |
-|  | World Class Industries | wallstreet | 2026-12-10 | ransomlook, ransomware.live |
-|  | Regus | takahashi | 2026-12-10 | ransomlook, ransomware.live |
-|  | Measurabl, Inc. | rhysida | 2026-12-10 | ransomlook, ransomware.live |
-|  | St. Louis Injury Attorneys | orova | 2026-12-10 | ransomlook, ransomware.live |
-|  | Mayer, Graff & Wallace, LLP | orova | 2026-12-10 | ransomlook, ransomware.live |
-|  | GrinOn Industries | orova | 2026-12-10 | ransomlook, ransomware.live |
-|  | Schmid Handels | the gentlemen | 2026-12-10 | ransomlook |
-|  | BODUM | the gentlemen | 2026-12-10 | ransomlook |
-|  | smalticeram.it | m3rx | 2026-12-10 | ransomlook, ransomware.live |
-|  | Management, Engineering & Contracting Kinshasa | hyflock | 2026-12-10 | ransomlook, ransomware.live |
-|  | Mexican Ministry of Energy | hyflock | 2026-12-10 | ransomlook, ransomware.live |
-|  | Kompanero Data Breach | hyflock | 2026-12-10 | ransomlook, ransomware.live |
-|  | Muras Baker Jones Limited | space bears | 2026-12-10 | ransomlook |
-|  | mypowellfirm.com | scarlettgroup | 2026-12-10 | ransomlook, ransomware.live |
-|  | Clickbus | whitearmor | 2026-12-10 | ransomlook, ransomware.live |
-|  | TERMOTECNICA INDUSTRIALE | thegentlemen | 2026-12-10 | ransomware.live |
-|  | Louisiana Court of Appeal Third Circuit | thegentlemen | 2026-12-10 | ransomware.live |
-|  | Ascend | thegentlemen | 2026-12-10 | ransomware.live |
-|  | Sanchez Sanchez Sociedade de Advogados | thegentlemen | 2026-12-10 | ransomware.live |
+|  | FreedomTo - 1K | alduin | 2026-12-11 | ransomlook |
+|  | Markel | everest | 2026-12-11 | ransomlook, ransomware.live |
+|  | Trucordia | inc ransom | 2026-12-11 | ransomlook |
+|  | NMCV Business | inc ransom | 2026-12-11 | ransomlook |
+|  | Labcorp Holdings Inc. | inception | 2026-12-11 | ransomlook, ransomware.live |
+|  | McCready Law | 2027 dataleaks | 2026-12-11 | ransomlook, ransomware.live |
+|  | Wolfsdorf Rosenthal | 2027 dataleaks | 2026-12-11 | ransomlook, ransomware.live |
+|  | Florida Financial Advisors | 2027 dataleaks | 2026-12-11 | ransomlook, ransomware.live |
+|  | AP Dermatology | 2027 dataleaks | 2026-12-11 | ransomlook, ransomware.live |
+|  | Ziegler | 2027 dataleaks | 2026-12-11 | ransomlook, ransomware.live |
+|  | Sellers Dorsey | 2027 dataleaks | 2026-12-11 | ransomlook, ransomware.live |
+|  | Lendistry | 2027 dataleaks | 2026-12-11 | ransomlook, ransomware.live |
+|  | Emaar Properties PJSC | obsoft | 2026-12-11 | ransomware.live |
+|  | Trucordia | incransom | 2026-12-11 | ransomware.live |
+|  | NMCV Business | incransom | 2026-12-11 | ransomware.live |
+|  | LBB Treuhand 🇩🇪 | bravox | 2026-12-10 | ransomlook |
+|  | Law Offices of Brian J Breiter | the gentlemen | 2026-12-10 | ransomlook |
+|  | Pentiuk, Couvreur & Kobiljak P.C. | pear | 2026-12-10 | ransomlook, ransomware.live |
+|  | Municipality of Alsbach-Hahnlein | rhysida | 2026-12-10 | ransomlook, ransomware.live |
+|  | 797 GB on a Napkin: A Full Breakdown of the doTERRA Hack | leaknet | 2026-12-10 | ransomlook |
+|  | tr***h.com | everstake | 2026-12-10 | ransomlook |
+|  | Michaels.com | azur group | 2026-12-10 | ransomlook |
+|  | Ask Telemarketing | rhysida | 2026-12-10 | ransomlook, ransomware.live |
+|  | Stadtbau Amberg | qilin | 2026-12-10 | ransomlook, ransomware.live |
+|  | Farah & Farah | 2027 dataleaks | 2026-12-10 | ransomlook, ransomware.live |
+|  | Kenya Airways | everest | 2026-12-10 | ransomlook, ransomware.live |
+|  | Ningbo Boway Alloy Material | eclipse | 2026-12-10 | ransomlook, ransomware.live |
+|  | Bati Group | qilin | 2026-12-10 | ransomlook, ransomware.live |
+|  | Patrick O'Connor & Associates, L.P. | aurora | 2026-12-10 | ransomlook, ransomware.live |
+|  | Gnsoft Co., Ltd. | metaencryptor | 2026-12-10 | ransomlook |
+|  | SM Information Co., Ltd. | metaencryptor | 2026-12-10 | ransomlook |
+|  | Escambia River Electric Cooperative (EREC) | metaencryptor | 2026-12-10 | ransomlook |
+|  | Re-Steel Supply Company, Inc. | metaencryptor | 2026-12-10 | ransomlook |
+|  | networking-baden.ch | ven0m | 2026-12-10 | ransomlook, ransomware.live |
+|  | Baldegg | ven0m | 2026-12-10 | ransomlook, ransomware.live |
+|  | Bio-Senf | ven0m | 2026-12-10 | ransomlook, ransomware.live |
+|  | wuk.ch | ven0m | 2026-12-10 | ransomlook, ransomware.live |
+|  | sk-aesthetics.ch | ven0m | 2026-12-10 | ransomlook, ransomware.live |
+|  | Jaybee | ven0m | 2026-12-10 | ransomlook, ransomware.live |
+|  | Asivbsa | ven0m | 2026-12-10 | ransomlook, ransomware.live |
+|  | Sportagon Gmbh | ven0m | 2026-12-10 | ransomlook, ransomware.live |
+|  | Global Aviation Training Services (ATS) Limited | aurora | 2026-12-10 | ransomlook, ransomware.live |
+|  | Pacific Capital | qilin | 2026-12-10 | ransomlook, ransomware.live |
+|  | Mekalerun | qilin | 2026-12-10 | ransomlook, ransomware.live |
+|  | FreedomTo | alduin | 2026-12-10 | ransomware.live |
+|  | LBB Treuhand | bravox | 2026-12-10 | ransomware.live |
+|  | emaar.ae | obsoft | 2026-12-10 | ransomware.live |
+|  | tr*****h.com | everstake | 2026-12-10 | ransomware.live |
+|  | Michaels.com | azur | 2026-12-10 | ransomware.live |
+|  | HollywoodHair.pl | sovcali | 2026-12-10 | ransomware.live |
