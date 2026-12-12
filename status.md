@@ -12,7 +12,7 @@
 |---|---|
 | ailock | 🟢 |
 | akira | 🟢 |
-| alduin | 🔴 |
+| alduin | 🟢 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
@@ -64,7 +64,7 @@
 | payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
-| play | 🟢 |
+| play | 🔴 |
 | puppeteer | 🔴 |
 | qilin | 🔴 |
 | ransomhouse | 🟢 |

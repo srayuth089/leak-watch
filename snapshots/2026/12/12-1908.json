@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-12",
+ "count": 19,
+ "items": [
+  {
+   "victim": "Donor Alliance",
+   "group": "rhysida",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "OCR",
+   "group": "rhysida",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "Fallon County Federal Credit Union",
+   "group": "akira",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "Bob Rogers Travel, Inc",
+   "group": "akira",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "First Stop Health",
+   "group": "redwire",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "Wellnite",
+   "group": "redwire",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "aafaq.ae",
+   "group": "lockbit5",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "Hunton Andrews Kurth",
+   "group": "leakeddata",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "Green Circle Growers",
+   "group": "majinahanashi",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "Cormeilles-en-Parisis",
+   "group": "majinahanashi",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "RW Dienstleistungs Group",
+   "group": "majinahanashi",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "WaterFund",
+   "group": "black x",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "redbridgedta.com",
+   "group": "scarlettgroup",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "coloradodefenders.us",
+   "group": "scarlettgroup",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "Tennsco",
+   "group": "wallstreet",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "busykid.com",
+   "group": "kotik",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "A***d",
+   "group": "silentvault",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "Hunton Andrews Kurth",
+   "group": "silentransomgroup",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-12 19:08"
+  },
+  {
+   "victim": "Anchor Glass Container Corporation",
+   "group": "silentvault",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-12 19:08"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "bavacai": true,
+   "beast": false,
+   "black_eris": false,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "byod": true,
+   "clop": true,
+   "dark_project": true,
+   "deadlock": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "eraleign_(apt73)": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": false,
+   "global_secret_group": true,
+   "h4x0r_laab": true,
+   "handsome_boy_hacking_club": false,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "panzer": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": false,
+   "puppeteer": false,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "scarlettgroup": true,
+   "securotrop": true,
+   "shard": true,
+   "space_bears": true,
+   "spirals": true,
+   "takahashi": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}
