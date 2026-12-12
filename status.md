@@ -1,4 +1,4 @@
-# Status 2026-12-11
+# Status 2026-12-12
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -12,7 +12,7 @@
 |---|---|
 | ailock | 🟢 |
 | akira | 🟢 |
-| alduin | 🟢 |
+| alduin | 🔴 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
@@ -29,7 +29,6 @@
 | clop | 🟢 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
-| direwolf | 🟢 |
 | doommageddon | 🟢 |
 | eclipse | 🟢 |
 | emperador | 🟢 |
@@ -58,13 +57,13 @@
 | netrunner | 🟢 |
 | nightspire | 🔴 |
 | obsoft | 🟢 |
+| onslaught | 🟢 |
 | orova | 🟢 |
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
 | payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
-| pixelleaks | 🟢 |
 | play | 🟢 |
 | puppeteer | 🔴 |
 | qilin | 🔴 |
@@ -73,6 +72,7 @@
 | rhysida | 🟢 |
 | scarlettgroup | 🟢 |
 | securotrop | 🟢 |
+| shard | 🟢 |
 | space_bears | 🟢 |
 | spirals | 🟢 |
 | takahashi | 🟢 |
