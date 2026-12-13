@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-13",
+ "count": 9,
+ "items": [
+  {
+   "victim": "sasol.com",
+   "group": "scarlettgroup",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 16:55"
+  },
+  {
+   "victim": "yanfeng.com",
+   "group": "scarlettgroup",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 16:55"
+  },
+  {
+   "victim": "Waste Cost Solutions",
+   "group": "pear",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-13 16:55"
+  },
+  {
+   "victim": "Southern Medical Corporation, Inc.",
+   "group": "pear",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-13 16:55"
+  },
+  {
+   "victim": "Physician Billing Solutions, LLC",
+   "group": "pear",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-13 16:55"
+  },
+  {
+   "victim": "Mississippi Department of Transportation",
+   "group": "pear",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-13 16:55"
+  },
+  {
+   "victim": "Everest Leak: 11 Companies, 5.6+ TB",
+   "group": "everest",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-13 16:55"
+  },
+  {
+   "victim": "Pôle Éco-conception - 5.6K",
+   "group": "alduin",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-13 16:55"
+  },
+  {
+   "victim": "Sun City Hilton Head Community Association",
+   "group": "shard",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-13 16:55"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "bavacai": true,
+   "beast": false,
+   "black_eris": false,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "byod": true,
+   "clop": false,
+   "dark_project": true,
+   "deadlock": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "eraleign_(apt73)": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": false,
+   "global_secret_group": true,
+   "h4x0r_laab": true,
+   "handsome_boy_hacking_club": false,
+   "hyflock": false,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "panzer": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": false,
+   "redwire": true,
+   "rhysida": true,
+   "scarlettgroup": true,
+   "securotrop": true,
+   "shard": true,
+   "space_bears": true,
+   "spirals": true,
+   "takahashi": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}

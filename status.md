@@ -12,12 +12,12 @@
 |---|---|
 | ailock | 🟢 |
 | akira | 🟢 |
-| alduin | 🔴 |
+| alduin | 🟢 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
 | azur_group | 🟢 |
-| bavacai | 🔴 |
+| bavacai | 🟢 |
 | beast | 🔴 |
 | black_eris | 🔴 |
 | black_nevas | 🟢 |
@@ -26,7 +26,7 @@
 | brain_cipher | 🟢 |
 | bravox | 🟢 |
 | byod | 🟢 |
-| clop | 🟢 |
+| clop | 🔴 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
 | doommageddon | 🟢 |
@@ -40,7 +40,7 @@
 | global_secret_group | 🟢 |
 | h4x0r_laab | 🟢 |
 | handsome_boy_hacking_club | 🔴 |
-| hyflock | 🟢 |
+| hyflock | 🔴 |
 | iah647 | 🟢 |
 | inc_ransom | 🟢 |
 | inception | 🟢 |
@@ -61,12 +61,12 @@
 | orova | 🟢 |
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
-| payload | 🔴 |
+| payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
 | qilin | 🔴 |
-| ransomhouse | 🟢 |
+| ransomhouse | 🔴 |
 | redwire | 🟢 |
 | rhysida | 🟢 |
 | scarlettgroup | 🟢 |
