@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/12-1908.md](snapshots/2026/12/12-1908.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/13-0935.md](snapshots/2026/12/13-0935.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-12 19:08 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-13 09:35 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,26 +32,34 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (19 new)
+## This run (27 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | Donor Alliance | rhysida | 2026-12-12 | ransomlook, ransomware.live |
-|  | OCR | rhysida | 2026-12-12 | ransomlook, ransomware.live |
-|  | Fallon County Federal Credit Union | akira | 2026-12-12 | ransomlook, ransomware.live |
-|  | Bob Rogers Travel, Inc | akira | 2026-12-12 | ransomlook, ransomware.live |
-|  | First Stop Health | redwire | 2026-12-12 | ransomlook, ransomware.live |
-|  | Wellnite | redwire | 2026-12-12 | ransomlook, ransomware.live |
-|  | aafaq.ae | lockbit5 | 2026-12-12 | ransomlook, ransomware.live |
-|  | Hunton Andrews Kurth | leakeddata | 2026-12-12 | ransomlook |
-|  | Green Circle Growers | majinahanashi | 2026-12-12 | ransomlook |
-|  | Cormeilles-en-Parisis | majinahanashi | 2026-12-12 | ransomlook |
-|  | RW Dienstleistungs Group | majinahanashi | 2026-12-12 | ransomlook |
-|  | WaterFund | black x | 2026-12-12 | ransomlook, ransomware.live |
-|  | redbridgedta.com | scarlettgroup | 2026-12-12 | ransomlook, ransomware.live |
-|  | coloradodefenders.us | scarlettgroup | 2026-12-12 | ransomlook, ransomware.live |
-|  | Tennsco | wallstreet | 2026-12-12 | ransomlook, ransomware.live |
-|  | busykid.com | kotik | 2026-12-12 | ransomlook, ransomware.live |
-|  | A***d | silentvault | 2026-12-12 | ransomware.live |
-|  | Hunton Andrews Kurth | silentransomgroup | 2026-12-12 | ransomware.live |
-|  | Anchor Glass Container Corporation | silentvault | 2026-12-12 | ransomware.live |
+|  | marchofdimes.org | scarlettgroup | 2026-12-13 | ransomlook, ransomware.live |
+|  | Arthrex | inception | 2026-12-13 | ransomlook, ransomware.live |
+|  | Carvana Co. | inception | 2026-12-13 | ransomlook, ransomware.live |
+|  | Valmet Oyj | falcon | 2026-12-12 | ransomlook, ransomware.live |
+|  | 460 Realty | anubis | 2026-12-12 | ransomlook, ransomware.live |
+|  | Charlie Crane Paris - 8.9GB | alduin | 2026-12-12 | ransomlook |
+|  | The Recreational Group | qilin | 2026-12-12 | ransomlook, ransomware.live |
+|  | Process Technology Solutions | orova | 2026-12-12 | ransomlook, ransomware.live |
+|  | James W. Fowler | interlock | 2026-12-12 | ransomlook, ransomware.live |
+|  | Directions Group | interlock | 2026-12-12 | ransomlook, ransomware.live |
+|  | Druckerei Bloch AG 🇨🇭 | bravox | 2026-12-12 | ransomlook |
+|  | Luminous FZCO | orova | 2026-12-12 | ransomlook, ransomware.live |
+|  | The Dazzle International | orova | 2026-12-12 | ransomlook, ransomware.live |
+|  | Pure Grown Diamonds | orova | 2026-12-12 | ransomlook, ransomware.live |
+|  | Biztech Care Callcenters Service | orova | 2026-12-12 | ransomlook, ransomware.live |
+|  | State of Alberta (Canada) | azur group | 2026-12-12 | ransomlook |
+|  | The Bradley  Law Firm | orova | 2026-12-12 | ransomlook |
+|  | XPRESSIONS Of Me Jewellery Trading LLC | orova | 2026-12-12 | ransomlook, ransomware.live |
+|  | Grown Gems Private Limited | orova | 2026-12-12 | ransomlook, ransomware.live |
+|  | Pure Cultured Diamonds LLP | orova | 2026-12-12 | ransomlook, ransomware.live |
+|  | Dentaurum | qilin | 2026-12-12 | ransomlook, ransomware.live |
+|  | COPAG | the gentlemen | 2026-12-12 | ransomlook |
+|  | Pôle Éco-conception | alduin | 2026-12-12 | ransomware.live |
+|  | Charlie Crane Paris | alduin | 2026-12-12 | ransomware.live |
+|  | Druckerei Bloch AG | bravox | 2026-12-12 | ransomware.live |
+|  | State of Alberta (Canada) | azur | 2026-12-12 | ransomware.live |
+|  | The Bradley Law Firm | orova | 2026-12-12 | ransomware.live |

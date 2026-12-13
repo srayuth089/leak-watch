@@ -1,4 +1,4 @@
-# Status 2026-12-12
+# Status 2026-12-13
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -12,12 +12,12 @@
 |---|---|
 | ailock | 🟢 |
 | akira | 🟢 |
-| alduin | 🟢 |
+| alduin | 🔴 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
 | azur_group | 🟢 |
-| bavacai | 🟢 |
+| bavacai | 🔴 |
 | beast | 🔴 |
 | black_eris | 🔴 |
 | black_nevas | 🟢 |
@@ -61,11 +61,10 @@
 | orova | 🟢 |
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
-| payload | 🟢 |
+| payload | 🔴 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
-| play | 🔴 |
-| puppeteer | 🔴 |
+| play | 🟢 |
 | qilin | 🔴 |
 | ransomhouse | 🟢 |
 | redwire | 🟢 |

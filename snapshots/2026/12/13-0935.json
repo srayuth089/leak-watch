@@ -1,0 +1,440 @@
+{
+ "date": "2026-12-13",
+ "count": 27,
+ "items": [
+  {
+   "victim": "marchofdimes.org",
+   "group": "scarlettgroup",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Arthrex",
+   "group": "inception",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Carvana Co.",
+   "group": "inception",
+   "date": "2026-12-13",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Valmet Oyj",
+   "group": "falcon",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "460 Realty",
+   "group": "anubis",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Charlie Crane Paris - 8.9GB",
+   "group": "alduin",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "The Recreational Group",
+   "group": "qilin",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Process Technology Solutions",
+   "group": "orova",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "James W. Fowler",
+   "group": "interlock",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Directions Group",
+   "group": "interlock",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Druckerei Bloch AG 🇨🇭",
+   "group": "bravox",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Luminous FZCO",
+   "group": "orova",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "The Dazzle International",
+   "group": "orova",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Pure Grown Diamonds",
+   "group": "orova",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Biztech Care Callcenters Service",
+   "group": "orova",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "State of Alberta (Canada)",
+   "group": "azur group",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "The Bradley  Law Firm",
+   "group": "orova",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "XPRESSIONS Of Me Jewellery Trading LLC",
+   "group": "orova",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Grown Gems Private Limited",
+   "group": "orova",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Pure Cultured Diamonds LLP",
+   "group": "orova",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Dentaurum",
+   "group": "qilin",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "COPAG",
+   "group": "the gentlemen",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Pôle Éco-conception",
+   "group": "alduin",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Charlie Crane Paris",
+   "group": "alduin",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "Druckerei Bloch AG",
+   "group": "bravox",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "State of Alberta (Canada)",
+   "group": "azur",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-13 09:35"
+  },
+  {
+   "victim": "The Bradley Law Firm",
+   "group": "orova",
+   "date": "2026-12-12",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-13 09:35"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "ailock": true,
+   "akira": true,
+   "alduin": false,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "bavacai": false,
+   "beast": false,
+   "black_eris": false,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "byod": true,
+   "clop": true,
+   "dark_project": true,
+   "deadlock": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "eraleign_(apt73)": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": false,
+   "global_secret_group": true,
+   "h4x0r_laab": true,
+   "handsome_boy_hacking_club": false,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "panzer": true,
+   "payload": false,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "scarlettgroup": true,
+   "securotrop": true,
+   "shard": true,
+   "space_bears": true,
+   "spirals": true,
+   "takahashi": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}
