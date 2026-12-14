@@ -1,4 +1,4 @@
-# Status 2026-12-13
+# Status 2026-12-14
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -18,7 +18,6 @@
 | aurora | 🟢 |
 | azur_group | 🟢 |
 | bavacai | 🟢 |
-| beast | 🔴 |
 | black_eris | 🔴 |
 | black_nevas | 🟢 |
 | black_x | 🟢 |
@@ -26,10 +25,10 @@
 | brain_cipher | 🟢 |
 | bravox | 🟢 |
 | byod | 🟢 |
-| clop | 🔴 |
+| clop | 🟢 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
-| doommageddon | 🟢 |
+| doommageddon | 🔴 |
 | eclipse | 🟢 |
 | emperador | 🟢 |
 | eraleign_(apt73) | 🟢 |
@@ -40,7 +39,7 @@
 | global_secret_group | 🟢 |
 | h4x0r_laab | 🟢 |
 | handsome_boy_hacking_club | 🔴 |
-| hyflock | 🔴 |
+| hyflock | 🟢 |
 | iah647 | 🟢 |
 | inc_ransom | 🟢 |
 | inception | 🟢 |
@@ -59,14 +58,14 @@
 | obsoft | 🟢 |
 | onslaught | 🟢 |
 | orova | 🟢 |
-| osiris2026 | 🟢 |
+| osiris2026 | 🔴 |
 | panzer | 🟢 |
-| payload | 🟢 |
+| payload | 🔴 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
 | qilin | 🔴 |
-| ransomhouse | 🔴 |
+| ransomhouse | 🟢 |
 | redwire | 🟢 |
 | rhysida | 🟢 |
 | scarlettgroup | 🟢 |
