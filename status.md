@@ -58,9 +58,9 @@
 | obsoft | 🟢 |
 | onslaught | 🟢 |
 | orova | 🟢 |
-| osiris2026 | 🔴 |
+| osiris2026 | 🟢 |
 | panzer | 🟢 |
-| payload | 🔴 |
+| payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
