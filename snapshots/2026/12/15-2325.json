@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-15",
+ "count": 20,
+ "items": [
+  {
+   "victim": "MEDXJORDAN",
+   "group": "sanguis",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "PINTU FINTECH",
+   "group": "sanguis",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "BSH BAHRAIN HOSPITAL",
+   "group": "sanguis",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "BIOLAB / PAYFORT MERGED",
+   "group": "sanguis",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "RHRS Law Firm",
+   "group": "barracuda",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "City of South Portland",
+   "group": "barracuda",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "Becker & Poliakoff",
+   "group": "syntax",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "fijisportclub.ru",
+   "group": "gorgona",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "Family Medical Center",
+   "group": "genesis",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "John Hargreaves LTD (A part of Palm Grouppe)",
+   "group": "genesis",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "Softlogic Life",
+   "group": "genesis",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "ABB interieurs",
+   "group": "rhysida",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "PSK Holding Group Co., Ltd",
+   "group": "qilin",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "State of Alberta [UPDATE]",
+   "group": "azur group",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "Mineracao Santa Edwiges Extracao E Britamento Ltda",
+   "group": "bavacai",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "Fives Group",
+   "group": "takahashi",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "Brillio",
+   "group": "takahashi",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "Bickery",
+   "group": "payload",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "State of Alberta [UPDATE]",
+   "group": "azur",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-15 23:25"
+  },
+  {
+   "victim": "Mineracao Santa Edwiges Extracao E Britamento Ltda",
+   "group": "medusalocker",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-15 23:25"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": false,
+   "bavacai": true,
+   "black_eris": false,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "byod": false,
+   "clop": false,
+   "dark_project": true,
+   "deadlock": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "gargona": true,
+   "genesis": true,
+   "global_secret_group": true,
+   "gorgona": true,
+   "h4x0r_laab": true,
+   "handsome_boy_hacking_club": false,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": false,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": false,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "securotrop": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}
