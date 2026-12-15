@@ -1,4 +1,4 @@
-# Status 2026-12-14
+# Status 2026-12-15
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -30,11 +30,12 @@
 | deadlock | 🟢 |
 | doommageddon | 🔴 |
 | eclipse | 🟢 |
-| emperador | 🟢 |
-| eraleign_(apt73) | 🟢 |
+| emperador | 🔴 |
+| endzone | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
 | falcon | 🟢 |
+| gargona | 🟢 |
 | genesis | 🔴 |
 | global_secret_group | 🟢 |
 | h4x0r_laab | 🟢 |
@@ -59,8 +60,7 @@
 | onslaught | 🟢 |
 | orova | 🟢 |
 | osiris2026 | 🟢 |
-| panzer | 🟢 |
-| payload | 🟢 |
+| payload | 🔴 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
@@ -71,10 +71,11 @@
 | scarlettgroup | 🟢 |
 | securotrop | 🟢 |
 | shard | 🟢 |
+| shiba | 🟢 |
 | space_bears | 🟢 |
 | spirals | 🟢 |
+| sub-rosa | 🟢 |
 | takahashi | 🟢 |
-| termite | 🟢 |
 | the_gentlemen | 🟢 |
 | ven0m | 🟢 |
 | vexy | 🟢 |
