@@ -1,4 +1,4 @@
-# Status 2026-12-16
+# Status 2026-12-17
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -12,21 +12,19 @@
 |---|---|
 | ailock | 🟢 |
 | akira | 🟢 |
-| alduin | 🟢 |
+| alduin | 🔴 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
 | azur_group | 🟢 |
 | barracuda | 🔴 |
 | bavacai | 🟢 |
-| black_eris | 🔴 |
 | black_nevas | 🟢 |
 | black_x | 🟢 |
 | booba_team | 🟢 |
 | brain_cipher | 🟢 |
 | bravox | 🟢 |
 | byod | 🔴 |
-| clop | 🟢 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
 | doommageddon | 🟢 |
@@ -36,7 +34,7 @@
 | everest | 🔴 |
 | everstake | 🟢 |
 | falcon | 🟢 |
-| genesis | 🔴 |
+| genesis | 🟢 |
 | global_secret_group | 🟢 |
 | gorgona | 🟢 |
 | h4x0r_laab | 🟢 |
@@ -52,16 +50,16 @@
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
+| memory_hole | 🟢 |
 | metaencryptor | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |
-| netrunner | 🟢 |
 | nightspire | 🔴 |
 | obsoft | 🟢 |
 | onslaught | 🟢 |
 | orova | 🟢 |
 | osiris2026 | 🟢 |
-| payload | 🔴 |
+| payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
@@ -69,6 +67,7 @@
 | ransomhouse | 🟢 |
 | redwire | 🟢 |
 | rhysida | 🟢 |
+| run_some_wares | 🟢 |
 | sanguis | 🟢 |
 | scarlettgroup | 🟢 |
 | securotrop | 🟢 |
