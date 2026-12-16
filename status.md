@@ -1,4 +1,4 @@
-# Status 2026-12-15
+# Status 2026-12-16
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -26,7 +26,7 @@
 | brain_cipher | 🟢 |
 | bravox | 🟢 |
 | byod | 🔴 |
-| clop | 🔴 |
+| clop | 🟢 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
 | doommageddon | 🟢 |
@@ -36,8 +36,7 @@
 | everest | 🔴 |
 | everstake | 🟢 |
 | falcon | 🟢 |
-| gargona | 🟢 |
-| genesis | 🟢 |
+| genesis | 🔴 |
 | global_secret_group | 🟢 |
 | gorgona | 🟢 |
 | h4x0r_laab | 🟢 |
@@ -55,14 +54,14 @@
 | m3rx | 🟢 |
 | metaencryptor | 🟢 |
 | morpheus | 🟢 |
-| n0n | 🔴 |
+| n0n | 🟢 |
 | netrunner | 🟢 |
 | nightspire | 🔴 |
 | obsoft | 🟢 |
 | onslaught | 🟢 |
 | orova | 🟢 |
-| osiris2026 | 🔴 |
-| payload | 🟢 |
+| osiris2026 | 🟢 |
+| payload | 🔴 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
@@ -80,6 +79,7 @@
 | sub-rosa | 🟢 |
 | syntax | 🟢 |
 | takahashi | 🟢 |
+| tempest | 🟢 |
 | the_gentlemen | 🟢 |
 | ven0m | 🟢 |
 | vexy | 🟢 |

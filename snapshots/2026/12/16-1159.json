@@ -1,0 +1,1053 @@
+{
+ "date": "2026-12-16",
+ "count": 78,
+ "items": [
+  {
+   "victim": "BIONIQ HEALTH",
+   "group": "tempest",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "LUNDBECK (H. LUNDBECK A/S)",
+   "group": "tempest",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "VAKILSEARCH",
+   "group": "tempest",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "SPORTS BIKE SHOP",
+   "group": "tempest",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "HAPPENSTANCE + UNLIMITED EDUCATION",
+   "group": "tempest",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "ONTHEHUB / KIVUTO",
+   "group": "tempest",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "ONE.STORE / MORPHEUSONE",
+   "group": "tempest",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "MAYO CLINIC (ROCHESTER)",
+   "group": "tempest",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Lincoln Gustafson & Cercos",
+   "group": "wallstreet",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Vanda Pharmaceuticals",
+   "group": "vortex",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "ClinChoice Inc",
+   "group": "vortex",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Veracyte, Inc.",
+   "group": "vortex",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "BioMarin",
+   "group": "vortex",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "R. S. & Associates, CPA-PSC.",
+   "group": "anubis",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Conrad, Burnett, Norris, & Gordon, LLC",
+   "group": "anubis",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Grupo Prilux",
+   "group": "aoqin leaks",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "pmp inc",
+   "group": "inc ransom",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Wi____ L__ F___",
+   "group": "sub-rosa",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Grupo Prilux",
+   "group": "aoqin",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Avionics Test & Analysis Corporation",
+   "group": "inc ransom",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "BirdDog Media",
+   "group": "spirals",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Assured Storm Protection",
+   "group": "play",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Nuso",
+   "group": "play",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Western Water",
+   "group": "play",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "megapalacehotel.com",
+   "group": "gorgona",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "A la mode",
+   "group": "play",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "DefineX",
+   "group": "qilin",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "nshealth.ca",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "pelotongroup.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "railpros.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "scentsy.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "sperohealth.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "winona.edu",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "yp.ca",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "montereyfinancial.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "curanahealth.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "uslawshield.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "welspun.com",
+   "group": "scarlettgroup",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "atlashp.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "cantexcc.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "careoptionsforkids.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "ccsmed.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "ceenta.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "ecintl.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "flastergreenberg.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "gocitywide.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "harrisonllp.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "hhfamily.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "liveops.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "meadhunt.com",
+   "group": "brain cipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "aventon.com",
+   "group": "lockbit5",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Town of East Greenwich",
+   "group": "inc ransom",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "BIOLAB / PAYFORT",
+   "group": "sanguis",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "pmp inc",
+   "group": "incransom",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Avionics Test & Analysis Corporation",
+   "group": "incransom",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "liveops.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "meadhunt.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "nshealth.ca",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "pelotongroup.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "railpros.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "scentsy.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "sperohealth.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "winona.edu",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "yp.ca",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "montereyfinancial.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "curanahealth.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "uslawshield.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "atlashp.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "cantexcc.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "careoptionsforkids.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "ccsmed.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "ceenta.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "ecintl.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "flastergreenberg.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "gocitywide.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "harrisonllp.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "hhfamily.com",
+   "group": "braincipher",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-16 11:59"
+  },
+  {
+   "victim": "Town of East Greenwich",
+   "group": "incransom",
+   "date": "2026-12-15",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 11:59"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": false,
+   "bavacai": true,
+   "black_eris": false,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "byod": false,
+   "clop": true,
+   "dark_project": true,
+   "deadlock": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": false,
+   "global_secret_group": true,
+   "gorgona": true,
+   "h4x0r_laab": true,
+   "handsome_boy_hacking_club": false,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "payload": false,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "securotrop": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "tempest": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}
