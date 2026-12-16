@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-16",
+ "count": 10,
+ "items": [
+  {
+   "victim": "Inspiria, Inc.",
+   "group": "aurora",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-16 17:05"
+  },
+  {
+   "victim": "rt******ie.ru",
+   "group": "gorgona",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-16 17:05"
+  },
+  {
+   "victim": "Aereo Leste",
+   "group": "rhysida",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-16 17:05"
+  },
+  {
+   "victim": "cc***l.com",
+   "group": "everstake",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 17:05"
+  },
+  {
+   "victim": "C.R. Laurence Co., Inc.",
+   "group": "vortex",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-16 17:05"
+  },
+  {
+   "victim": "Hoglund & Mrozik, P.L.L.C.",
+   "group": "aurora",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 17:05"
+  },
+  {
+   "victim": "cc*****l.com",
+   "group": "everstake",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 17:05"
+  },
+  {
+   "victim": "IPHOST.GR",
+   "group": "tempest",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 17:05"
+  },
+  {
+   "victim": "FREELANCE.NL",
+   "group": "tempest",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 17:05"
+  },
+  {
+   "victim": "CYNTEXA / ALL SPECIALTY UNDERWRITING",
+   "group": "tempest",
+   "date": "2026-12-16",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-16 17:05"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": false,
+   "bavacai": true,
+   "black_eris": false,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "byod": false,
+   "clop": true,
+   "dark_project": true,
+   "deadlock": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": false,
+   "global_secret_group": true,
+   "gorgona": true,
+   "h4x0r_laab": true,
+   "handsome_boy_hacking_club": false,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "payload": false,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "securotrop": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "tempest": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}
