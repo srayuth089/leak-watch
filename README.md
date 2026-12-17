@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/17-0958.md](snapshots/2026/12/17-0958.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/18-0004.md](snapshots/2026/12/18-0004.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-17 09:58 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-18 00:04 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,57 +32,57 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (61 new)
+## This run (204 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | Catalyst MedTech | vortex | 2026-12-17 | ransomlook, ransomware.live |
-|  | Grifols | vortex | 2026-12-17 | ransomlook, ransomware.live |
-|  | InterCity Agency | genesis | 2026-12-17 | ransomlook, ransomware.live |
-|  | https://bottomleyfarms.com/ | termite | 2026-12-17 | ransomlook |
-|  | COPAG | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Pentiuk Couvreur Kobiljak P C | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Lackas | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Associated Medical Professionals | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Ziebart | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Trevali | thegentlemen | 2026-12-17 | ransomware.live |
-|  | SDG Group | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Diamonds Factory | thegentlemen | 2026-12-17 | ransomware.live |
-|  | COSENTINO | thegentlemen | 2026-12-17 | ransomware.live |
-|  | BioCatch | thegentlemen | 2026-12-17 | ransomware.live |
-|  | ABIOMED | thegentlemen | 2026-12-17 | ransomware.live |
-|  | National Chimney | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Ezgi Tekstil | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Opus Technologies | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Philippine British Assurance | thegentlemen | 2026-12-17 | ransomware.live |
-|  | The Spine and Orthopedic Center | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Shock Tech | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Quadient Neopost | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Zones | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Digital Realty | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Cemex | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Big Y | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Bahri | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Advantech | thegentlemen | 2026-12-17 | ransomware.live |
-|  | ACWA Power | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Coca-Cola | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Vale | thegentlemen | 2026-12-17 | ransomware.live |
-|  | SAS | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Tokyo Century | thegentlemen | 2026-12-17 | ransomware.live |
-|  | NORR Group | thegentlemen | 2026-12-17 | ransomware.live |
-|  | Intel | thegentlemen | 2026-12-17 | ransomware.live |
-|  | kmkconsultinginc.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | kolster.fi | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | legacyhealthllc.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | legalaid.nsw.gov.au | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | liakaslaw.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | lifespacecommunities.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | majesticcare.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | manniksmithgroup.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | marylandattorneygeneral.gov | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | metrofin.com.au | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | miorthosurgeons.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | muh.org.au | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | nayax.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | nshorehc.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | pageexecutive.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | Prima Assicurazioni | n0n | 2026-12-17 | ransomlook, ransomware.live |
+|  | PWX Solutions | morpheus | 2026-12-17 | ransomlook, ransomware.live |
+|  | Gateway Medical Associates | booba team | 2026-12-17 | ransomlook |
+|  | Signal Craft Technologies | qilin | 2026-12-17 | ransomlook, ransomware.live |
+|  | Digitec Galaxus | syntax | 2026-12-17 | ransomlook, ransomware.live |
+|  | Marshall Municipal Utilities | qilin | 2026-12-17 | ransomlook, ransomware.live |
+|  | Vision Products | ailock | 2026-12-17 | ransomlook, ransomware.live |
+|  | LanzaTech | ailock | 2026-12-17 | ransomlook, ransomware.live |
+|  | parishmgt.com | m3rx | 2026-12-17 | ransomlook, ransomware.live |
+|  | batafav | bavacai | 2026-12-17 | ransomlook |
+|  | bayaoah | bavacai | 2026-12-17 | ransomlook |
+|  | badauau | bavacai | 2026-12-17 | ransomlook |
+|  | babanau | bavacai | 2026-12-17 | ransomlook |
+|  | baragat | bavacai | 2026-12-17 | ransomlook |
+|  | bavajah | bavacai | 2026-12-17 | ransomlook |
+|  | bapahat | bavacai | 2026-12-17 | ransomlook |
+|  | Abdulla Masood Gen Tr | bavacai | 2026-12-17 | ransomlook |
+|  | bawayah | bavacai | 2026-12-17 | ransomlook |
+|  | batadah | bavacai | 2026-12-17 | ransomlook |
+|  | Superp Comercial De Alimentos Ltda Me | bavacai | 2026-12-17 | ransomlook |
+|  | babasaa | bavacai | 2026-12-17 | ransomlook |
+|  | aayabaz | bavacai | 2026-12-17 | ransomlook |
+|  | bagaoab | bavacai | 2026-12-17 | ransomlook |
+|  | bacasab | bavacai | 2026-12-17 | ransomlook |
+|  | bacarab | bavacai | 2026-12-17 | ransomlook |
+|  | bacavab | bavacai | 2026-12-17 | ransomlook |
+|  | baxadaa | bavacai | 2026-12-17 | ransomlook |
+|  | baxahaa | bavacai | 2026-12-17 | ransomlook |
+|  | bawafaa | bavacai | 2026-12-17 | ransomlook |
+|  | bawavaa | bavacai | 2026-12-17 | ransomlook |
+|  | Conectubos Atacado Ltda Epp | bavacai | 2026-12-17 | ransomlook |
+|  | baranah | bavacai | 2026-12-17 | ransomlook |
+|  | Escala Agro Logistica Ltda | bavacai | 2026-12-17 | ransomlook |
+|  | aaqabay | bavacai | 2026-12-17 | ransomlook |
+|  | Ati | bavacai | 2026-12-17 | ransomlook |
+|  | aarazay | bavacai | 2026-12-17 | ransomlook |
+|  | aarayay | bavacai | 2026-12-17 | ransomlook |
+|  | aapatay | bavacai | 2026-12-17 | ransomlook |
+|  | Emporio Rodrigues Comercio De Alimentos Ltda | bavacai | 2026-12-17 | ransomlook |
+|  | balaqah | bavacai | 2026-12-17 | ransomlook |
+|  | bamalad | bavacai | 2026-12-17 | ransomlook |
+|  | Damo & Mari Confeccoes | bavacai | 2026-12-17 | ransomlook |
+|  | baxatad | bavacai | 2026-12-17 | ransomlook |
+|  | bakaqah | bavacai | 2026-12-17 | ransomlook |
+|  | bapagad | bavacai | 2026-12-17 | ransomlook |
+|  | bapakad | bavacai | 2026-12-17 | ransomlook |
+|  | bataoai | bavacai | 2026-12-17 | ransomlook |
+|  | bapazab | bavacai | 2026-12-17 | ransomlook |
+|  | Assa Abloy Level | bavacai | 2026-12-17 | ransomlook |
+|  | F A Larios E Cia Ltda | bavacai | 2026-12-17 | ransomlook |

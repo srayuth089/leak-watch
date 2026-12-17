@@ -1,4 +1,4 @@
-# Status 2026-12-17
+# Status 2026-12-18
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -19,26 +19,23 @@
 | azur_group | 🟢 |
 | barracuda | 🔴 |
 | bavacai | 🟢 |
-| black_nevas | 🟢 |
+| black_nevas | 🔴 |
 | black_x | 🟢 |
 | booba_team | 🟢 |
 | brain_cipher | 🟢 |
 | bravox | 🟢 |
-| byod | 🔴 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
-| doommageddon | 🟢 |
 | eclipse | 🟢 |
 | emperador | 🟢 |
 | endzone | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
 | falcon | 🟢 |
-| genesis | 🟢 |
+| genesis | 🔴 |
 | global_secret_group | 🟢 |
 | gorgona | 🟢 |
 | h4x0r_laab | 🟢 |
-| handsome_boy_hacking_club | 🔴 |
 | hyflock | 🟢 |
 | iah647 | 🟢 |
 | inc_ransom | 🟢 |
@@ -58,7 +55,7 @@
 | obsoft | 🟢 |
 | onslaught | 🟢 |
 | orova | 🟢 |
-| osiris2026 | 🔴 |
+| osiris2026 | 🟢 |
 | payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
@@ -67,10 +64,9 @@
 | ransomhouse | 🟢 |
 | redwire | 🟢 |
 | rhysida | 🟢 |
-| run_some_wares | 🟢 |
+| run_some_wares | 🔴 |
 | sanguis | 🟢 |
 | scarlettgroup | 🟢 |
-| securotrop | 🟢 |
 | shard | 🟢 |
 | shiba | 🟢 |
 | space_bears | 🟢 |
