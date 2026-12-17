@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/17-0310.md](snapshots/2026/12/17-0310.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/17-0958.md](snapshots/2026/12/17-0958.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-17 03:10 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-17 09:58 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,57 +32,57 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (116 new)
+## This run (61 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | Ardian | whitearmor | 2026-12-16 | ransomlook, ransomware.live |
-|  | FreedomSoft 303, LLC | pear | 2026-12-16 | ransomlook, ransomware.live |
-|  | Norlee Group | payoutsking | 2026-12-16 | ransomlook |
-|  | R. S. & Associates, CPA-PSC | anubis | 2026-12-16 | ransomlook, ransomware.live |
-|  | IRCCS Ospedale San Raffaele | anubis | 2026-12-16 | ransomlook, ransomware.live |
-|  | Atlantis Management Group | qilin | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #404 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #403 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #402 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #401 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #400 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #399 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #398 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #397 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #396 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #395 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #394 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #393 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #392 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #391 | n0n | 2026-12-16 | ransomlook, ransomware.live |
-|  | geldards.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | hcrlaw.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | hearing.com.au | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | hglaw.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | hilgerslaw.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | howardkennedy.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | infinityrehab.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | inspyrsolutions.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | intersolutions.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
-|  | aerasmedical.com | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | autointel.io | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | thepropertycrew.co.uk | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | The Accounting & Business Coach LLC | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | clinsoftware.com | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | mikadomtl.com | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | kptc.com.kw | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | gsdds.com | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | iyelo.com | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | Hospital Santa Teresinha | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | windroseclinic.com | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | fzr.ch | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | supereagle.net | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | briochesthomas.com | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | bom.gov.au | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | Biodiff | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | acc-columbiajet.com | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | loadxpert | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | veritycloud.com | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | 7efficace.be | memory hole | 2026-12-16 | ransomlook, ransomware.live |
-|  | Company #390 | n0n | 2026-12-16 | ransomlook, ransomware.live |
+|  | Catalyst MedTech | vortex | 2026-12-17 | ransomlook, ransomware.live |
+|  | Grifols | vortex | 2026-12-17 | ransomlook, ransomware.live |
+|  | InterCity Agency | genesis | 2026-12-17 | ransomlook, ransomware.live |
+|  | https://bottomleyfarms.com/ | termite | 2026-12-17 | ransomlook |
+|  | COPAG | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Pentiuk Couvreur Kobiljak P C | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Lackas | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Associated Medical Professionals | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Ziebart | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Trevali | thegentlemen | 2026-12-17 | ransomware.live |
+|  | SDG Group | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Diamonds Factory | thegentlemen | 2026-12-17 | ransomware.live |
+|  | COSENTINO | thegentlemen | 2026-12-17 | ransomware.live |
+|  | BioCatch | thegentlemen | 2026-12-17 | ransomware.live |
+|  | ABIOMED | thegentlemen | 2026-12-17 | ransomware.live |
+|  | National Chimney | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Ezgi Tekstil | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Opus Technologies | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Philippine British Assurance | thegentlemen | 2026-12-17 | ransomware.live |
+|  | The Spine and Orthopedic Center | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Shock Tech | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Quadient Neopost | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Zones | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Digital Realty | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Cemex | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Big Y | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Bahri | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Advantech | thegentlemen | 2026-12-17 | ransomware.live |
+|  | ACWA Power | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Coca-Cola | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Vale | thegentlemen | 2026-12-17 | ransomware.live |
+|  | SAS | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Tokyo Century | thegentlemen | 2026-12-17 | ransomware.live |
+|  | NORR Group | thegentlemen | 2026-12-17 | ransomware.live |
+|  | Intel | thegentlemen | 2026-12-17 | ransomware.live |
+|  | kmkconsultinginc.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | kolster.fi | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | legacyhealthllc.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | legalaid.nsw.gov.au | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | liakaslaw.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | lifespacecommunities.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | majesticcare.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | manniksmithgroup.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | marylandattorneygeneral.gov | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | metrofin.com.au | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | miorthosurgeons.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | muh.org.au | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | nayax.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | nshorehc.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |
+|  | pageexecutive.com | 2027 dataleaks | 2026-12-16 | ransomlook, ransomware.live |

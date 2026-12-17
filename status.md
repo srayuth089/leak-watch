@@ -12,7 +12,7 @@
 |---|---|
 | ailock | 🟢 |
 | akira | 🟢 |
-| alduin | 🔴 |
+| alduin | 🟢 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
@@ -50,7 +50,7 @@
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
-| memory_hole | 🟢 |
+| memory_hole | 🔴 |
 | metaencryptor | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |
@@ -58,7 +58,7 @@
 | obsoft | 🟢 |
 | onslaught | 🟢 |
 | orova | 🟢 |
-| osiris2026 | 🟢 |
+| osiris2026 | 🔴 |
 | payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
@@ -79,6 +79,7 @@
 | syntax | 🟢 |
 | takahashi | 🟢 |
 | tempest | 🟢 |
+| termite | 🟢 |
 | the_gentlemen | 🟢 |
 | ven0m | 🟢 |
 | vexy | 🟢 |
