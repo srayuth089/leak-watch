@@ -1,0 +1,1330 @@
+{
+ "date": "2026-12-18",
+ "count": 102,
+ "items": [
+  {
+   "victim": "Response regarding the recent CloudSEK article",
+   "group": "whitearmor",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Shelby County, Indiana",
+   "group": "rhysida",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "I****p",
+   "group": "payoutsking",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "VP Lending",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "CIA DO MARMORE",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Water Resources Management Authority (Zambia)",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Iwatani Corporation",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Théâtre français de Toronto",
+   "group": "wallstreet",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Nanc Contabilidade",
+   "group": "rhysida",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "kreiskrankenhaus-greiz.de",
+   "group": "inc ransom",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "www.issep.be",
+   "group": "inc ransom",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Hoodoo Ski Area",
+   "group": "climax",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "APPTechnology Experts, Inc.",
+   "group": "climax",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Lpo Jean Moulin Beziers",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Hawaii Real Estate Loan Document Archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "BSP Equity Trade Documents",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "IT Infrastructure Monitoring Archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "File server document dump",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Rang Tatva LLP",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Rumahduit property data export archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "NPrinting System Logs and Stock Reports",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "MCG Impianti Fumari",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Sales and Shipping Documentation Archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Brazilian company document dump",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Suzhou Minghao Sensing Technology",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "IT system and network configuration files",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "IT configuration and server files",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "IT network logs",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "System logs archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Telecom channel operations archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "IT system configuration and key files",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "System 33 operational logs and spreadsheets",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Jain Electricals",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Mixed corporate document dump",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Zambian organizational mixed document archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Employee HR and payroll records",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "ERCAR",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Sheraton Photo Express",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Ibercaja Banco S.A",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Mixed IT and fiscal document archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "IT network inventory and backup archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Industrial Waste Management Company",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Software project documentation repository",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "ERP system database export",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Mixed technical documents archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "YZGGZY Server Application Dump",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "CTM Plan 8 Document Dump",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Prefeitura de Eldorado do Sul",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Municipal water and sewerage engineering archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "PC Manufacturing Operations Archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Health and Rehabilitation Center Document Archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Personal Document Archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Smart migration batch archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Student engineering coursework archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Accounting documents archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Mixed software project dump",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Production Execution Server Software Archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Infor OS server documentation archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Arabic Periodicals Articles Index",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Turkish insurance and financial operations archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "VAT and Branch Purchase Records Archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Construction project document archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Product documentation archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Financial market data and accounting project archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Indian client tax and financial documents archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "D. Rojas personal document archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "SNK Home (Japanese food manufacturer)",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Dental laboratory archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Altrades",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Architecture and construction project document archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Mixed corporate document archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "tasikjuang-vps project documentation archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Chem's Prim",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Chrome Valley Lodge",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "OptimallSFA software project archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Prince",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "System log archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Fee Receipt Print Archive",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "J G Combate Comercio Varejista De Moveis",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Visibit",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "TeamInc",
+   "group": "vortex",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Caliburn",
+   "group": "vortex",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Pepsi-Cola Products Philippines, Inc. (PCPPI)",
+   "group": "soul",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "bajagac",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+   "group": "hyflock",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "iqvia.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "VAST Data",
+   "group": "handsome boy hacking club",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "knightsplc.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Wilshire Law Firm",
+   "group": "sub-rosa",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Hoodoo Ski Area",
+   "group": "climax inc",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "APPTechnology Experts, Inc.",
+   "group": "climax inc",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "issep.be",
+   "group": "incransom",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Lpo Jean Moulin Beziers",
+   "group": "medusalocker",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Hawaii Real Estate Loan Document Archive",
+   "group": "medusalocker",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "BSP Equity Trade Documents",
+   "group": "medusalocker",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "IT Infrastructure Monitoring Archive",
+   "group": "medusalocker",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "File server document dump",
+   "group": "medusalocker",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "Ibercaja Banco S.A",
+   "group": "medusalocker",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "kreiskrankenhaus-greiz.de",
+   "group": "incransom",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "J G Combate Comercio Varejista De Moveis",
+   "group": "medusalocker",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "bajagac",
+   "group": "medusalocker",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  },
+  {
+   "victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic...",
+   "group": "hyflock",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 23:38"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "deadlock": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": true,
+   "gorgona": true,
+   "h4x0r_laab": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": false,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "run_some_wares": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}

@@ -17,13 +17,14 @@
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
 | azur_group | 🟢 |
-| barracuda | 🔴 |
+| barracuda | 🟢 |
 | bavacai | 🟢 |
 | black_nevas | 🟢 |
 | black_x | 🟢 |
 | booba_team | 🟢 |
 | brain_cipher | 🟢 |
 | bravox | 🟢 |
+| climax | 🟢 |
 | dark_project | 🟢 |
 | deadlock | 🟢 |
 | eclipse | 🟢 |
@@ -46,7 +47,7 @@
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
-| memory_hole | 🟢 |
+| memory_hole | 🔴 |
 | metaencryptor | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |

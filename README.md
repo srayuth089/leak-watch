@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/18-0855.md](snapshots/2026/12/18-0855.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/18-2338.md](snapshots/2026/12/18-2338.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-18 08:55 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-18 23:38 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,45 +32,57 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (38 new)
+## This run (102 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | Runergy USA Inc. | nightspire | 2026-12-18 | ransomlook, ransomware.live |
-|  | I&M Machine & Fabrication Corp | nightspire | 2026-12-18 | ransomlook, ransomware.live |
-|  | EMG3 LLC | nightspire | 2026-12-18 | ransomlook, ransomware.live |
-|  | MGRM Pinnacle, Inc | nightspire | 2026-12-18 | ransomlook, ransomware.live |
-|  | Heller, maas, Moro & Magill Co., LPA | nightspire | 2026-12-18 | ransomlook, ransomware.live |
-|  | Hom Master Equipamentos De Seguranca Ltda | bavacai | 2026-12-18 | ransomlook |
-|  | Iti | bavacai | 2026-12-18 | ransomlook |
-|  | Tectone Global İthalat İhracat ve Pazarlama A.Ş. | nightspire | 2026-12-18 | ransomlook, ransomware.live |
-|  | bakazac | bavacai | 2026-12-18 | ransomlook |
-|  | Brasbol Alto Da Gloria | bavacai | 2026-12-18 | ransomlook |
-|  | bacamak | bavacai | 2026-12-18 | ransomlook |
-|  | Wi_____ Law Firm | sub-rosa | 2026-12-18 | ransomware.live |
-|  | Pepsi-Cola Products Philippines, Inc. (PCPPI) | soulgroup | 2026-12-18 | ransomware.live |
-|  | Hom Master Equipamentos De Seguranca Ltda | medusalocker | 2026-12-18 | ransomware.live |
-|  | Iti | medusalocker | 2026-12-18 | ransomware.live |
-|  | Paycheck Advance | qilin | 2026-12-17 | ransomlook, ransomware.live |
-|  | Hallcon | qilin | 2026-12-17 | ransomlook, ransomware.live |
-|  | MTW Solutions | play | 2026-12-17 | ransomlook, ransomware.live |
-|  | Tridus | play | 2026-12-17 | ransomlook, ransomware.live |
-|  | eGain | play | 2026-12-17 | ransomlook, ransomware.live |
-|  | SLM Facilities | play | 2026-12-17 | ransomlook, ransomware.live |
-|  | baiayag | bavacai | 2026-12-17 | ransomlook |
-|  | Bain Capital | emperador | 2026-12-17 | ransomlook, ransomware.live |
-|  | Chainstack | emperador | 2026-12-17 | ransomlook, ransomware.live |
-|  | eToro | emperador | 2026-12-17 | ransomlook, ransomware.live |
-|  | Blackstone | emperador | 2026-12-17 | ransomlook, ransomware.live |
-|  | U*** F*** | netrunner | 2026-12-17 | ransomlook, ransomware.live |
-|  | lonsmith.com | lockbit5 | 2026-12-17 | ransomlook, ransomware.live |
-|  | mommyhappy.com | lockbit5 | 2026-12-17 | ransomlook, ransomware.live |
-|  | aumund.com | lockbit5 | 2026-12-17 | ransomlook, ransomware.live |
-|  | Union Gap School District | aoqin leaks | 2026-12-17 | ransomlook |
-|  | Goods And Services Network Gstn | bavacai | 2026-12-17 | ransomlook |
-|  | bacamak | medusalocker | 2026-12-17 | ransomware.live |
-|  | bakazac | medusalocker | 2026-12-17 | ransomware.live |
-|  | Brasbol Alto Da Gloria | medusalocker | 2026-12-17 | ransomware.live |
-|  | baiayag | medusalocker | 2026-12-17 | ransomware.live |
-|  | Goods And Services Network Gstn | medusalocker | 2026-12-17 | ransomware.live |
-|  | Union Gap School District | aoqin | 2026-12-17 | ransomware.live |
+|  | Response regarding the recent CloudSEK article | whitearmor | 2026-12-18 | ransomlook |
+|  | Shelby County, Indiana | rhysida | 2026-12-18 | ransomlook, ransomware.live |
+|  | I****p | payoutsking | 2026-12-18 | ransomlook |
+|  | VP Lending | bavacai | 2026-12-18 | ransomlook |
+|  | CIA DO MARMORE | bavacai | 2026-12-18 | ransomlook |
+|  | Water Resources Management Authority (Zambia) | bavacai | 2026-12-18 | ransomlook |
+|  | Iwatani Corporation | bavacai | 2026-12-18 | ransomlook |
+|  | Théâtre français de Toronto | wallstreet | 2026-12-18 | ransomlook, ransomware.live |
+|  | Nanc Contabilidade | rhysida | 2026-12-18 | ransomlook, ransomware.live |
+|  | kreiskrankenhaus-greiz.de | inc ransom | 2026-12-18 | ransomlook |
+|  | www.issep.be | inc ransom | 2026-12-18 | ransomlook |
+|  | Hoodoo Ski Area | climax | 2026-12-18 | ransomlook |
+|  | APPTechnology Experts, Inc. | climax | 2026-12-18 | ransomlook |
+|  | Lpo Jean Moulin Beziers | bavacai | 2026-12-18 | ransomlook |
+|  | Hawaii Real Estate Loan Document Archive | bavacai | 2026-12-18 | ransomlook |
+|  | BSP Equity Trade Documents | bavacai | 2026-12-18 | ransomlook |
+|  | IT Infrastructure Monitoring Archive | bavacai | 2026-12-18 | ransomlook |
+|  | File server document dump | bavacai | 2026-12-18 | ransomlook |
+|  | Rang Tatva LLP | bavacai | 2026-12-18 | ransomlook |
+|  | Rumahduit property data export archive | bavacai | 2026-12-18 | ransomlook |
+|  | NPrinting System Logs and Stock Reports | bavacai | 2026-12-18 | ransomlook |
+|  | MCG Impianti Fumari | bavacai | 2026-12-18 | ransomlook |
+|  | Sales and Shipping Documentation Archive | bavacai | 2026-12-18 | ransomlook |
+|  | Brazilian company document dump | bavacai | 2026-12-18 | ransomlook |
+|  | Suzhou Minghao Sensing Technology | bavacai | 2026-12-18 | ransomlook |
+|  | IT system and network configuration files | bavacai | 2026-12-18 | ransomlook |
+|  | IT configuration and server files | bavacai | 2026-12-18 | ransomlook |
+|  | IT network logs | bavacai | 2026-12-18 | ransomlook |
+|  | System logs archive | bavacai | 2026-12-18 | ransomlook |
+|  | Telecom channel operations archive | bavacai | 2026-12-18 | ransomlook |
+|  | IT system configuration and key files | bavacai | 2026-12-18 | ransomlook |
+|  | System 33 operational logs and spreadsheets | bavacai | 2026-12-18 | ransomlook |
+|  | Jain Electricals | bavacai | 2026-12-18 | ransomlook |
+|  | Mixed corporate document dump | bavacai | 2026-12-18 | ransomlook |
+|  | Zambian organizational mixed document archive | bavacai | 2026-12-18 | ransomlook |
+|  | Employee HR and payroll records | bavacai | 2026-12-18 | ransomlook |
+|  | ERCAR | bavacai | 2026-12-18 | ransomlook |
+|  | Sheraton Photo Express | bavacai | 2026-12-18 | ransomlook |
+|  | Ibercaja Banco S.A | bavacai | 2026-12-18 | ransomlook |
+|  | Mixed IT and fiscal document archive | bavacai | 2026-12-18 | ransomlook |
+|  | IT network inventory and backup archive | bavacai | 2026-12-18 | ransomlook |
+|  | Industrial Waste Management Company | bavacai | 2026-12-18 | ransomlook |
+|  | Software project documentation repository | bavacai | 2026-12-18 | ransomlook |
+|  | ERP system database export | bavacai | 2026-12-18 | ransomlook |
+|  | Mixed technical documents archive | bavacai | 2026-12-18 | ransomlook |
+|  | YZGGZY Server Application Dump | bavacai | 2026-12-18 | ransomlook |
+|  | CTM Plan 8 Document Dump | bavacai | 2026-12-18 | ransomlook |
+|  | Prefeitura de Eldorado do Sul | bavacai | 2026-12-18 | ransomlook |
+|  | Municipal water and sewerage engineering archive | bavacai | 2026-12-18 | ransomlook |
+|  | PC Manufacturing Operations Archive | bavacai | 2026-12-18 | ransomlook |
