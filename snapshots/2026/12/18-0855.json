@@ -1,0 +1,576 @@
+{
+ "date": "2026-12-18",
+ "count": 38,
+ "items": [
+  {
+   "victim": "Runergy USA Inc.",
+   "group": "nightspire",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "I&M Machine & Fabrication Corp",
+   "group": "nightspire",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "EMG3 LLC",
+   "group": "nightspire",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "MGRM Pinnacle, Inc",
+   "group": "nightspire",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Heller, maas, Moro & Magill Co., LPA",
+   "group": "nightspire",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Hom Master Equipamentos De Seguranca Ltda",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Iti",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Tectone Global İthalat İhracat ve Pazarlama A.Ş.",
+   "group": "nightspire",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "bakazac",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Brasbol Alto Da Gloria",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "bacamak",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Wi_____ Law Firm",
+   "group": "sub-rosa",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Pepsi-Cola Products Philippines, Inc. (PCPPI)",
+   "group": "soulgroup",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Hom Master Equipamentos De Seguranca Ltda",
+   "group": "medusalocker",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Iti",
+   "group": "medusalocker",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Paycheck Advance",
+   "group": "qilin",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Hallcon",
+   "group": "qilin",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "MTW Solutions",
+   "group": "play",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Tridus",
+   "group": "play",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "eGain",
+   "group": "play",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "SLM Facilities",
+   "group": "play",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "baiayag",
+   "group": "bavacai",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Bain Capital",
+   "group": "emperador",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Chainstack",
+   "group": "emperador",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "eToro",
+   "group": "emperador",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Blackstone",
+   "group": "emperador",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "U*** F***",
+   "group": "netrunner",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "lonsmith.com",
+   "group": "lockbit5",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "mommyhappy.com",
+   "group": "lockbit5",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "aumund.com",
+   "group": "lockbit5",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Union Gap School District",
+   "group": "aoqin leaks",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Goods And Services Network Gstn",
+   "group": "bavacai",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "bacamak",
+   "group": "medusalocker",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "bakazac",
+   "group": "medusalocker",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Brasbol Alto Da Gloria",
+   "group": "medusalocker",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "baiayag",
+   "group": "medusalocker",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Goods And Services Network Gstn",
+   "group": "medusalocker",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  },
+  {
+   "victim": "Union Gap School District",
+   "group": "aoqin",
+   "date": "2026-12-17",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-18 08:55"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": false,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "dark_project": true,
+   "deadlock": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": true,
+   "gorgona": true,
+   "h4x0r_laab": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "run_some_wares": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}

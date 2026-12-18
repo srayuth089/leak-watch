@@ -19,7 +19,7 @@
 | azur_group | 🟢 |
 | barracuda | 🔴 |
 | bavacai | 🟢 |
-| black_nevas | 🔴 |
+| black_nevas | 🟢 |
 | black_x | 🟢 |
 | booba_team | 🟢 |
 | brain_cipher | 🟢 |
@@ -32,8 +32,7 @@
 | everest | 🔴 |
 | everstake | 🟢 |
 | falcon | 🟢 |
-| genesis | 🔴 |
-| global_secret_group | 🟢 |
+| genesis | 🟢 |
 | gorgona | 🟢 |
 | h4x0r_laab | 🟢 |
 | hyflock | 🟢 |
@@ -47,10 +46,11 @@
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
-| memory_hole | 🔴 |
+| memory_hole | 🟢 |
 | metaencryptor | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |
+| netrunner | 🟢 |
 | nightspire | 🔴 |
 | obsoft | 🟢 |
 | onslaught | 🟢 |
@@ -64,7 +64,7 @@
 | ransomhouse | 🟢 |
 | redwire | 🟢 |
 | rhysida | 🟢 |
-| run_some_wares | 🔴 |
+| run_some_wares | 🟢 |
 | sanguis | 🟢 |
 | scarlettgroup | 🟢 |
 | shard | 🟢 |
@@ -74,6 +74,7 @@
 | sub-rosa | 🟢 |
 | syntax | 🟢 |
 | takahashi | 🟢 |
+| takeover | 🟢 |
 | tempest | 🟢 |
 | termite | 🟢 |
 | the_gentlemen | 🟢 |
