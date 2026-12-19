@@ -22,11 +22,10 @@
 | black_nevas | 🟢 |
 | black_x | 🟢 |
 | booba_team | 🟢 |
-| brain_cipher | 🔴 |
+| brain_cipher | 🟢 |
 | bravox | 🟢 |
 | climax | 🟢 |
 | dark_project | 🟢 |
-| deadlock | 🟢 |
 | eclipse | 🟢 |
 | emperador | 🟢 |
 | endzone | 🟢 |
@@ -43,11 +42,10 @@
 | insomnia | 🟢 |
 | interlock | 🔴 |
 | kotik | 🟢 |
-| lamashtu | 🟢 |
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
-| m3rx | 🔴 |
-| memory_hole | 🔴 |
+| m3rx | 🟢 |
+| memory_hole | 🟢 |
 | metaencryptor | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |
@@ -71,7 +69,7 @@
 | shiba | 🟢 |
 | space_bears | 🟢 |
 | spirals | 🟢 |
-| sub-rosa | 🟢 |
+| sub-rosa | 🔴 |
 | syntax | 🟢 |
 | takahashi | 🟢 |
 | takeover | 🟢 |

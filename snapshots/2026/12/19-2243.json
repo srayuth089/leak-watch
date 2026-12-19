@@ -1,0 +1,721 @@
+{
+ "date": "2026-12-19",
+ "count": 51,
+ "items": [
+  {
+   "victim": "Cens",
+   "group": "ven0m",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "[DISCLOSED]Southwest Recovery Services",
+   "group": "ransomhouse",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "ExteNet Systems",
+   "group": "qilin",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Industrial Louvers, Inc.",
+   "group": "barracuda",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Welgen One of Kentucky,  LLC",
+   "group": "metaencryptor",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "SolidCAM",
+   "group": "metaencryptor",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Savills PLC",
+   "group": "metaencryptor",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "MSU Billings Foundation",
+   "group": "metaencryptor",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Beetmann",
+   "group": "metaencryptor",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Transocean Ltd",
+   "group": "falcon",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Revenue",
+   "group": "black nevas",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Prima Hak d.o.o.",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Kailash Trader and Broker",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Modern Beauty Supplies",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Equity Chartered Accountants Ltd",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Save Direct (UK) Limited",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Thermo Group, C.A.",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Alvarez Asesoría",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Domcor Health, Safety & Security Inc.",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Dika Account EOOD",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "EuSiB gAG Europäische Stiftung für innovative Bildung",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "1 Point Interactive",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "FAS Automotive",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Fitas Elasticas Estrela Do Nordeste Ltda",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Robusta OOD",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Tanzania Immigration Services Department",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Magnolia Silver Jewellery Group Ltd",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Hilcorp Energy Company",
+   "group": "falcon",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "J. & G. Twist (Retail) Limited",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "AROBS Transilvania Software",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Volkswagen Konzernlogistik GmbH & Co. OHG",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Rumahduit",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Jai Industries",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Hebei Zhongye Communication Technology Service Co., Ltd.",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Rosado 13 - Comercial De Combustiveis Ltda",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Azienda Ospedaliero-Universitaria Pisana",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "One Budget Hotel",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Medva GIS Ltd",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Casa de David Tabernáculo Espírita para Excepcionais",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Hospital de Caridade Santa Rita",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Emmbros Autocomp Ltd",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Apex Footwear Limited",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Woodlane Cabinet Company",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Studio Dentistico Salaris",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "TW-2 Architects",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Ottetürk Gıda Sanayi ve Ticaret Limited Şirketi",
+   "group": "bavacai",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "USPS — Sample Pack (10 datasets)",
+   "group": "the cabal",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Banlaw.com",
+   "group": "endzone",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "UCA General Insurance Services, Inc.",
+   "group": "endzone",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "Welgen One of Kentucky, LLC",
+   "group": "metaencryptor",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-19 22:43"
+  },
+  {
+   "victim": "USPS — Sample Pack (10 datasets)",
+   "group": "thecabal",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-19 22:43"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": true,
+   "gorgona": true,
+   "h4x0r_laab": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "run_some_wares": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": false,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}
