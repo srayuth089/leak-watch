@@ -1,0 +1,848 @@
+{
+ "date": "2026-12-19",
+ "count": 62,
+ "items": [
+  {
+   "victim": "Redacted",
+   "group": "handsome boy hacking club",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "MERCURY DRUG CORPORATION",
+   "group": "tempest",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Dexplo",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Hathcock",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bahakai",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "balagai",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Gerrard Inc",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "banarai",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "barafai",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Praveg",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Frisby Construction",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "badalaf",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "baaajai",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bawaraa",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bakanai",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bataaab",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "DSV Consulting",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bamadah",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Remont",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "baravaj",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "barayaj",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "batanaj",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bagalaj",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Lindah & Newpc",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bagaoah",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Mairie de Thiverval-Grignon",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Dolphin Global Holdings",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Baudirektion Kanton Zürich",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "baiawah",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Twal Family",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bamatah",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "baoatah",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Cheeky Grin",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Qualisteel Fundicao De Precisao Ltda",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "banaoah",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bavajaa",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Radiologie Mailloux",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Interplast",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Terminais Do Norte",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Aluita Aluminio Porto Alegre Ltda",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Almapy",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Agropecuaria Punta Larga",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bauanai",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Ascendance",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Athenian",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "baaafah",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Mineracao Petrolina Ltda",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bagagac",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bamacab",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "ATI Limited",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bavagac",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "FALCO SISTEMAS",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "bakaoae",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Sarfa Terminal",
+   "group": "bavacai",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "AidKit",
+   "group": "rhysida",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Levitt-Safety",
+   "group": "rhysida",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Carlsberg Polska - 222K",
+   "group": "alduin",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "[DISCLOSED]Shanghai Pharmaceuticals (SPH)",
+   "group": "ransomhouse",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "[DISCLOSED]OSWALD Elektromotoren GmbH",
+   "group": "ransomhouse",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "City And County Of Honolulu",
+   "group": "shiba",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Carlsberg Polska",
+   "group": "alduin",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-19 08:52"
+  },
+  {
+   "victim": "Chiomenti",
+   "group": "2027 dataleaks",
+   "date": "2026-12-18",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-19 08:52"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": false,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "deadlock": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": true,
+   "gorgona": true,
+   "h4x0r_laab": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "lamashtu": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": false,
+   "memory_hole": false,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "run_some_wares": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}

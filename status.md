@@ -1,4 +1,4 @@
-# Status 2026-12-18
+# Status 2026-12-19
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -22,7 +22,7 @@
 | black_nevas | 🟢 |
 | black_x | 🟢 |
 | booba_team | 🟢 |
-| brain_cipher | 🟢 |
+| brain_cipher | 🔴 |
 | bravox | 🟢 |
 | climax | 🟢 |
 | dark_project | 🟢 |
@@ -46,14 +46,13 @@
 | lamashtu | 🟢 |
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
-| m3rx | 🟢 |
+| m3rx | 🔴 |
 | memory_hole | 🔴 |
 | metaencryptor | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |
 | netrunner | 🟢 |
 | nightspire | 🔴 |
-| obsoft | 🟢 |
 | onslaught | 🟢 |
 | orova | 🟢 |
 | osiris2026 | 🟢 |
