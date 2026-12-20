@@ -2,7 +2,7 @@
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
-- ✅ **ransomlook** via `clearnet`
+- ❌ **ransomlook**
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
@@ -11,7 +11,7 @@
 | Group | Online |
 |---|---|
 | 2027_dataleaks | 🟢 |
-| ailock | 🔴 |
+| ailock | 🟢 |
 | akira | 🟢 |
 | alduin | 🟢 |
 | anubis | 🟢 |
@@ -32,7 +32,7 @@
 | endzone | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
-| falcon | 🔴 |
+| falcon | 🟢 |
 | genesis | 🟢 |
 | gorgona | 🟢 |
 | h4x0r_laab | 🟢 |
@@ -46,7 +46,7 @@
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
-| memory_hole | 🟢 |
+| memory_hole | 🔴 |
 | metaencryptor | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |

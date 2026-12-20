@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/20-0838.md](snapshots/2026/12/20-0838.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/20-2257.md](snapshots/2026/12/20-2257.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-20 08:38 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-20 22:57 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -28,28 +28,25 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
-- ✅ **ransomlook** via `clearnet`
+- ❌ **ransomlook**
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (17 new)
+## This run (14 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | JMCO Full Festivals | ven0m | 2026-12-20 | ransomlook, ransomware.live |
-|  | BTEE Airport Leak | ven0m | 2026-12-20 | ransomlook, ransomware.live |
-|  | Letunnel.com | ven0m | 2026-12-20 | ransomlook, ransomware.live |
-|  | City of Liddes | ven0m | 2026-12-20 | ransomlook, ransomware.live |
-|  | Valais State Employee Union | ven0m | 2026-12-20 | ransomlook, ransomware.live |
-|  | Kimai Valais | ven0m | 2026-12-20 | ransomlook, ransomware.live |
-|  | ISCKSA | sanguis | 2026-12-20 | ransomlook, ransomware.live |
-|  | NAZIH GROUP | sanguis | 2026-12-20 | ransomlook, ransomware.live |
-|  | CIRSA | sanguis | 2026-12-20 | ransomlook, ransomware.live |
-|  | Office Public de l'Habitat d'Aubervilliers | qilin | 2026-12-20 | ransomlook, ransomware.live |
-|  | Brady | shiba | 2026-12-19 | ransomware.live |
-|  | MEDXJORDAN +10% sample | sanguis | 2026-12-19 | ransomware.live |
-|  | BSH BAHRAIN HOSPITAL +10% sample | sanguis | 2026-12-19 | ransomware.live |
-|  | BIOLAB / PAYFORT +10% sample | sanguis | 2026-12-19 | ransomware.live |
-|  | Towa Elex Co., Ltd. | blacknevas | 2026-12-19 | ransomware.live |
-|  | B P International | blacknevas | 2026-12-19 | ransomware.live |
-|  | W_______ Law Firm | sub-rosa | 2026-12-19 | ransomware.live |
+|  | Neptune Marine | rhysida | 2026-12-20 | ransomware.live |
+|  | Greater Augusta Utility District | qilin | 2026-12-20 | ransomware.live |
+|  | First Community Credit Union | rhysida | 2026-12-20 | ransomware.live |
+|  | Rocky View County | barracuda | 2026-12-20 | ransomware.live |
+|  | Standish-Sterling Community Schools | barracuda | 2026-12-20 | ransomware.live |
+|  | Barton Kramer Inc. | barracuda | 2026-12-20 | ransomware.live |
+|  | HOY-VOY: Driving Education Platform | kazu | 2026-12-20 | ransomware.live |
+|  | catalyst.com | lockbit5 | 2026-12-20 | ransomware.live |
+|  | Zalutsky & Pinski, Ltd | pear | 2026-12-20 | ransomware.live |
+|  | Hotel Central GmbH | rhysida | 2026-12-20 | ransomware.live |
+|  | scigage | incransom | 2026-12-20 | ransomware.live |
+|  | Bolttech | syntax | 2026-12-20 | ransomware.live |
+|  | MC Real Estate Investments | panzer | 2026-12-20 | ransomware.live |
+|  | GoJitsu | emperador | 2026-12-20 | ransomware.live |

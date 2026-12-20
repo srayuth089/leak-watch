@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-20",
+ "count": 14,
+ "items": [
+  {
+   "victim": "Neptune Marine",
+   "group": "rhysida",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "Greater Augusta Utility District",
+   "group": "qilin",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "First Community Credit Union",
+   "group": "rhysida",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "Rocky View County",
+   "group": "barracuda",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "Standish-Sterling Community Schools",
+   "group": "barracuda",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "Barton Kramer Inc.",
+   "group": "barracuda",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "HOY-VOY: Driving Education Platform",
+   "group": "kazu",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "catalyst.com",
+   "group": "lockbit5",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "Zalutsky & Pinski, Ltd",
+   "group": "pear",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "Hotel Central GmbH",
+   "group": "rhysida",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "scigage",
+   "group": "incransom",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "Bolttech",
+   "group": "syntax",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "MC Real Estate Investments",
+   "group": "panzer",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-20 22:57"
+  },
+  {
+   "victim": "GoJitsu",
+   "group": "emperador",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-20 22:57"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": false,
+    "via": null
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": true,
+   "gorgona": true,
+   "h4x0r_laab": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": false,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "run_some_wares": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}
