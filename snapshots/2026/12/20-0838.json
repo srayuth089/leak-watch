@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-20",
+ "count": 17,
+ "items": [
+  {
+   "victim": "JMCO Full Festivals",
+   "group": "ven0m",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "BTEE Airport Leak",
+   "group": "ven0m",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "Letunnel.com",
+   "group": "ven0m",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "City of Liddes",
+   "group": "ven0m",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "Valais State Employee Union",
+   "group": "ven0m",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "Kimai Valais",
+   "group": "ven0m",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "ISCKSA",
+   "group": "sanguis",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "NAZIH GROUP",
+   "group": "sanguis",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "CIRSA",
+   "group": "sanguis",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "Office Public de l'Habitat d'Aubervilliers",
+   "group": "qilin",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "Brady",
+   "group": "shiba",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "MEDXJORDAN +10% sample",
+   "group": "sanguis",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "BSH BAHRAIN HOSPITAL +10% sample",
+   "group": "sanguis",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "BIOLAB / PAYFORT +10% sample",
+   "group": "sanguis",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "Towa Elex Co., Ltd.",
+   "group": "blacknevas",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "B P International",
+   "group": "blacknevas",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-20 08:38"
+  },
+  {
+   "victim": "W_______ Law Firm",
+   "group": "sub-rosa",
+   "date": "2026-12-19",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-20 08:38"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "ailock": false,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": false,
+   "genesis": true,
+   "gorgona": true,
+   "h4x0r_laab": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "run_some_wares": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}

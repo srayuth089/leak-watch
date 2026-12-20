@@ -1,4 +1,4 @@
-# Status 2026-12-19
+# Status 2026-12-20
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -10,7 +10,8 @@
 
 | Group | Online |
 |---|---|
-| ailock | 🟢 |
+| 2027_dataleaks | 🟢 |
+| ailock | 🔴 |
 | akira | 🟢 |
 | alduin | 🟢 |
 | anubis | 🟢 |
@@ -31,7 +32,7 @@
 | endzone | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
-| falcon | 🟢 |
+| falcon | 🔴 |
 | genesis | 🟢 |
 | gorgona | 🟢 |
 | h4x0r_laab | 🟢 |
@@ -69,7 +70,7 @@
 | shiba | 🟢 |
 | space_bears | 🟢 |
 | spirals | 🟢 |
-| sub-rosa | 🔴 |
+| sub-rosa | 🟢 |
 | syntax | 🟢 |
 | takahashi | 🟢 |
 | takeover | 🟢 |
