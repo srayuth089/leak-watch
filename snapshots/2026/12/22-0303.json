@@ -1,0 +1,837 @@
+{
+ "date": "2026-12-22",
+ "count": 58,
+ "items": [
+  {
+   "victim": "ClaimLion Law",
+   "group": "rhysida",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Huber-Recht",
+   "group": "space bears",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "opisresearch.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "pacificradiology.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "polo.works",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "sanatorium-kilchberg.ch",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "securex.be",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "sw-au.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "thebartonpartnership.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "tonkin.com.au",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "uq.edu.au",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "vml.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "wehi.edu.au",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "windcave.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "zetaservice.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "P****n",
+   "group": "payoutsking",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "C****y",
+   "group": "payoutsking",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "matchworks.com.au",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "metlifecare.co.nz",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "niwa.co.nz",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "oceaniahealthcare.co.nz",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Advanced Communications and Electronics",
+   "group": "qilin",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Lon Smith Roofing",
+   "group": "osiris2026",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Palomar Technologies",
+   "group": "global secret group",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "apdglobal.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "aspect-studios.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "avancecro.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "bureauplattner.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "craigsip.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "eos.info",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "finconsgroup.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "fmg.co.nz",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "ioncor-batteries.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "julhiet-sterwen.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "accace.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "adpconsulting.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "aerzen.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Punjab Milk Foods",
+   "group": "money message",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "m5 Marketing Communications",
+   "group": "money message",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Stillman Law Office",
+   "group": "insomnia",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Momentum Textiles & Wallcovering",
+   "group": "ransomhouse",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Happy_seed (Cayman) Limited",
+   "group": "eclipse",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Spanische Agentur für internationale Entwicklung",
+   "group": "eclipse",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Clickbus & Hospital Albert Einstein",
+   "group": "whitearmor",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited)",
+   "group": "space bears",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Running Creek Casino",
+   "group": "rhysida",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "scigage",
+   "group": "inc ransom",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "newbern",
+   "group": "black x",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Auto Contrôle Savoyard - 670K",
+   "group": "alduin",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Stillman Law Office",
+   "group": "interlock",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Spring Run Golf Club",
+   "group": "aoqin",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "AHCC",
+   "group": "aoqin",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Huber-Recht",
+   "group": "spacebears",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Lon Smith Roofing",
+   "group": "osiris",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "apple.com",
+   "group": "safepay",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Punjab Milk Foods",
+   "group": "moneymessage",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "m5 Marketing Communications",
+   "group": "moneymessage",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 03:03"
+  },
+  {
+   "victim": "Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited)",
+   "group": "spacebears",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 03:03"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": true,
+   "global_secret_group": true,
+   "gorgona": true,
+   "h4x0r_laab": true,
+   "hyflock": true,
+   "iah647": false,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "panzer": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "run_some_wares": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}

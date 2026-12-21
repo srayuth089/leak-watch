@@ -1,8 +1,8 @@
-# Status 2026-12-21
+# Status 2026-12-22
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
-- ❌ **ransomlook**
+- ✅ **ransomlook** via `clearnet`
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
@@ -32,12 +32,13 @@
 | endzone | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
-| falcon | 🔴 |
+| falcon | 🟢 |
 | genesis | 🟢 |
+| global_secret_group | 🟢 |
 | gorgona | 🟢 |
 | h4x0r_laab | 🟢 |
 | hyflock | 🟢 |
-| iah647 | 🟢 |
+| iah647 | 🔴 |
 | inc_ransom | 🟢 |
 | inception | 🟢 |
 | insomnia | 🟢 |
@@ -48,13 +49,15 @@
 | m3rx | 🟢 |
 | memory_hole | 🟢 |
 | metaencryptor | 🟢 |
+| money_message | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |
 | netrunner | 🟢 |
 | nightspire | 🔴 |
 | onslaught | 🟢 |
 | orova | 🟢 |
-| osiris2026 | 🔴 |
+| osiris2026 | 🟢 |
+| panzer | 🟢 |
 | payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
