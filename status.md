@@ -1,4 +1,4 @@
-# Status 2026-12-20
+# Status 2026-12-21
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -32,7 +32,7 @@
 | endzone | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
-| falcon | 🟢 |
+| falcon | 🔴 |
 | genesis | 🟢 |
 | gorgona | 🟢 |
 | h4x0r_laab | 🟢 |
@@ -46,7 +46,7 @@
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
-| memory_hole | 🔴 |
+| memory_hole | 🟢 |
 | metaencryptor | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |
@@ -54,7 +54,7 @@
 | nightspire | 🔴 |
 | onslaught | 🟢 |
 | orova | 🟢 |
-| osiris2026 | 🟢 |
+| osiris2026 | 🔴 |
 | payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |

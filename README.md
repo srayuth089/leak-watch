@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/20-2257.md](snapshots/2026/12/20-2257.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/21-0847.md](snapshots/2026/12/21-0847.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-20 22:57 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-21 08:47 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,21 +32,33 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (14 new)
+## This run (26 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | Neptune Marine | rhysida | 2026-12-20 | ransomware.live |
-|  | Greater Augusta Utility District | qilin | 2026-12-20 | ransomware.live |
-|  | First Community Credit Union | rhysida | 2026-12-20 | ransomware.live |
-|  | Rocky View County | barracuda | 2026-12-20 | ransomware.live |
-|  | Standish-Sterling Community Schools | barracuda | 2026-12-20 | ransomware.live |
-|  | Barton Kramer Inc. | barracuda | 2026-12-20 | ransomware.live |
-|  | HOY-VOY: Driving Education Platform | kazu | 2026-12-20 | ransomware.live |
-|  | catalyst.com | lockbit5 | 2026-12-20 | ransomware.live |
-|  | Zalutsky & Pinski, Ltd | pear | 2026-12-20 | ransomware.live |
-|  | Hotel Central GmbH | rhysida | 2026-12-20 | ransomware.live |
-|  | scigage | incransom | 2026-12-20 | ransomware.live |
-|  | Bolttech | syntax | 2026-12-20 | ransomware.live |
-|  | MC Real Estate Investments | panzer | 2026-12-20 | ransomware.live |
-|  | GoJitsu | emperador | 2026-12-20 | ransomware.live |
+|  | MDCARE Vision Infonet | spirals | 2026-12-21 | ransomware.live |
+|  | Company #424 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #423 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #422 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #421 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #420 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #419 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #418 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #417 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #416 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #415 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #414 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #413 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #412 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #411 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #410 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #409 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #408 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #407 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #406 | n0n | 2026-12-21 | ransomware.live |
+|  | Company #405 | n0n | 2026-12-21 | ransomware.live |
+|  | Somerset Academy of Las Vegas, Las Vegas, Nevada | rhysida | 2026-12-20 | ransomware.live |
+|  | QSR24h | wallstreet | 2026-12-20 | ransomware.live |
+|  | Procurement Processing LLC | eclipse | 2026-12-20 | ransomware.live |
+|  | Nan Jen Natural Gas Co., Ltd | wallstreet | 2026-12-20 | ransomware.live |
+|  | Auto Contrôle Savoyard | alduin | 2026-12-20 | ransomware.live |
