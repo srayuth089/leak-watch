@@ -1,4 +1,4 @@
-# Status 2026-12-22
+# Status 2026-12-23
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -12,7 +12,7 @@
 |---|---|
 | 2027_dataleaks | 🟢 |
 | ailock | 🟢 |
-| akira | 🔴 |
+| akira | 🟢 |
 | alduin | 🟢 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
@@ -43,6 +43,7 @@
 | inception | 🟢 |
 | insomnia | 🟢 |
 | interlock | 🔴 |
+| kn0tt | 🟢 |
 | kotik | 🟢 |
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
@@ -59,7 +60,7 @@
 | orova | 🟢 |
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
-| payload | 🔴 |
+| payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
@@ -82,7 +83,6 @@
 | termite | 🟢 |
 | the_gentlemen | 🟢 |
 | ven0m | 🟢 |
-| vexy | 🟢 |
 | vortex | 🟢 |
 | wallstreet | 🟢 |
 | whitearmor | 🟢 |
