@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/22-0303.md](snapshots/2026/12/22-0303.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/22-1043.md](snapshots/2026/12/22-1043.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-22 03:03 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-22 10:43 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,57 +32,37 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (58 new)
+## This run (30 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | ClaimLion Law | rhysida | 2026-12-21 | ransomlook, ransomware.live |
-|  | Huber-Recht | space bears | 2026-12-21 | ransomlook |
-|  | opisresearch.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | pacificradiology.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | polo.works | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | sanatorium-kilchberg.ch | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | securex.be | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | sw-au.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | thebartonpartnership.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | tonkin.com.au | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | uq.edu.au | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | vml.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | wehi.edu.au | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | windcave.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | zetaservice.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | P****n | payoutsking | 2026-12-21 | ransomlook |
-|  | C****y | payoutsking | 2026-12-21 | ransomlook |
-|  | matchworks.com.au | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | metlifecare.co.nz | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | niwa.co.nz | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | oceaniahealthcare.co.nz | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | Advanced Communications and Electronics | qilin | 2026-12-21 | ransomlook |
-|  | Lon Smith Roofing | osiris2026 | 2026-12-21 | ransomlook |
-|  | Palomar Technologies | global secret group | 2026-12-21 | ransomlook, ransomware.live |
-|  | apdglobal.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | aspect-studios.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | avancecro.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | bureauplattner.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | craigsip.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | eos.info | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | finconsgroup.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | fmg.co.nz | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | ioncor-batteries.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | julhiet-sterwen.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | accace.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | adpconsulting.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | aerzen.com | 2027 dataleaks | 2026-12-21 | ransomlook, ransomware.live |
-|  | Punjab Milk Foods | money message | 2026-12-21 | ransomlook |
-|  | m5 Marketing Communications | money message | 2026-12-21 | ransomlook |
-|  | Stillman Law Office | insomnia | 2026-12-21 | ransomlook, ransomware.live |
-|  | Momentum Textiles & Wallcovering | ransomhouse | 2026-12-21 | ransomlook, ransomware.live |
-|  | Happy_seed (Cayman) Limited | eclipse | 2026-12-21 | ransomlook, ransomware.live |
-|  | Spanische Agentur für internationale Entwicklung | eclipse | 2026-12-21 | ransomlook, ransomware.live |
-|  | Clickbus & Hospital Albert Einstein | whitearmor | 2026-12-21 | ransomlook, ransomware.live |
-|  | Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited) | space bears | 2026-12-21 | ransomlook |
-|  | Running Creek Casino | rhysida | 2026-12-21 | ransomlook, ransomware.live |
-|  | scigage | inc ransom | 2026-12-21 | ransomlook |
-|  | newbern | black x | 2026-12-21 | ransomlook, ransomware.live |
-|  | Auto Contrôle Savoyard - 670K | alduin | 2026-12-21 | ransomlook |
-|  | Stillman Law Office | interlock | 2026-12-21 | ransomware.live |
+|  | MediCard \| AIA | spirals | 2026-12-22 | ransomlook |
+|  | Hallmark Luxury Care Homes | space bears | 2026-12-22 | ransomlook |
+|  | Athena Care Homes (UK) Limited | space bears | 2026-12-22 | ransomlook |
+|  | Company #9www.co********it.org | obsoft | 2026-12-22 | ransomlook |
+|  | L & Co PLT | inc ransom | 2026-12-22 | ransomlook |
+|  | Bayawan City | black x | 2026-12-22 | ransomlook, ransomware.live |
+|  | Seneca Insurance | inc ransom | 2026-12-22 | ransomlook |
+|  | ITS InfoCom | qilin | 2026-12-22 | ransomlook, ransomware.live |
+|  | Hallmark Luxury Care Homes | spacebears | 2026-12-22 | ransomware.live |
+|  | Athena Care Homes (UK) Limited | spacebears | 2026-12-22 | ransomware.live |
+|  | L & Co PLT | incransom | 2026-12-22 | ransomware.live |
+|  | Medcare | redwire | 2026-12-22 | ransomware.live |
+|  | Crowell & Moring | redwire | 2026-12-22 | ransomware.live |
+|  | Company #9 | obsoft | 2026-12-22 | ransomware.live |
+|  | Seneca Insurance | incransom | 2026-12-22 | ransomware.live |
+|  | Ravi Autos Sundar (Pvt) Ltd | space bears | 2026-12-21 | ransomlook |
+|  | Pioneer Drive Baptist Church | dark project | 2026-12-21 | ransomlook, ransomware.live |
+|  | Premier Care Dental Management & Dental 365 | dark project | 2026-12-21 | ransomlook, ransomware.live |
+|  | Tennsco LLC | global secret group | 2026-12-21 | ransomlook, ransomware.live |
+|  | PEACE, Inc. | global secret group | 2026-12-21 | ransomlook, ransomware.live |
+|  | Totowa Public Schools | dark project | 2026-12-21 | ransomlook, ransomware.live |
+|  | Casa Pacifica | dark project | 2026-12-21 | ransomlook, ransomware.live |
+|  | INTERLAB S.A. | space bears | 2026-12-21 | ransomlook |
+|  | Dagmar Wensink Physio & Training | dark project | 2026-12-21 | ransomlook, ransomware.live |
+|  | Spring Run Golf Club | aoqin leaks | 2026-12-21 | ransomlook |
+|  | AHCC | aoqin leaks | 2026-12-21 | ransomlook |
+|  | TAKKION | vortex | 2026-12-21 | ransomware.live |
+|  | Castle Biosciences, Inc. | vortex | 2026-12-21 | ransomware.live |
+|  | INTERLAB S.A. | spacebears | 2026-12-21 | ransomware.live |
+|  | Ravi Autos Sundar (Pvt) Ltd | spacebears | 2026-12-21 | ransomware.live |

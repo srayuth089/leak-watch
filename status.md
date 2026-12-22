@@ -12,7 +12,7 @@
 |---|---|
 | 2027_dataleaks | 🟢 |
 | ailock | 🟢 |
-| akira | 🟢 |
+| akira | 🔴 |
 | alduin | 🟢 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
@@ -38,7 +38,7 @@
 | gorgona | 🟢 |
 | h4x0r_laab | 🟢 |
 | hyflock | 🟢 |
-| iah647 | 🔴 |
+| iah647 | 🟢 |
 | inc_ransom | 🟢 |
 | inception | 🟢 |
 | insomnia | 🟢 |
@@ -54,11 +54,12 @@
 | n0n | 🟢 |
 | netrunner | 🟢 |
 | nightspire | 🔴 |
+| obsoft | 🟢 |
 | onslaught | 🟢 |
 | orova | 🟢 |
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
-| payload | 🟢 |
+| payload | 🔴 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |

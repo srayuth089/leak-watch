@@ -1,0 +1,472 @@
+{
+ "date": "2026-12-22",
+ "count": 30,
+ "items": [
+  {
+   "victim": "MediCard | AIA",
+   "group": "spirals",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Hallmark Luxury Care Homes",
+   "group": "space bears",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Athena Care Homes (UK) Limited",
+   "group": "space bears",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Company #9www.co********it.org",
+   "group": "obsoft",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "L & Co PLT",
+   "group": "inc ransom",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Bayawan City",
+   "group": "black x",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Seneca Insurance",
+   "group": "inc ransom",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "ITS InfoCom",
+   "group": "qilin",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Hallmark Luxury Care Homes",
+   "group": "spacebears",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Athena Care Homes (UK) Limited",
+   "group": "spacebears",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "L & Co PLT",
+   "group": "incransom",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Medcare",
+   "group": "redwire",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Crowell & Moring",
+   "group": "redwire",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Company #9",
+   "group": "obsoft",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Seneca Insurance",
+   "group": "incransom",
+   "date": "2026-12-22",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Ravi Autos Sundar (Pvt) Ltd",
+   "group": "space bears",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Pioneer Drive Baptist Church",
+   "group": "dark project",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Premier Care Dental Management & Dental 365",
+   "group": "dark project",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Tennsco LLC",
+   "group": "global secret group",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "PEACE, Inc.",
+   "group": "global secret group",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Totowa Public Schools",
+   "group": "dark project",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Casa Pacifica",
+   "group": "dark project",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "INTERLAB S.A.",
+   "group": "space bears",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Dagmar Wensink Physio & Training",
+   "group": "dark project",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Spring Run Golf Club",
+   "group": "aoqin leaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "AHCC",
+   "group": "aoqin leaks",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "TAKKION",
+   "group": "vortex",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Castle Biosciences, Inc.",
+   "group": "vortex",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "INTERLAB S.A.",
+   "group": "spacebears",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  },
+  {
+   "victim": "Ravi Autos Sundar (Pvt) Ltd",
+   "group": "spacebears",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-22 10:43"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "ailock": true,
+   "akira": false,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": true,
+   "global_secret_group": true,
+   "gorgona": true,
+   "h4x0r_laab": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "kotik": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "panzer": true,
+   "payload": false,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "run_some_wares": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true
+  }
+ }
+}
