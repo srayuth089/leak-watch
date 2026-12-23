@@ -36,14 +36,13 @@
 | genesis | 🟢 |
 | global_secret_group | 🟢 |
 | gorgona | 🟢 |
-| h4x0r_laab | 🟢 |
 | hyflock | 🟢 |
 | iah647 | 🟢 |
 | inc_ransom | 🟢 |
 | inception | 🟢 |
 | insomnia | 🟢 |
 | interlock | 🔴 |
-| kn0tt | 🟢 |
+| kn0tt | 🔴 |
 | kotik | 🟢 |
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
@@ -85,4 +84,4 @@
 | ven0m | 🟢 |
 | vortex | 🟢 |
 | wallstreet | 🟢 |
-| whitearmor | 🟢 |
+| whitearmor | 🔴 |

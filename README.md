@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/23-0052.md](snapshots/2026/12/23-0052.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/23-1002.md](snapshots/2026/12/23-1002.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-23 00:52 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-23 10:02 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,57 +32,57 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (81 new)
+## This run (61 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | RCO Services | play | 2026-12-22 | ransomlook, ransomware.live |
-|  | HE Profilcenter | play | 2026-12-22 | ransomlook, ransomware.live |
-|  | Oralhome | play | 2026-12-22 | ransomlook, ransomware.live |
-|  | Kangra Coal | eclipse | 2026-12-22 | ransomlook, ransomware.live |
-|  | Pollak Food & Medical Distributors | aoqin leaks | 2026-12-22 | ransomlook |
-|  | Company #9www.c**********.org | obsoft | 2026-12-22 | ransomlook |
-|  | douglascounty-ne.gov | inc ransom | 2026-12-22 | ransomlook |
-|  | Dragasur C.A | aoqin leaks | 2026-12-22 | ransomlook |
-|  | Premier Medical Laboratory, Inc | inc ransom | 2026-12-22 | ransomlook |
-|  | Company 2 | kn0tt | 2026-12-22 | ransomlook |
-|  | West & Feinberg, P.C. (WFLAW) | kn0tt | 2026-12-22 | ransomlook |
-|  | City of Alamogordo, New Mexico (COA) | kn0tt | 2026-12-22 | ransomlook |
-|  | Menominee Indian School District (MISD) | kn0tt | 2026-12-22 | ransomlook |
-|  | Pentiuk Couvreur Kobiljak P C | the gentlemen | 2026-12-22 | ransomlook |
-|  | Lackas | the gentlemen | 2026-12-22 | ransomlook |
-|  | Associated Medical Professionals | the gentlemen | 2026-12-22 | ransomlook |
-|  | Trevali | the gentlemen | 2026-12-22 | ransomlook |
-|  | SDG Group | the gentlemen | 2026-12-22 | ransomlook |
-|  | Diamonds Factory | the gentlemen | 2026-12-22 | ransomlook |
-|  | BioCatch | the gentlemen | 2026-12-22 | ransomlook |
-|  | ABIOMED | the gentlemen | 2026-12-22 | ransomlook |
-|  | National Chimney | the gentlemen | 2026-12-22 | ransomlook |
-|  | Ezgi Tekstil | the gentlemen | 2026-12-22 | ransomlook |
-|  | Opus Technologies | the gentlemen | 2026-12-22 | ransomlook |
-|  | Philippine British Assurance | the gentlemen | 2026-12-22 | ransomlook |
-|  | The Spine and Orthopedic Center | the gentlemen | 2026-12-22 | ransomlook |
-|  | Shock Tech | the gentlemen | 2026-12-22 | ransomlook |
-|  | Quadient Neopost | the gentlemen | 2026-12-22 | ransomlook |
-|  | NORR Group | the gentlemen | 2026-12-22 | ransomlook |
-|  | Lean Industries | the gentlemen | 2026-12-22 | ransomlook |
-|  | Bornquist | the gentlemen | 2026-12-22 | ransomlook |
-|  | Storr Office Environments | the gentlemen | 2026-12-22 | ransomlook |
-|  | Avmax Group | the gentlemen | 2026-12-22 | ransomlook |
-|  | WIIK | the gentlemen | 2026-12-22 | ransomlook |
-|  | AW Indonesia | the gentlemen | 2026-12-22 | ransomlook |
-|  | Zipps Sports Grill | the gentlemen | 2026-12-22 | ransomlook |
-|  | Kaufman Music Center | the gentlemen | 2026-12-22 | ransomlook |
-|  | Macefield Ventures | the gentlemen | 2026-12-22 | ransomlook |
-|  | Nutricia MMP Danone Multi Nutrition | the gentlemen | 2026-12-22 | ransomlook |
-|  | GFUN | the gentlemen | 2026-12-22 | ransomlook |
-|  | Millennium Smiles | the gentlemen | 2026-12-22 | ransomlook |
-|  | Schwerer Dental Care | the gentlemen | 2026-12-22 | ransomlook |
-|  | Dana Butcher Associates | the gentlemen | 2026-12-22 | ransomlook |
-|  | Northwest Synergy | the gentlemen | 2026-12-22 | ransomlook |
-|  | Glamera | the gentlemen | 2026-12-22 | ransomlook |
-|  | DA Services | the gentlemen | 2026-12-22 | ransomlook |
-|  | Thousand Islands Playhouse | the gentlemen | 2026-12-22 | ransomlook |
-|  | Parkside Management Services | the gentlemen | 2026-12-22 | ransomlook |
-|  | REACH4 Communications | the gentlemen | 2026-12-22 | ransomlook |
-|  | Protean Construction Products | the gentlemen | 2026-12-22 | ransomlook |
+|  | Miriam Minas Mercedes Benz | the gentlemen | 2026-12-23 | ransomlook |
+|  | IML Group | the gentlemen | 2026-12-23 | ransomlook |
+|  | New Tech Global | the gentlemen | 2026-12-23 | ransomlook |
+|  | BInfinite | the gentlemen | 2026-12-23 | ransomlook |
+|  | Neurologie Psychiatrie | the gentlemen | 2026-12-23 | ransomlook |
+|  | Ostdeutsche Psychotherapeutenkammer | the gentlemen | 2026-12-23 | ransomlook |
+|  | Sunay Yildirim | the gentlemen | 2026-12-22 | ransomlook |
+|  | SG Stores | the gentlemen | 2026-12-22 | ransomlook |
+|  | MAG Mannheimer | the gentlemen | 2026-12-22 | ransomlook |
+|  | Costanzo Pepper | the gentlemen | 2026-12-22 | ransomlook |
+|  | Hardin County Schools | the gentlemen | 2026-12-22 | ransomlook |
+|  | Big 5 Electronics | the gentlemen | 2026-12-22 | ransomlook |
+|  | McInnis Electric | the gentlemen | 2026-12-22 | ransomlook |
+|  | Podt Alplain Group | the gentlemen | 2026-12-22 | ransomlook |
+|  | Paul Bunyan Technologies | the gentlemen | 2026-12-22 | ransomlook |
+|  | Natsoft Corporation: FULL DATA LIVE-TAX RETURNS, VISAS, SSNs | leaknet | 2026-12-22 | ransomlook |
+|  | Hof Hotels | the gentlemen | 2026-12-22 | ransomlook |
+|  | NeuroCheck | the gentlemen | 2026-12-22 | ransomlook |
+|  | Parker Waichman | the gentlemen | 2026-12-22 | ransomlook |
+|  | Shamrock Plumbing | the gentlemen | 2026-12-22 | ransomlook |
+|  | Panion BF Biotech | the gentlemen | 2026-12-22 | ransomlook |
+|  | AtlasInvest | the gentlemen | 2026-12-22 | ransomlook |
+|  | CLC Marketing Ventures Corp | the gentlemen | 2026-12-22 | ransomlook |
+|  | Cracks in the Cloud.... | whitearmor | 2026-12-22 | ransomlook, ransomware.live |
+|  | Usha Fire | netrunner | 2026-12-22 | ransomlook, ransomware.live |
+|  | Opus Packaging | global secret group | 2026-12-22 | ransomlook, ransomware.live |
+|  | rba.es | brain cipher | 2026-12-22 | ransomlook |
+|  | isoskele.fr | brain cipher | 2026-12-22 | ransomlook |
+|  | ascendlaboratories.com | brain cipher | 2026-12-22 | ransomlook |
+|  | dcwater.com | brain cipher | 2026-12-22 | ransomlook |
+|  | JBAConsulting (JBA Group) | whitearmor | 2026-12-22 | ransomlook, ransomware.live |
+|  | Blauer | global secret group | 2026-12-22 | ransomlook, ransomware.live |
+|  | The Northwest Group, LLC | global secret group | 2026-12-22 | ransomlook, ransomware.live |
+|  | Reinova S.p.A. | climax | 2026-12-22 | ransomlook |
+|  | Little Otter Health | redwire | 2026-12-22 | ransomware.live |
+|  | Wellthy | redwire | 2026-12-22 | ransomware.live |
+|  | Aster DM Healthcare | redwire | 2026-12-22 | ransomware.live |
+|  | Freedom Mortgage | redwire | 2026-12-22 | ransomware.live |
+|  | Coyote Logistics | redwire | 2026-12-22 | ransomware.live |
+|  | Thomson Linear | redwire | 2026-12-22 | ransomware.live |
+|  | Keep | redwire | 2026-12-22 | ransomware.live |
+|  | Saia | redwire | 2026-12-22 | ransomware.live |
+|  | CommonSpirit Health | redwire | 2026-12-22 | ransomware.live |
+|  | Pitt Ohio | redwire | 2026-12-22 | ransomware.live |
+|  | MeUndies | redwire | 2026-12-22 | ransomware.live |
+|  | Protective Life | redwire | 2026-12-22 | ransomware.live |
+|  | isoskele.fr | braincipher | 2026-12-22 | ransomware.live |
+|  | ascendlaboratories.com | braincipher | 2026-12-22 | ransomware.live |
+|  | dcwater.com | braincipher | 2026-12-22 | ransomware.live |
+|  | Deleted 1 | kn0tt | 2026-12-22 | ransomware.live |
