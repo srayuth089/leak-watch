@@ -1,0 +1,590 @@
+{
+ "date": "2026-12-24",
+ "count": 39,
+ "items": [
+  {
+   "victim": "Guangdong Nanfeng Group",
+   "group": "vexy",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Sunset Ripples Wedding",
+   "group": "vexy",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Unknown - France",
+   "group": "vexy",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Unknown - Netherlands",
+   "group": "vexy",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Allied Moulded Products",
+   "group": "global secret group",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "milberg.com",
+   "group": "brain cipher",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Merit Software",
+   "group": "rhysida",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Sante Health System",
+   "group": "the gentlemen",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Oakwood Communities",
+   "group": "the gentlemen",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Rexel USA",
+   "group": "the gentlemen",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Carient",
+   "group": "the gentlemen",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "nh***c.com",
+   "group": "everstake",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Barry Roofing, Inc.",
+   "group": "qilin",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Wekke/BBM Schoonmaakdiensten",
+   "group": "qilin",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Rayus",
+   "group": "x corp",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Vizient Inc",
+   "group": "x corp",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "B.one Furniture Co., Ltd",
+   "group": "ransomhouse",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Transworld Systems",
+   "group": "x corp",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Outreach AI",
+   "group": "x corp",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "American Equity",
+   "group": "x corp",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Intersnack Group",
+   "group": "ivy glimmer",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Apollo Group Management",
+   "group": "paradox",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "USRobotics",
+   "group": "ransomhouse",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Morgan Lewis",
+   "group": "paradox",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "DOMOSA Decoraciones, C.A.",
+   "group": "ransomhouse",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "OMS GROUP",
+   "group": "qilin",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Adecco Group AG",
+   "group": "falcon",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Neurocrine Biosciences, Inc",
+   "group": "falcon",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Chesterfield Township Police Department",
+   "group": "rhysida",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "BI Management GmbH",
+   "group": "aurora",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "DVA International GmbH",
+   "group": "aurora",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Collins Law",
+   "group": "qilin",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Bridgeway, Inc. Data Breach",
+   "group": "hyflock",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "MDFlow Systems",
+   "group": "spirals",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Apollo Global Management",
+   "group": "paradox",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "milberg.com",
+   "group": "braincipher",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "nh*****c.com",
+   "group": "everstake",
+   "date": "2026-12-23",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "DICKINSON WRIGHT PLLC",
+   "group": "x corp",
+   "date": "2026-12-21",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  },
+  {
+   "victim": "Nordstrom",
+   "group": "x corp",
+   "date": "2026-12-20",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-24 00:45"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": false,
+   "genesis": true,
+   "global_secret_group": true,
+   "gorgona": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "ivy_glimmer": true,
+   "kn0tt": false,
+   "kotik": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "onslaught": true,
+   "orova": true,
+   "osiris2026": true,
+   "panzer": true,
+   "paradox": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "run_some_wares": true,
+   "sanguis": false,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": false,
+   "wallstreet": true,
+   "whitearmor": true,
+   "x_corp": true
+  }
+ }
+}

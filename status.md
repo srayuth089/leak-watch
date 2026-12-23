@@ -1,4 +1,4 @@
-# Status 2026-12-23
+# Status 2026-12-24
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -32,7 +32,7 @@
 | endzone | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
-| falcon | 🟢 |
+| falcon | 🔴 |
 | genesis | 🟢 |
 | global_secret_group | 🟢 |
 | gorgona | 🟢 |
@@ -42,6 +42,7 @@
 | inception | 🟢 |
 | insomnia | 🟢 |
 | interlock | 🔴 |
+| ivy_glimmer | 🟢 |
 | kn0tt | 🔴 |
 | kotik | 🟢 |
 | leaknet | 🟢 |
@@ -59,6 +60,7 @@
 | orova | 🟢 |
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
+| paradox | 🟢 |
 | payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
@@ -68,7 +70,7 @@
 | redwire | 🟢 |
 | rhysida | 🟢 |
 | run_some_wares | 🟢 |
-| sanguis | 🟢 |
+| sanguis | 🔴 |
 | scarlettgroup | 🟢 |
 | shard | 🟢 |
 | shiba | 🟢 |
@@ -82,6 +84,8 @@
 | termite | 🟢 |
 | the_gentlemen | 🟢 |
 | ven0m | 🟢 |
-| vortex | 🟢 |
+| vexy | 🟢 |
+| vortex | 🔴 |
 | wallstreet | 🟢 |
-| whitearmor | 🔴 |
+| whitearmor | 🟢 |
+| x_corp | 🟢 |

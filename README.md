@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/23-1002.md](snapshots/2026/12/23-1002.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/24-0045.md](snapshots/2026/12/24-0045.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-23 10:02 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-24 00:45 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,57 +32,46 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (61 new)
+## This run (39 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | Miriam Minas Mercedes Benz | the gentlemen | 2026-12-23 | ransomlook |
-|  | IML Group | the gentlemen | 2026-12-23 | ransomlook |
-|  | New Tech Global | the gentlemen | 2026-12-23 | ransomlook |
-|  | BInfinite | the gentlemen | 2026-12-23 | ransomlook |
-|  | Neurologie Psychiatrie | the gentlemen | 2026-12-23 | ransomlook |
-|  | Ostdeutsche Psychotherapeutenkammer | the gentlemen | 2026-12-23 | ransomlook |
-|  | Sunay Yildirim | the gentlemen | 2026-12-22 | ransomlook |
-|  | SG Stores | the gentlemen | 2026-12-22 | ransomlook |
-|  | MAG Mannheimer | the gentlemen | 2026-12-22 | ransomlook |
-|  | Costanzo Pepper | the gentlemen | 2026-12-22 | ransomlook |
-|  | Hardin County Schools | the gentlemen | 2026-12-22 | ransomlook |
-|  | Big 5 Electronics | the gentlemen | 2026-12-22 | ransomlook |
-|  | McInnis Electric | the gentlemen | 2026-12-22 | ransomlook |
-|  | Podt Alplain Group | the gentlemen | 2026-12-22 | ransomlook |
-|  | Paul Bunyan Technologies | the gentlemen | 2026-12-22 | ransomlook |
-|  | Natsoft Corporation: FULL DATA LIVE-TAX RETURNS, VISAS, SSNs | leaknet | 2026-12-22 | ransomlook |
-|  | Hof Hotels | the gentlemen | 2026-12-22 | ransomlook |
-|  | NeuroCheck | the gentlemen | 2026-12-22 | ransomlook |
-|  | Parker Waichman | the gentlemen | 2026-12-22 | ransomlook |
-|  | Shamrock Plumbing | the gentlemen | 2026-12-22 | ransomlook |
-|  | Panion BF Biotech | the gentlemen | 2026-12-22 | ransomlook |
-|  | AtlasInvest | the gentlemen | 2026-12-22 | ransomlook |
-|  | CLC Marketing Ventures Corp | the gentlemen | 2026-12-22 | ransomlook |
-|  | Cracks in the Cloud.... | whitearmor | 2026-12-22 | ransomlook, ransomware.live |
-|  | Usha Fire | netrunner | 2026-12-22 | ransomlook, ransomware.live |
-|  | Opus Packaging | global secret group | 2026-12-22 | ransomlook, ransomware.live |
-|  | rba.es | brain cipher | 2026-12-22 | ransomlook |
-|  | isoskele.fr | brain cipher | 2026-12-22 | ransomlook |
-|  | ascendlaboratories.com | brain cipher | 2026-12-22 | ransomlook |
-|  | dcwater.com | brain cipher | 2026-12-22 | ransomlook |
-|  | JBAConsulting (JBA Group) | whitearmor | 2026-12-22 | ransomlook, ransomware.live |
-|  | Blauer | global secret group | 2026-12-22 | ransomlook, ransomware.live |
-|  | The Northwest Group, LLC | global secret group | 2026-12-22 | ransomlook, ransomware.live |
-|  | Reinova S.p.A. | climax | 2026-12-22 | ransomlook |
-|  | Little Otter Health | redwire | 2026-12-22 | ransomware.live |
-|  | Wellthy | redwire | 2026-12-22 | ransomware.live |
-|  | Aster DM Healthcare | redwire | 2026-12-22 | ransomware.live |
-|  | Freedom Mortgage | redwire | 2026-12-22 | ransomware.live |
-|  | Coyote Logistics | redwire | 2026-12-22 | ransomware.live |
-|  | Thomson Linear | redwire | 2026-12-22 | ransomware.live |
-|  | Keep | redwire | 2026-12-22 | ransomware.live |
-|  | Saia | redwire | 2026-12-22 | ransomware.live |
-|  | CommonSpirit Health | redwire | 2026-12-22 | ransomware.live |
-|  | Pitt Ohio | redwire | 2026-12-22 | ransomware.live |
-|  | MeUndies | redwire | 2026-12-22 | ransomware.live |
-|  | Protective Life | redwire | 2026-12-22 | ransomware.live |
-|  | isoskele.fr | braincipher | 2026-12-22 | ransomware.live |
-|  | ascendlaboratories.com | braincipher | 2026-12-22 | ransomware.live |
-|  | dcwater.com | braincipher | 2026-12-22 | ransomware.live |
-|  | Deleted 1 | kn0tt | 2026-12-22 | ransomware.live |
+|  | Guangdong Nanfeng Group | vexy | 2026-12-23 | ransomlook |
+|  | Sunset Ripples Wedding | vexy | 2026-12-23 | ransomlook |
+|  | Unknown - France | vexy | 2026-12-23 | ransomlook |
+|  | Unknown - Netherlands | vexy | 2026-12-23 | ransomlook |
+|  | Allied Moulded Products | global secret group | 2026-12-23 | ransomlook |
+|  | milberg.com | brain cipher | 2026-12-23 | ransomlook |
+|  | Merit Software | rhysida | 2026-12-23 | ransomlook |
+|  | Sante Health System | the gentlemen | 2026-12-23 | ransomlook |
+|  | Oakwood Communities | the gentlemen | 2026-12-23 | ransomlook |
+|  | Rexel USA | the gentlemen | 2026-12-23 | ransomlook |
+|  | Carient | the gentlemen | 2026-12-23 | ransomlook |
+|  | nh***c.com | everstake | 2026-12-23 | ransomlook |
+|  | Barry Roofing, Inc. | qilin | 2026-12-23 | ransomlook, ransomware.live |
+|  | Wekke/BBM Schoonmaakdiensten | qilin | 2026-12-23 | ransomlook, ransomware.live |
+|  | Rayus | x corp | 2026-12-23 | ransomlook |
+|  | Vizient Inc | x corp | 2026-12-23 | ransomlook |
+|  | B.one Furniture Co., Ltd | ransomhouse | 2026-12-23 | ransomlook, ransomware.live |
+|  | Transworld Systems | x corp | 2026-12-23 | ransomlook |
+|  | Outreach AI | x corp | 2026-12-23 | ransomlook |
+|  | American Equity | x corp | 2026-12-23 | ransomlook |
+|  | Intersnack Group | ivy glimmer | 2026-12-23 | ransomlook, ransomware.live |
+|  | Apollo Group Management | paradox | 2026-12-23 | ransomlook |
+|  | USRobotics | ransomhouse | 2026-12-23 | ransomlook, ransomware.live |
+|  | Morgan Lewis | paradox | 2026-12-23 | ransomlook, ransomware.live |
+|  | DOMOSA Decoraciones, C.A. | ransomhouse | 2026-12-23 | ransomlook, ransomware.live |
+|  | OMS GROUP | qilin | 2026-12-23 | ransomlook, ransomware.live |
+|  | Adecco Group AG | falcon | 2026-12-23 | ransomlook, ransomware.live |
+|  | Neurocrine Biosciences, Inc | falcon | 2026-12-23 | ransomlook, ransomware.live |
+|  | Chesterfield Township Police Department | rhysida | 2026-12-23 | ransomlook, ransomware.live |
+|  | BI Management GmbH | aurora | 2026-12-23 | ransomlook, ransomware.live |
+|  | DVA International GmbH | aurora | 2026-12-23 | ransomlook, ransomware.live |
+|  | Collins Law | qilin | 2026-12-23 | ransomlook, ransomware.live |
+|  | Bridgeway, Inc. Data Breach | hyflock | 2026-12-23 | ransomlook, ransomware.live |
+|  | MDFlow Systems | spirals | 2026-12-23 | ransomlook, ransomware.live |
+|  | Apollo Global Management | paradox | 2026-12-23 | ransomware.live |
+|  | milberg.com | braincipher | 2026-12-23 | ransomware.live |
+|  | nh*****c.com | everstake | 2026-12-23 | ransomware.live |
+|  | DICKINSON WRIGHT PLLC | x corp | 2026-12-21 | ransomlook |
+|  | Nordstrom | x corp | 2026-12-20 | ransomlook |
