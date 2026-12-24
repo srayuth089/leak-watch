@@ -27,12 +27,13 @@
 | bravox | 🟢 |
 | climax | 🟢 |
 | dark_project | 🟢 |
+| direwolf | 🟢 |
 | eclipse | 🟢 |
 | emperador | 🟢 |
 | endzone | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
-| falcon | 🔴 |
+| falcon | 🟢 |
 | genesis | 🟢 |
 | global_secret_group | 🟢 |
 | gorgona | 🟢 |
@@ -43,8 +44,7 @@
 | insomnia | 🟢 |
 | interlock | 🔴 |
 | ivy_glimmer | 🟢 |
-| kn0tt | 🔴 |
-| kotik | 🟢 |
+| kn0tt | 🟢 |
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
@@ -56,12 +56,11 @@
 | netrunner | 🟢 |
 | nightspire | 🔴 |
 | obsoft | 🟢 |
-| onslaught | 🟢 |
 | orova | 🟢 |
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
 | paradox | 🟢 |
-| payload | 🟢 |
+| payload | 🔴 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
@@ -70,7 +69,7 @@
 | redwire | 🟢 |
 | rhysida | 🟢 |
 | run_some_wares | 🟢 |
-| sanguis | 🔴 |
+| sanguis | 🟢 |
 | scarlettgroup | 🟢 |
 | shard | 🟢 |
 | shiba | 🟢 |
@@ -85,7 +84,7 @@
 | the_gentlemen | 🟢 |
 | ven0m | 🟢 |
 | vexy | 🟢 |
-| vortex | 🔴 |
+| vortex | 🟢 |
 | wallstreet | 🟢 |
-| whitearmor | 🟢 |
+| whitearmor | 🔴 |
 | x_corp | 🟢 |

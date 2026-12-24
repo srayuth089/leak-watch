@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/24-0045.md](snapshots/2026/12/24-0045.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/24-1007.md](snapshots/2026/12/24-1007.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-24 00:45 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-24 10:07 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,46 +32,57 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (39 new)
+## This run (53 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | Guangdong Nanfeng Group | vexy | 2026-12-23 | ransomlook |
-|  | Sunset Ripples Wedding | vexy | 2026-12-23 | ransomlook |
-|  | Unknown - France | vexy | 2026-12-23 | ransomlook |
-|  | Unknown - Netherlands | vexy | 2026-12-23 | ransomlook |
-|  | Allied Moulded Products | global secret group | 2026-12-23 | ransomlook |
-|  | milberg.com | brain cipher | 2026-12-23 | ransomlook |
-|  | Merit Software | rhysida | 2026-12-23 | ransomlook |
-|  | Sante Health System | the gentlemen | 2026-12-23 | ransomlook |
-|  | Oakwood Communities | the gentlemen | 2026-12-23 | ransomlook |
-|  | Rexel USA | the gentlemen | 2026-12-23 | ransomlook |
-|  | Carient | the gentlemen | 2026-12-23 | ransomlook |
-|  | nh***c.com | everstake | 2026-12-23 | ransomlook |
-|  | Barry Roofing, Inc. | qilin | 2026-12-23 | ransomlook, ransomware.live |
-|  | Wekke/BBM Schoonmaakdiensten | qilin | 2026-12-23 | ransomlook, ransomware.live |
-|  | Rayus | x corp | 2026-12-23 | ransomlook |
-|  | Vizient Inc | x corp | 2026-12-23 | ransomlook |
-|  | B.one Furniture Co., Ltd | ransomhouse | 2026-12-23 | ransomlook, ransomware.live |
-|  | Transworld Systems | x corp | 2026-12-23 | ransomlook |
-|  | Outreach AI | x corp | 2026-12-23 | ransomlook |
-|  | American Equity | x corp | 2026-12-23 | ransomlook |
-|  | Intersnack Group | ivy glimmer | 2026-12-23 | ransomlook, ransomware.live |
-|  | Apollo Group Management | paradox | 2026-12-23 | ransomlook |
-|  | USRobotics | ransomhouse | 2026-12-23 | ransomlook, ransomware.live |
-|  | Morgan Lewis | paradox | 2026-12-23 | ransomlook, ransomware.live |
-|  | DOMOSA Decoraciones, C.A. | ransomhouse | 2026-12-23 | ransomlook, ransomware.live |
-|  | OMS GROUP | qilin | 2026-12-23 | ransomlook, ransomware.live |
-|  | Adecco Group AG | falcon | 2026-12-23 | ransomlook, ransomware.live |
-|  | Neurocrine Biosciences, Inc | falcon | 2026-12-23 | ransomlook, ransomware.live |
-|  | Chesterfield Township Police Department | rhysida | 2026-12-23 | ransomlook, ransomware.live |
-|  | BI Management GmbH | aurora | 2026-12-23 | ransomlook, ransomware.live |
-|  | DVA International GmbH | aurora | 2026-12-23 | ransomlook, ransomware.live |
-|  | Collins Law | qilin | 2026-12-23 | ransomlook, ransomware.live |
-|  | Bridgeway, Inc. Data Breach | hyflock | 2026-12-23 | ransomlook, ransomware.live |
-|  | MDFlow Systems | spirals | 2026-12-23 | ransomlook, ransomware.live |
-|  | Apollo Global Management | paradox | 2026-12-23 | ransomware.live |
-|  | milberg.com | braincipher | 2026-12-23 | ransomware.live |
-|  | nh*****c.com | everstake | 2026-12-23 | ransomware.live |
-|  | DICKINSON WRIGHT PLLC | x corp | 2026-12-21 | ransomlook |
-|  | Nordstrom | x corp | 2026-12-20 | ransomlook |
+|  | CNC Catastrophe & National Claims | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | COMPEX | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | MCMC | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | Bordas & Bordas | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | Reddy Neumann Brown PC | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | Pacific Coast Title Company | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | Southern Oak Insurance | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | Column Case Management | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | Answering Legal | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | Benincasa Law Firm | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | Hankins Eastup Deaton Tonn Seay & Scarborough | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | Esquire Deposition Solutions | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | Biomedical Equipment | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | Raines Feldman Littrell LLP | everest | 2026-12-24 | ransomlook, ransomware.live |
+|  | SUN Automation Group | qilin | 2026-12-24 | ransomlook, ransomware.live |
+|  | ISCC / JAROUDI GROUP | sanguis | 2026-12-24 | ransomlook, ransomware.live |
+|  | Audio-Digest Foundation | direwolf | 2026-12-23 | ransomlook, ransomware.live |
+|  | Detego Global | metaencryptor | 2026-12-23 | ransomlook, ransomware.live |
+|  | Ivandafish | play | 2026-12-23 | ransomlook, ransomware.live |
+|  | Green Newton Jamison | play | 2026-12-23 | ransomlook, ransomware.live |
+|  | EZ Pay Buildings | play | 2026-12-23 | ransomlook, ransomware.live |
+|  | CARSTAR | play | 2026-12-23 | ransomlook, ransomware.live |
+|  | TA Equipment Finance | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Simons | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Qubole Inc. | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | McKesson Corporation | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Lyft, Inc. | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | HD Supply | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Fowler Financial Group | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Fidelidade | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Dynata | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | DoorDash | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | C&C Offset Printing | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Ardagh Financial | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Alphabet | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Coegi | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Mix Media Group, LLC | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | HUMAN Security, Inc. | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Ariat International, Inc. | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Splash | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Tolmar, Inc. | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Scienture Holdings, Inc. | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Babyshop | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Affinitiv | n0n | 2026-12-23 | ransomlook, ransomware.live |
+|  | Pelayo Seguros | takeover | 2026-12-23 | ransomware.live |
+|  | NIITKD | rooklocker | 2026-12-23 | ransomware.live |
+|  | LLC RTK (РТК) | rooklocker | 2026-12-23 | ransomware.live |
+|  | ATICO-Fakhreldin Group | interlock | 2026-12-23 | ransomware.live |
+|  | Guangdong Nanfeng Group | vexy ransomware | 2026-12-23 | ransomware.live |
+|  | Sunset Ripples Wedding | vexy ransomware | 2026-12-23 | ransomware.live |
