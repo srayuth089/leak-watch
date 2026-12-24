@@ -1,0 +1,458 @@
+{
+ "date": "2026-12-25",
+ "count": 29,
+ "items": [
+  {
+   "victim": "SouthGobi Resources",
+   "group": "the gentlemen",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "R...",
+   "group": "leakeddata",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Access Health Louisiana",
+   "group": "booba team",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Los Angeles Homeless Services Authority",
+   "group": "booba team",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Eye Associates",
+   "group": "booba team",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Lelie zorggroep",
+   "group": "booba team",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Liewen Dobaussen",
+   "group": "booba team",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Darrois Villey Maillot Brochier",
+   "group": "anubis",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Event USA",
+   "group": "inc ransom",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "University Hospitals Health System",
+   "group": "rhysida",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "boad.org",
+   "group": "lockbit5",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Community Resource Project",
+   "group": "abyss-data",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Lancer Insurance",
+   "group": "everest",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Department of Environmental Protection",
+   "group": "everest",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Conduent Incorporated",
+   "group": "falcon",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "R...",
+   "group": "silentransomgroup",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Premier Inc",
+   "group": "redwire",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Regence",
+   "group": "redwire",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Intermountain Health",
+   "group": "redwire",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Navient",
+   "group": "redwire",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "GKSS Limited",
+   "group": "interlock",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Event USA",
+   "group": "incransom",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Access Health Louisiana",
+   "group": "booba project",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Los Angeles Homeless Services Authority",
+   "group": "booba project",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Eye Associates",
+   "group": "booba project",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Lelie zorggroep",
+   "group": "booba project",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Liewen Dobaussen",
+   "group": "booba project",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Community Resource Project",
+   "group": "abyss",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 00:33"
+  },
+  {
+   "victim": "Company #10",
+   "group": "obsoft",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-25 00:33"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "abyss-data": true,
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "direwolf": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": true,
+   "global_secret_group": true,
+   "gorgona": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "inception": true,
+   "insomnia": true,
+   "interlock": false,
+   "ivy_glimmer": true,
+   "kn0tt": false,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": false,
+   "metaencryptor": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": false,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "orova": true,
+   "osiris2026": true,
+   "panzer": true,
+   "paradox": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "run_some_wares": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true,
+   "x_corp": true
+  }
+ }
+}

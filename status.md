@@ -1,4 +1,4 @@
-# Status 2026-12-24
+# Status 2026-12-25
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -11,6 +11,7 @@
 | Group | Online |
 |---|---|
 | 2027_dataleaks | 🟢 |
+| abyss-data | 🟢 |
 | ailock | 🟢 |
 | akira | 🟢 |
 | alduin | 🟢 |
@@ -44,15 +45,15 @@
 | insomnia | 🟢 |
 | interlock | 🔴 |
 | ivy_glimmer | 🟢 |
-| kn0tt | 🟢 |
+| kn0tt | 🔴 |
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
-| memory_hole | 🟢 |
+| memory_hole | 🔴 |
 | metaencryptor | 🟢 |
 | money_message | 🟢 |
 | morpheus | 🟢 |
-| n0n | 🟢 |
+| n0n | 🔴 |
 | netrunner | 🟢 |
 | nightspire | 🔴 |
 | obsoft | 🟢 |
@@ -60,7 +61,7 @@
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
 | paradox | 🟢 |
-| payload | 🔴 |
+| payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
@@ -86,5 +87,5 @@
 | vexy | 🟢 |
 | vortex | 🟢 |
 | wallstreet | 🟢 |
-| whitearmor | 🔴 |
+| whitearmor | 🟢 |
 | x_corp | 🟢 |
