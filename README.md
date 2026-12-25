@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/25-0033.md](snapshots/2026/12/25-0033.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/25-0954.md](snapshots/2026/12/25-0954.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-25 00:33 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-25 09:54 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,36 +32,24 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (29 new)
+## This run (17 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | SouthGobi Resources | the gentlemen | 2026-12-24 | ransomlook |
-|  | R... | leakeddata | 2026-12-24 | ransomlook |
-|  | Access Health Louisiana | booba team | 2026-12-24 | ransomlook |
-|  | Los Angeles Homeless Services Authority | booba team | 2026-12-24 | ransomlook |
-|  | Eye Associates | booba team | 2026-12-24 | ransomlook |
-|  | Lelie zorggroep | booba team | 2026-12-24 | ransomlook |
-|  | Liewen Dobaussen | booba team | 2026-12-24 | ransomlook |
-|  | Darrois Villey Maillot Brochier | anubis | 2026-12-24 | ransomlook |
-|  | Event USA | inc ransom | 2026-12-24 | ransomlook |
-|  | University Hospitals Health System | rhysida | 2026-12-24 | ransomlook, ransomware.live |
-|  | boad.org | lockbit5 | 2026-12-24 | ransomlook, ransomware.live |
-|  | Community Resource Project | abyss-data | 2026-12-24 | ransomlook |
-|  | Lancer Insurance | everest | 2026-12-24 | ransomlook, ransomware.live |
-|  | Department of Environmental Protection | everest | 2026-12-24 | ransomlook, ransomware.live |
-|  | Conduent Incorporated | falcon | 2026-12-24 | ransomware.live |
-|  | R... | silentransomgroup | 2026-12-24 | ransomware.live |
-|  | Premier Inc | redwire | 2026-12-24 | ransomware.live |
-|  | Regence | redwire | 2026-12-24 | ransomware.live |
-|  | Intermountain Health | redwire | 2026-12-24 | ransomware.live |
-|  | Navient | redwire | 2026-12-24 | ransomware.live |
-|  | GKSS Limited | interlock | 2026-12-24 | ransomware.live |
-|  | Event USA | incransom | 2026-12-24 | ransomware.live |
-|  | Access Health Louisiana | booba project | 2026-12-24 | ransomware.live |
-|  | Los Angeles Homeless Services Authority | booba project | 2026-12-24 | ransomware.live |
-|  | Eye Associates | booba project | 2026-12-24 | ransomware.live |
-|  | Lelie zorggroep | booba project | 2026-12-24 | ransomware.live |
-|  | Liewen Dobaussen | booba project | 2026-12-24 | ransomware.live |
-|  | Community Resource Project | abyss | 2026-12-24 | ransomware.live |
-|  | Company #10 | obsoft | 2026-12-24 | ransomware.live |
+|  | CSX Group | whitearmor | 2026-12-25 | ransomlook |
+|  | UniNet | vexy | 2026-12-25 | ransomlook |
+|  | AAR CORP | falcon | 2026-12-25 | ransomlook, ransomware.live |
+|  | bawauag | bavacai | 2026-12-24 | ransomlook |
+|  | Canadian Fruit & Produce | qilin | 2026-12-24 | ransomlook, ransomware.live |
+|  | Regard Caméra | vexy | 2026-12-24 | ransomlook |
+|  | TUS Network | vexy | 2026-12-24 | ransomlook |
+|  | Adient US LLC | eclipse | 2026-12-24 | ransomlook, ransomware.live |
+|  | Shanghai Yutian Guanjia Technology ("Mobitech") | eclipse | 2026-12-24 | ransomlook, ransomware.live |
+|  | Carolina Warehousing LLC | eclipse | 2026-12-24 | ransomlook, ransomware.live |
+|  | ALANOD GmbH & Co. KG | eclipse | 2026-12-24 | ransomlook, ransomware.live |
+|  | Podt Alplain Group | eclipse | 2026-12-24 | ransomlook, ransomware.live |
+|  | UniNet | vexy ransomware | 2026-12-24 | ransomware.live |
+|  | Erotikk1.no | whitearmor | 2026-12-24 | ransomware.live |
+|  | Regard Caméra | vexy ransomware | 2026-12-24 | ransomware.live |
+|  | TUS Network | vexy ransomware | 2026-12-24 | ransomware.live |
+|  | DeQueen Public School | interlock | 2026-12-24 | ransomware.live |

@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-25",
+ "count": 17,
+ "items": [
+  {
+   "victim": "CSX Group",
+   "group": "whitearmor",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "UniNet",
+   "group": "vexy",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "AAR CORP",
+   "group": "falcon",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "bawauag",
+   "group": "bavacai",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "Canadian Fruit & Produce",
+   "group": "qilin",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "Regard Caméra",
+   "group": "vexy",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "TUS Network",
+   "group": "vexy",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "Adient US LLC",
+   "group": "eclipse",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "Shanghai Yutian Guanjia Technology (\"Mobitech\")",
+   "group": "eclipse",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "Carolina Warehousing LLC",
+   "group": "eclipse",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "ALANOD GmbH & Co. KG",
+   "group": "eclipse",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "Podt Alplain Group",
+   "group": "eclipse",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "UniNet",
+   "group": "vexy ransomware",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "Erotikk1.no",
+   "group": "whitearmor",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "Regard Caméra",
+   "group": "vexy ransomware",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "TUS Network",
+   "group": "vexy ransomware",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 09:54"
+  },
+  {
+   "victim": "DeQueen Public School",
+   "group": "interlock",
+   "date": "2026-12-24",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-25 09:54"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "abyss-data": true,
+   "ailock": true,
+   "akira": true,
+   "alduin": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "climax": true,
+   "dark_project": true,
+   "direwolf": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": true,
+   "global_secret_group": true,
+   "gorgona": true,
+   "hyflock": true,
+   "iah647": false,
+   "inc_ransom": true,
+   "insomnia": true,
+   "interlock": false,
+   "ivy_glimmer": true,
+   "kn0tt": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": true,
+   "metaencryptor": false,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "orova": true,
+   "osiris2026": true,
+   "panzer": true,
+   "paradox": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "run_some_wares": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": true,
+   "x_corp": true
+  }
+ }
+}
