@@ -1,4 +1,4 @@
-# Status 2026-12-25
+# Status 2026-12-26
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -28,6 +28,7 @@
 | climax | 🟢 |
 | dark_project | 🟢 |
 | direwolf | 🟢 |
+| doommageddon | 🟢 |
 | eclipse | 🟢 |
 | emperador | 🟢 |
 | endzone | 🟢 |
@@ -38,7 +39,7 @@
 | global_secret_group | 🟢 |
 | gorgona | 🟢 |
 | hyflock | 🟢 |
-| iah647 | 🔴 |
+| iah647 | 🟢 |
 | inc_ransom | 🟢 |
 | insomnia | 🟢 |
 | interlock | 🔴 |
@@ -48,18 +49,17 @@
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
 | memory_hole | 🟢 |
-| metaencryptor | 🔴 |
+| metaencryptor | 🟢 |
 | money_message | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |
 | netrunner | 🟢 |
 | nightspire | 🔴 |
 | obsoft | 🟢 |
-| orova | 🟢 |
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
 | paradox | 🟢 |
-| payload | 🟢 |
+| payload | 🔴 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
@@ -85,5 +85,5 @@
 | vexy | 🟢 |
 | vortex | 🟢 |
 | wallstreet | 🟢 |
-| whitearmor | 🟢 |
+| whitearmor | 🔴 |
 | x_corp | 🟢 |

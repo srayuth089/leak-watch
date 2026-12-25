@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/25-0954.md](snapshots/2026/12/25-0954.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/26-0031.md](snapshots/2026/12/26-0031.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-25 09:54 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-26 00:31 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,24 +32,57 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (17 new)
+## This run (91 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | CSX Group | whitearmor | 2026-12-25 | ransomlook |
-|  | UniNet | vexy | 2026-12-25 | ransomlook |
-|  | AAR CORP | falcon | 2026-12-25 | ransomlook, ransomware.live |
-|  | bawauag | bavacai | 2026-12-24 | ransomlook |
-|  | Canadian Fruit & Produce | qilin | 2026-12-24 | ransomlook, ransomware.live |
-|  | Regard Caméra | vexy | 2026-12-24 | ransomlook |
-|  | TUS Network | vexy | 2026-12-24 | ransomlook |
-|  | Adient US LLC | eclipse | 2026-12-24 | ransomlook, ransomware.live |
-|  | Shanghai Yutian Guanjia Technology ("Mobitech") | eclipse | 2026-12-24 | ransomlook, ransomware.live |
-|  | Carolina Warehousing LLC | eclipse | 2026-12-24 | ransomlook, ransomware.live |
-|  | ALANOD GmbH & Co. KG | eclipse | 2026-12-24 | ransomlook, ransomware.live |
-|  | Podt Alplain Group | eclipse | 2026-12-24 | ransomlook, ransomware.live |
-|  | UniNet | vexy ransomware | 2026-12-24 | ransomware.live |
-|  | Erotikk1.no | whitearmor | 2026-12-24 | ransomware.live |
-|  | Regard Caméra | vexy ransomware | 2026-12-24 | ransomware.live |
-|  | TUS Network | vexy ransomware | 2026-12-24 | ransomware.live |
-|  | DeQueen Public School | interlock | 2026-12-24 | ransomware.live |
+|  | YONGLI Belting | the gentlemen | 2026-12-25 | ransomlook |
+|  | Blue Stone | the gentlemen | 2026-12-25 | ransomlook |
+|  | Groupe Isautier | the gentlemen | 2026-12-25 | ransomlook |
+|  | RD Logic | the gentlemen | 2026-12-25 | ransomlook |
+|  | Medizinisches Versorgungszentrum Laim | the gentlemen | 2026-12-25 | ransomlook |
+|  | Lueder Larkin Hunter | the gentlemen | 2026-12-25 | ransomlook |
+|  | Citrus Grande Hotel Pattaya | the gentlemen | 2026-12-25 | ransomlook |
+|  | Calbee America | the gentlemen | 2026-12-25 | ransomlook |
+|  | Licking Heights Local School District | the gentlemen | 2026-12-25 | ransomlook |
+|  | Secure America | the gentlemen | 2026-12-25 | ransomlook |
+|  | Lumos Nigeria | the gentlemen | 2026-12-25 | ransomlook |
+|  | Melimu | the gentlemen | 2026-12-25 | ransomlook |
+|  | Greenfield Industries, Inc. | inc ransom | 2026-12-25 | ransomlook |
+|  | Ventec Life Systems | rhysida | 2026-12-25 | ransomlook, ransomware.live |
+|  | Bayside Auto Group | qilin | 2026-12-25 | ransomlook, ransomware.live |
+|  | Centrum Usług Logistycznych | qilin | 2026-12-25 | ransomlook, ransomware.live |
+|  | Aluminum Blanking Company | qilin | 2026-12-25 | ransomlook, ransomware.live |
+|  | Avantia Labs, Inc. | qilin | 2026-12-25 | ransomlook, ransomware.live |
+|  | GSK InTek Co., Ltd | qilin | 2026-12-25 | ransomlook, ransomware.live |
+|  | PSALM Corporation | qilin | 2026-12-25 | ransomlook, ransomware.live |
+|  | Comcast - Sample | the cabal | 2026-12-25 | ransomlook |
+|  | DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad | rhysida | 2026-12-25 | ransomlook, ransomware.live |
+|  | Mantina Quarries and Mantina Concrete | inc ransom | 2026-12-25 | ransomlook |
+|  | L** T**** L************** | doommageddon | 2026-12-25 | ransomlook, ransomware.live |
+|  | NEW ANNOUNCEMENT | doommageddon | 2026-12-25 | ransomlook |
+|  | Instacart | emperador | 2026-12-25 | ransomlook, ransomware.live |
+|  | Greenfield Industries, Inc. | incransom | 2026-12-25 | ransomware.live |
+|  | Lean Industries | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Bornquist | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Storr Office Environments | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Avmax Group | thegentlemen | 2026-12-25 | ransomware.live |
+|  | WIIK | thegentlemen | 2026-12-25 | ransomware.live |
+|  | AW Indonesia | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Zipps Sports Grill | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Macefield Ventures | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Nutricia MMP Danone Multi Nutrition | thegentlemen | 2026-12-25 | ransomware.live |
+|  | GFUN | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Millennium Smiles | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Schwerer Dental Care | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Dana Butcher Associates | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Northwest Synergy | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Glamera | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Thousand Islands Playhouse | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Parkside Management Services | thegentlemen | 2026-12-25 | ransomware.live |
+|  | REACH4 Communications | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Protean Construction Products | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Sprint Logistics | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Hyttetorget | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Banco Santa Cruz | thegentlemen | 2026-12-25 | ransomware.live |
+|  | Banco Entre Rios | thegentlemen | 2026-12-25 | ransomware.live |
