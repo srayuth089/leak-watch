@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-26",
+ "count": 17,
+ "items": [
+  {
+   "victim": "Hamilton Insurance Group",
+   "group": "everest",
+   "date": "2026-12-26",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "Walconsultant",
+   "group": "climax",
+   "date": "2026-12-26",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "Walconsultant",
+   "group": "climax inc",
+   "date": "2026-12-26",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "Ventura Securities Limited",
+   "group": "ammit",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "ESMT (https://www.esmt.com.tw/en)",
+   "group": "qilin",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "Krypton Chemists",
+   "group": "rhysida",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "Big Star Transportation",
+   "group": "pear",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "Publicis Groupe",
+   "group": "n0n",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "V&A Inc.",
+   "group": "inc ransom",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "NIITKD - First part",
+   "group": "rooklocker",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "Workmate + ITVis",
+   "group": "ammit",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "studiogriffanti.it",
+   "group": "memory hole",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "elber.ind.br",
+   "group": "memory hole",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "agerit.cz",
+   "group": "memory hole",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "biodiffusione.net",
+   "group": "memory hole",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "tangramint.com",
+   "group": "memory hole",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-26 09:44"
+  },
+  {
+   "victim": "V&A Inc.",
+   "group": "incransom",
+   "date": "2026-12-25",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-26 09:44"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "abyss-data": true,
+   "ailock": true,
+   "alduin": true,
+   "ammit": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "azur_group": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "climax": true,
+   "dark_project": true,
+   "direwolf": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "falcon": true,
+   "genesis": true,
+   "global_secret_group": true,
+   "gorgona": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "insomnia": true,
+   "interlock": false,
+   "ivy_glimmer": true,
+   "kn0tt": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "obsoft": true,
+   "osiris2026": false,
+   "panzer": true,
+   "paradox": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "rooklocker": true,
+   "run_some_wares": true,
+   "sanguis": true,
+   "scarlettgroup": true,
+   "shard": true,
+   "shiba": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": false,
+   "x_corp": true
+  }
+ }
+}

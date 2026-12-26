@@ -13,8 +13,8 @@
 | 2027_dataleaks | 🟢 |
 | abyss-data | 🟢 |
 | ailock | 🟢 |
-| akira | 🟢 |
 | alduin | 🟢 |
+| ammit | 🟢 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
 | aurora | 🟢 |
@@ -56,10 +56,10 @@
 | netrunner | 🟢 |
 | nightspire | 🔴 |
 | obsoft | 🟢 |
-| osiris2026 | 🟢 |
+| osiris2026 | 🔴 |
 | panzer | 🟢 |
 | paradox | 🟢 |
-| payload | 🔴 |
+| payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
@@ -67,6 +67,7 @@
 | ransomhouse | 🟢 |
 | redwire | 🟢 |
 | rhysida | 🟢 |
+| rooklocker | 🟢 |
 | run_some_wares | 🟢 |
 | sanguis | 🟢 |
 | scarlettgroup | 🟢 |
