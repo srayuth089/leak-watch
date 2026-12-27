@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/26-2348.md](snapshots/2026/12/26-2348.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/27-0911.md](snapshots/2026/12/27-0911.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-26 23:48 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-27 09:11 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,52 +32,56 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (45 new)
+## This run (49 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | SECO Architectural Systems | qilin | 2026-12-26 | ransomlook |
-|  | Heinrich Klöcker GmbH & Co. KG | qilin | 2026-12-26 | ransomlook |
-|  | JPaulJones™ | qilin | 2026-12-26 | ransomlook |
-|  | Emaar Properties P.J.S.C. | obsoft | 2026-12-26 | ransomlook |
-|  | Fiba Holding A.Ş. | qilin | 2026-12-26 | ransomlook |
-|  | CITIM (Clef pour l'intégration au travail des immigrants) | qilin | 2026-12-26 | ransomlook |
-|  | R & M Appraisal Reports | qilin | 2026-12-26 | ransomlook |
-|  | Adorsys | qilin | 2026-12-26 | ransomlook |
-|  | firstmethodistplano | qilin | 2026-12-26 | ransomlook, ransomware.live |
-|  | Urologic Specialists | nitrogen | 2026-12-26 | ransomlook |
-|  | Walbro | nitrogen | 2026-12-26 | ransomlook |
-|  | D&W Fine Pack | nitrogen | 2026-12-26 | ransomlook |
-|  | United Bay Community Credit Union | nitrogen | 2026-12-26 | ransomlook |
-|  | Bệnh viện Đa khoa Khánh Hòa leaks | hyflock | 2026-12-26 | ransomlook |
-|  | Blanco &amp; Etcheverry | gunra | 2026-12-26 | ransomlook |
-|  | Occidental | gunra | 2026-12-26 | ransomlook |
-|  | Blokland Coldstores | gunra | 2026-12-26 | ransomlook |
-|  | W&amp;B Technology Ltd. | gunra | 2026-12-26 | ransomlook |
-|  | AMBASSADOR TOURS &amp; TRAVELS | gunra | 2026-12-26 | ransomlook |
-|  | Teuto Bauelemente GmbH | gunra | 2026-12-26 | ransomlook |
-|  | Uknowbooks | gunra | 2026-12-26 | ransomlook |
-|  | Winnitex | gunra | 2026-12-26 | ransomlook |
-|  | Lucinova | gunra | 2026-12-26 | ransomlook |
-|  | Careernet | gunra | 2026-12-26 | ransomlook |
-|  | Towa Elex Co., Ltd. | black nevas | 2026-12-26 | ransomlook |
-|  | B P International | black nevas | 2026-12-26 | ransomlook |
-|  | Cognex Corporation | takahashi | 2026-12-26 | ransomlook, ransomware.live |
-|  | Rheem Manufacturing Company | takahashi | 2026-12-26 | ransomlook, ransomware.live |
-|  | arkade.in | blackout | 2026-12-26 | ransomlook, ransomware.live |
-|  | akgun.com.tr | lockbit5 | 2026-12-26 | ransomlook, ransomware.live |
-|  | edkmonline.com | lockbit5 | 2026-12-26 | ransomlook, ransomware.live |
-|  | partexstargroup.com | lockbit5 | 2026-12-26 | ransomlook, ransomware.live |
-|  | ctrg.co.mz | lockbit5 | 2026-12-26 | ransomlook, ransomware.live |
-|  | amparomercadogourmet.com | lockbit5 | 2026-12-26 | ransomlook, ransomware.live |
-|  | durq.com.tw | lockbit5 | 2026-12-26 | ransomlook, ransomware.live |
-|  | southhills.edu | lockbit5 | 2026-12-26 | ransomlook, ransomware.live |
-|  | ROLAND BERGER | sanguis | 2026-12-26 | ransomlook, ransomware.live |
-|  | Afirme seguros MX | exodus | 2026-12-26 | ransomware.live |
-|  | GNP Aseguradora mexicana | exodus | 2026-12-26 | ransomware.live |
-|  | Seguros Banorte | exodus | 2026-12-26 | ransomware.live |
-|  | DOCENTES CONALEP TAMAULIPAS | exodus | 2026-12-26 | ransomware.live |
-|  | aguakan | exodus | 2026-12-26 | ransomware.live |
-|  | MIA AGS | exodus | 2026-12-26 | ransomware.live |
-|  | Poder Judicial de baja california | exodus | 2026-12-26 | ransomware.live |
-|  | Bệnh viện Đa khoa Khánh Hòa | hyflock | 2026-12-26 | ransomware.live |
+|  | Dentons Sirote | rx00rx | 2026-12-27 | ransomware.live |
+|  | 굿닥 | exfs | 2026-12-27 | ransomware.live |
+|  | 법무법인(유한) 현 | exfs | 2026-12-27 | ransomware.live |
+|  | 신영 | exfs | 2026-12-27 | ransomware.live |
+|  | FIBONA GmbH | payload | 2026-12-26 | ransomlook, ransomware.live |
+|  | RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH | payload | 2026-12-26 | ransomlook, ransomware.live |
+|  | Lahntechnik GmbH | payload | 2026-12-26 | ransomlook, ransomware.live |
+|  | LyondellBasell | whitearmor | 2026-12-26 | ransomlook |
+|  | DTN CHIAPAS WEBSHELL | exodus | 2026-12-26 | ransomlook |
+|  | SIA CCG UNAM WEBSHELL | exodus | 2026-12-26 | ransomlook |
+|  | WEBSHELL SIIA UABC | exodus | 2026-12-26 | ransomlook |
+|  | WEBSHELL CONSULTADEUDA LANUS GOB ARG | exodus | 2026-12-26 | ransomlook |
+|  | WEBSHELL CONCURSOS UFMT BR | exodus | 2026-12-26 | ransomlook |
+|  | CFDI PUEBLA Defacement | exodus | 2026-12-26 | ransomlook |
+|  | ORIX Asia Capital Limited | team13 | 2026-12-26 | ransomlook, ransomware.live |
+|  | Shanghai EZI Information System | team13 | 2026-12-26 | ransomlook, ransomware.live |
+|  | HBN | team13 | 2026-12-26 | ransomlook, ransomware.live |
+|  | ChemPartner | team13 | 2026-12-26 | ransomlook, ransomware.live |
+|  | Loxone | samurai | 2026-12-26 | ransomlook, ransomware.live |
+|  | DENTONS/SIROTE | rx00rx | 2026-12-26 | ransomlook |
+|  | 굿닥 | exfs team | 2026-12-26 | ransomlook |
+|  | 법무법인(유한) 현 | exfs team | 2026-12-26 | ransomlook |
+|  | 신영 | exfs team | 2026-12-26 | ransomlook |
+|  | Jodasexpoim | vantacore | 2026-12-26 | ransomlook, ransomware.live |
+|  | Dnkom | vantacore | 2026-12-26 | ransomlook, ransomware.live |
+|  | Comandor | vantacore | 2026-12-26 | ransomlook, ransomware.live |
+|  | Sngp.com | vantacore | 2026-12-26 | ransomlook, ransomware.live |
+|  | Sintek-NN | vantacore | 2026-12-26 | ransomlook, ransomware.live |
+|  | Akom | vantacore | 2026-12-26 | ransomlook, ransomware.live |
+|  | ASCO | vantacore | 2026-12-26 | ransomlook, ransomware.live |
+|  | Dosher Memorial Hospital | osiris2026 | 2026-12-26 | ransomlook |
+|  | Blue Cross Blue Shield of North Dakota | redwire | 2026-12-26 | ransomlook, ransomware.live |
+|  | Eating Recovery Center | redwire | 2026-12-26 | ransomlook, ransomware.live |
+|  | Blue KC | redwire | 2026-12-26 | ransomlook, ransomware.live |
+|  | Yonsei University | obsoft | 2026-12-26 | ransomlook, ransomware.live |
+|  | The Standard Club | qilin | 2026-12-26 | ransomlook, ransomware.live |
+|  | mantiscan | qilin | 2026-12-26 | ransomlook, ransomware.live |
+|  | Dosher Memorial Hospital | osiris | 2026-12-26 | ransomware.live |
+|  | Melimu | thegentlemen | 2026-12-26 | ransomware.live |
+|  | Licking Heights Local School District | thegentlemen | 2026-12-26 | ransomware.live |
+|  | Secure America | thegentlemen | 2026-12-26 | ransomware.live |
+|  | Lumos Nigeria | thegentlemen | 2026-12-26 | ransomware.live |
+|  | Lueder Larkin Hunter | thegentlemen | 2026-12-26 | ransomware.live |
+|  | Citrus Grande Hotel Pattaya | thegentlemen | 2026-12-26 | ransomware.live |
+|  | Blue Stone | thegentlemen | 2026-12-26 | ransomware.live |
+|  | Calbee America | thegentlemen | 2026-12-26 | ransomware.live |
+|  | RD Logic | thegentlemen | 2026-12-26 | ransomware.live |
+|  | Medizinisches Versorgungszentrum Laim | thegentlemen | 2026-12-26 | ransomware.live |
+|  | Groupe Isautier | thegentlemen | 2026-12-26 | ransomware.live |
