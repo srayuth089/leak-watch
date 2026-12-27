@@ -1,4 +1,4 @@
-# Status 2026-12-27
+# Status 2026-12-28
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -34,7 +34,7 @@
 | endzone | 🟢 |
 | everest | 🔴 |
 | everstake | 🟢 |
-| exfs_team | 🟢 |
+| exfs_team | 🔴 |
 | exodus | 🟢 |
 | falcon | 🟢 |
 | genesis | 🟢 |
@@ -52,6 +52,7 @@
 | m3rx | 🟢 |
 | memory_hole | 🟢 |
 | metaencryptor | 🟢 |
+| mimori | 🟢 |
 | money_message | 🟢 |
 | morpheus | 🟢 |
 | n0n | 🟢 |
@@ -92,5 +93,5 @@
 | vexy | 🟢 |
 | vortex | 🟢 |
 | wallstreet | 🟢 |
-| whitearmor | 🟢 |
-| x_corp | 🟢 |
+| whitearmor | 🔴 |
+| x_corp | 🔴 |
