@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/28-0936.md](snapshots/2026/12/28-0936.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/29-0419.md](snapshots/2026/12/29-0419.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-28 09:36 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-29 04:19 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,47 +32,38 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (40 new)
+## This run (31 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | 175 Hospital | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | Hospital Adventista de Belém | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | Addington Hospital | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | AAA Northeast | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | Hospital Italiano de Buenos Aires | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | Geisinger | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | AG Insurance | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | BIG direkt gesund (Actimonda BKK) | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | St. Elizabeth Healthcare | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | Med Center Health | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | CentraState Healthcare System | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | Antidote Health Plan of Arizona | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | Abbott Northwestern Hospital | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | AvMed | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | Alliant Health Plans | n0n | 2026-12-28 | ransomlook, ransomware.live |
-|  | GC Biopharma | inc ransom | 2026-12-28 | ransomlook |
-|  | Teadit North America | the gentlemen | 2026-12-28 | ransomlook |
-|  | Sagrada Família | the gentlemen | 2026-12-28 | ransomlook |
-|  | Abaco Systems | the gentlemen | 2026-12-28 | ransomlook |
-|  | Apunto Reformas | the gentlemen | 2026-12-28 | ransomlook |
-|  | AGB Ingeniería | the gentlemen | 2026-12-28 | ransomlook |
-|  | GC Biopharma | incransom | 2026-12-28 | ransomware.live |
-|  | All K Dental Group of Menifee 🇺🇸 | bravox | 2026-12-27 | ransomlook |
-|  | Mercer County Sheriff's Office | wasp | 2026-12-27 | ransomware.live |
-|  | Armac Locação, Logística e Serviços S.A. | wasp | 2026-12-27 | ransomware.live |
-|  | Craig Hospital | wasp | 2026-12-27 | ransomware.live |
-|  | Spectrum Insurance Group | wasp | 2026-12-27 | ransomware.live |
-|  | Care New England Health System | wasp | 2026-12-27 | ransomware.live |
-|  | Franklin County Municipal Court Clerk | wasp | 2026-12-27 | ransomware.live |
-|  | City of Waterloo | wasp | 2026-12-27 | ransomware.live |
-|  | Washoe County | wasp | 2026-12-27 | ransomware.live |
-|  | XEFI Grand Lyon SAS | wasp | 2026-12-27 | ransomware.live |
-|  | Montgomery County | wasp | 2026-12-27 | ransomware.live |
-|  | Circle Health Group | wasp | 2026-12-27 | ransomware.live |
-|  | Il Sole 24 Ore | wasp | 2026-12-27 | ransomware.live |
-|  | Tennessee Aquarium | wasp | 2026-12-27 | ransomware.live |
-|  | Workers Compensation Board of Manitoba | wasp | 2026-12-27 | ransomware.live |
-|  | Planned Parenthood of Indiana and Kentucky | wasp | 2026-12-27 | ransomware.live |
-|  | Ville de Lausanne | wasp | 2026-12-27 | ransomware.live |
-|  | All K Dental Group of Menifee | bravox | 2026-12-27 | ransomware.live |
+|  | stoneridgeinsurance.ca | brain cipher | 2026-12-28 | ransomlook |
+|  | Zebu Share And Wealth Managements Private Limited | bavacai | 2026-12-28 | ransomlook |
+|  | Deloitte | wasp | 2026-12-28 | ransomlook |
+|  | Krka Pharma India | wasp | 2026-12-28 | ransomlook |
+|  | Franklin Street | atlas | 2026-12-28 | ransomlook, ransomware.live |
+|  | Alkeme Insurance Services | atlas | 2026-12-28 | ransomlook, ransomware.live |
+|  | Vishay | the gentlemen | 2026-12-28 | ransomlook |
+|  | TSMC | the gentlemen | 2026-12-28 | ransomlook |
+|  | Amkor Technology | the gentlemen | 2026-12-28 | ransomlook |
+|  | ASE Technology Holding | the gentlemen | 2026-12-28 | ransomlook |
+|  | IBM | the gentlemen | 2026-12-28 | ransomlook |
+|  | ams OSRAM | the gentlemen | 2026-12-28 | ransomlook |
+|  | Siliconware Precision Industries | the gentlemen | 2026-12-28 | ransomlook |
+|  | Advanced Micro Devices | the gentlemen | 2026-12-28 | ransomlook |
+|  | Viewit | play | 2026-12-28 | ransomlook |
+|  | Televere Systems | play | 2026-12-28 | ransomlook |
+|  | Law Offices EJS | play | 2026-12-28 | ransomlook |
+|  | Backer Landscaping | play | 2026-12-28 | ransomlook |
+|  | Advision Development | play | 2026-12-28 | ransomlook |
+|  | samsung data public part samples | hyflock | 2026-12-28 | ransomlook |
+|  | Fronius | wasp | 2026-12-28 | ransomlook, ransomware.live |
+|  | The Rosewood Coroporation | qilin | 2026-12-28 | ransomlook, ransomware.live |
+|  | C******* C*********** | falcon | 2026-12-28 | ransomlook, ransomware.live |
+|  | Klinikk Hausken | whitearmor | 2026-12-28 | ransomlook |
+|  | Burns & Bynum | osiris2026 | 2026-12-28 | ransomlook |
+|  | BMB Gesellschaft für Materialprüfung mbH | payload | 2026-12-28 | ransomlook, ransomware.live |
+|  | NIPAL | payload | 2026-12-28 | ransomlook, ransomware.live |
+|  | Silbersiepe Immobilien | payload | 2026-12-28 | ransomlook, ransomware.live |
+|  | REMASA | payload | 2026-12-28 | ransomlook, ransomware.live |
+|  | QS Informatica | payload | 2026-12-28 | ransomlook, ransomware.live |
+|  | Burns & Bynum | osiris | 2026-12-28 | ransomware.live |

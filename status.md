@@ -1,4 +1,4 @@
-# Status 2026-12-28
+# Status 2026-12-29
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -17,6 +17,7 @@
 | ammit | 🟢 |
 | anubis | 🟢 |
 | aoqin_leaks | 🟢 |
+| atlas | 🟢 |
 | aurora | 🟢 |
 | barracuda | 🟢 |
 | bavacai | 🟢 |
@@ -38,7 +39,7 @@
 | exfs_team | 🔴 |
 | exodus | 🟢 |
 | falcon | 🟢 |
-| genesis | 🟢 |
+| genesis | 🔴 |
 | global_secret_group | 🟢 |
 | gorgona | 🟢 |
 | gunra | 🔴 |
@@ -64,13 +65,13 @@
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
 | paradox | 🟢 |
-| payload | 🔴 |
+| payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
 | qilin | 🔴 |
 | ransomhouse | 🟢 |
-| redwire | 🔴 |
+| redwire | 🟢 |
 | rhysida | 🟢 |
 | rooklocker | 🟢 |
 | run_some_wares | 🟢 |
@@ -94,5 +95,6 @@
 | vexy | 🟢 |
 | vortex | 🟢 |
 | wallstreet | 🟢 |
-| whitearmor | 🔴 |
+| wasp | 🟢 |
+| whitearmor | 🟢 |
 | x_corp | 🟢 |
