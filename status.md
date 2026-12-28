@@ -25,10 +25,11 @@
 | blackout | 🟢 |
 | booba_team | 🟢 |
 | brain_cipher | 🟢 |
+| bravox | 🟢 |
 | climax | 🟢 |
 | dark_project | 🟢 |
 | direwolf | 🟢 |
-| doommageddon | 🟢 |
+| doommageddon | 🔴 |
 | eclipse | 🟢 |
 | emperador | 🟢 |
 | endzone | 🟢 |
@@ -63,13 +64,13 @@
 | osiris2026 | 🟢 |
 | panzer | 🟢 |
 | paradox | 🟢 |
-| payload | 🟢 |
+| payload | 🔴 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
 | qilin | 🔴 |
 | ransomhouse | 🟢 |
-| redwire | 🟢 |
+| redwire | 🔴 |
 | rhysida | 🟢 |
 | rooklocker | 🟢 |
 | run_some_wares | 🟢 |
@@ -94,4 +95,4 @@
 | vortex | 🟢 |
 | wallstreet | 🟢 |
 | whitearmor | 🔴 |
-| x_corp | 🔴 |
+| x_corp | 🟢 |

@@ -1,0 +1,608 @@
+{
+ "date": "2026-12-28",
+ "count": 40,
+ "items": [
+  {
+   "victim": "175 Hospital",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Hospital Adventista de Belém",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Addington Hospital",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "AAA Northeast",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Hospital Italiano de Buenos Aires",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Geisinger",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "AG Insurance",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "BIG direkt gesund (Actimonda BKK)",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "St. Elizabeth Healthcare",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Med Center Health",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "CentraState Healthcare System",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Antidote Health Plan of Arizona",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Abbott Northwestern Hospital",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "AvMed",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Alliant Health Plans",
+   "group": "n0n",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "GC Biopharma",
+   "group": "inc ransom",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Teadit North America",
+   "group": "the gentlemen",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Sagrada Família",
+   "group": "the gentlemen",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Abaco Systems",
+   "group": "the gentlemen",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Apunto Reformas",
+   "group": "the gentlemen",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "AGB Ingeniería",
+   "group": "the gentlemen",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "GC Biopharma",
+   "group": "incransom",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "All K Dental Group of Menifee 🇺🇸",
+   "group": "bravox",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Mercer County Sheriff's Office",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Armac Locação, Logística e Serviços S.A.",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Craig Hospital",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Spectrum Insurance Group",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Care New England Health System",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Franklin County Municipal Court Clerk",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "City of Waterloo",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Washoe County",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "XEFI Grand Lyon SAS",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Montgomery County",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Circle Health Group",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Il Sole 24 Ore",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Tennessee Aquarium",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Workers Compensation Board of Manitoba",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Planned Parenthood of Indiana and Kentucky",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "Ville de Lausanne",
+   "group": "wasp",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  },
+  {
+   "victim": "All K Dental Group of Menifee",
+   "group": "bravox",
+   "date": "2026-12-27",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-28 09:36"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "abyss-data": true,
+   "ailock": true,
+   "alduin": true,
+   "ammit": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "aurora": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "blackout": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "direwolf": true,
+   "doommageddon": false,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "exfs_team": false,
+   "exodus": true,
+   "falcon": true,
+   "genesis": true,
+   "global_secret_group": true,
+   "gorgona": true,
+   "gunra": false,
+   "hyflock": true,
+   "inc_ransom": true,
+   "insomnia": true,
+   "interlock": false,
+   "ivy_glimmer": true,
+   "kn0tt": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "mimori": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "nitrogen": true,
+   "obsoft": true,
+   "osiris2026": true,
+   "panzer": true,
+   "paradox": true,
+   "payload": false,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": false,
+   "rhysida": true,
+   "rooklocker": true,
+   "run_some_wares": true,
+   "rx00rx": true,
+   "safepay": false,
+   "samurai": true,
+   "sanguis": true,
+   "shiba": true,
+   "silentvault": true,
+   "space_bears": true,
+   "spirals": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "team13": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "vantacore": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "whitearmor": false,
+   "x_corp": true
+  }
+ }
+}

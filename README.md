@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/28-0017.md](snapshots/2026/12/28-0017.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2026/12/28-0936.md](snapshots/2026/12/28-0936.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-28 00:17 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2026-12-28 09:36 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,36 +32,47 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (29 new)
+## This run (40 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | Bedford Swan Hotel and Thermal Spa | rhysida | 2026-12-27 | ransomlook, ransomware.live |
-|  | aeonsemi.com | m3rx | 2026-12-27 | ransomlook, ransomware.live |
-|  | DBESL | emperador | 2026-12-27 | ransomlook, ransomware.live |
-|  | St Cecelia Interparochial Catholic School | rhysida | 2026-12-27 | ransomlook, ransomware.live |
-|  | Carlisle High School | rhysida | 2026-12-27 | ransomlook, ransomware.live |
-|  | Onefield | qilin | 2026-12-27 | ransomlook, ransomware.live |
-|  | Premier Stoneworks | qilin | 2026-12-27 | ransomlook, ransomware.live |
-|  | aliribio.com | everstake | 2026-12-27 | ransomlook, ransomware.live |
-|  | Tiger Analytics | mimori | 2026-12-27 | ransomlook, ransomware.live |
-|  | Focus Partners | mimori | 2026-12-27 | ransomlook, ransomware.live |
-|  | Blank Rome | mimori | 2026-12-27 | ransomlook, ransomware.live |
-|  | GRSM | mimori | 2026-12-27 | ransomlook, ransomware.live |
-|  | Williams Mullen | mimori | 2026-12-27 | ransomlook, ransomware.live |
-|  | Best Best & Krieger LLP | mimori | 2026-12-27 | ransomlook, ransomware.live |
-|  | Apex Group | mimori | 2026-12-27 | ransomlook, ransomware.live |
-|  | Steptoe & Johnson | mimori | 2026-12-27 | ransomlook, ransomware.live |
-|  | AMBASSADOR TOURS & TRAVELS | gunra | 2026-12-27 | ransomware.live |
-|  | W&B Technology Ltd. | gunra | 2026-12-27 | ransomware.live |
-|  | DTN CHIAPAS | exodus | 2026-12-27 | ransomware.live |
-|  | SIA CCG UNAM | exodus | 2026-12-27 | ransomware.live |
-|  | SIIA UABC | exodus | 2026-12-27 | ransomware.live |
-|  | CONSULTADEUDA LANUS GOB ARG | exodus | 2026-12-27 | ransomware.live |
-|  | CONCURSOS UFMT BR | exodus | 2026-12-27 | ransomware.live |
-|  | CFDI PUEBLA | exodus | 2026-12-27 | ransomware.live |
-|  | Dawn Convertec Private Limited | qilin | 2026-12-27 | ransomware.live |
-|  | PAL CONSULTING CORPORATE | qilin | 2026-12-27 | ransomware.live |
-|  | Agram Concern | qilin | 2026-12-27 | ransomware.live |
-|  | The Australian Psychological Society | qilin | 2026-12-27 | ransomware.live |
-|  | T** G**** | paradox | 2026-12-27 | ransomware.live |
+|  | 175 Hospital | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | Hospital Adventista de Belém | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | Addington Hospital | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | AAA Northeast | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | Hospital Italiano de Buenos Aires | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | Geisinger | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | AG Insurance | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | BIG direkt gesund (Actimonda BKK) | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | St. Elizabeth Healthcare | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | Med Center Health | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | CentraState Healthcare System | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | Antidote Health Plan of Arizona | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | Abbott Northwestern Hospital | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | AvMed | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | Alliant Health Plans | n0n | 2026-12-28 | ransomlook, ransomware.live |
+|  | GC Biopharma | inc ransom | 2026-12-28 | ransomlook |
+|  | Teadit North America | the gentlemen | 2026-12-28 | ransomlook |
+|  | Sagrada Família | the gentlemen | 2026-12-28 | ransomlook |
+|  | Abaco Systems | the gentlemen | 2026-12-28 | ransomlook |
+|  | Apunto Reformas | the gentlemen | 2026-12-28 | ransomlook |
+|  | AGB Ingeniería | the gentlemen | 2026-12-28 | ransomlook |
+|  | GC Biopharma | incransom | 2026-12-28 | ransomware.live |
+|  | All K Dental Group of Menifee 🇺🇸 | bravox | 2026-12-27 | ransomlook |
+|  | Mercer County Sheriff's Office | wasp | 2026-12-27 | ransomware.live |
+|  | Armac Locação, Logística e Serviços S.A. | wasp | 2026-12-27 | ransomware.live |
+|  | Craig Hospital | wasp | 2026-12-27 | ransomware.live |
+|  | Spectrum Insurance Group | wasp | 2026-12-27 | ransomware.live |
+|  | Care New England Health System | wasp | 2026-12-27 | ransomware.live |
+|  | Franklin County Municipal Court Clerk | wasp | 2026-12-27 | ransomware.live |
+|  | City of Waterloo | wasp | 2026-12-27 | ransomware.live |
+|  | Washoe County | wasp | 2026-12-27 | ransomware.live |
+|  | XEFI Grand Lyon SAS | wasp | 2026-12-27 | ransomware.live |
+|  | Montgomery County | wasp | 2026-12-27 | ransomware.live |
+|  | Circle Health Group | wasp | 2026-12-27 | ransomware.live |
+|  | Il Sole 24 Ore | wasp | 2026-12-27 | ransomware.live |
+|  | Tennessee Aquarium | wasp | 2026-12-27 | ransomware.live |
+|  | Workers Compensation Board of Manitoba | wasp | 2026-12-27 | ransomware.live |
+|  | Planned Parenthood of Indiana and Kentucky | wasp | 2026-12-27 | ransomware.live |
+|  | Ville de Lausanne | wasp | 2026-12-27 | ransomware.live |
+|  | All K Dental Group of Menifee | bravox | 2026-12-27 | ransomware.live |
