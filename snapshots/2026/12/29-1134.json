@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-29",
+ "count": 12,
+ "items": [
+  {
+   "victim": "Company #431",
+   "group": "n0n",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-29 11:34"
+  },
+  {
+   "victim": "Company #430",
+   "group": "n0n",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-29 11:34"
+  },
+  {
+   "victim": "Company #429",
+   "group": "n0n",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-29 11:34"
+  },
+  {
+   "victim": "Company #428",
+   "group": "n0n",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-29 11:34"
+  },
+  {
+   "victim": "Company #427",
+   "group": "n0n",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-29 11:34"
+  },
+  {
+   "victim": "Company #426",
+   "group": "n0n",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-29 11:34"
+  },
+  {
+   "victim": "Company #425",
+   "group": "n0n",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-29 11:34"
+  },
+  {
+   "victim": "Standard Insurance",
+   "group": "wasp",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-29 11:34"
+  },
+  {
+   "victim": "KKR",
+   "group": "paradox",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-29 11:34"
+  },
+  {
+   "victim": "iTalk Global Communications (iTalkBB)",
+   "group": "wasp",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-29 11:34"
+  },
+  {
+   "victim": "Publications",
+   "group": "ivy glimmer",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-29 11:34"
+  },
+  {
+   "victim": "stoneridgeinsurance.ca",
+   "group": "braincipher",
+   "date": "2026-12-28",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-29 11:34"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "abyss-data": true,
+   "ailock": true,
+   "alduin": true,
+   "ammit": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "atlas": true,
+   "aurora": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "blackout": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "direwolf": true,
+   "doommageddon": false,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "exfs_team": false,
+   "exodus": true,
+   "falcon": false,
+   "genesis": false,
+   "global_secret_group": true,
+   "gorgona": true,
+   "gunra": false,
+   "hyflock": true,
+   "inc_ransom": true,
+   "insomnia": true,
+   "interlock": false,
+   "ivy_glimmer": true,
+   "kn0tt": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "mimori": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "nitrogen": true,
+   "obsoft": true,
+   "osiris2026": false,
+   "panzer": true,
+   "paradox": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "rooklocker": true,
+   "run_some_wares": true,
+   "rx00rx": false,
+   "safepay": false,
+   "samurai": true,
+   "sanguis": true,
+   "shiba": true,
+   "silentvault": true,
+   "space_bears": true,
+   "spirals": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "team13": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "vantacore": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "wasp": true,
+   "whitearmor": false,
+   "x_corp": true
+  }
+ }
+}
