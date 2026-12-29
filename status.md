@@ -1,4 +1,4 @@
-# Status 2026-12-29
+# Status 2026-12-30
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -30,7 +30,7 @@
 | climax | 🟢 |
 | dark_project | 🟢 |
 | direwolf | 🟢 |
-| doommageddon | 🔴 |
+| doommageddon | 🟢 |
 | eclipse | 🟢 |
 | emperador | 🟢 |
 | endzone | 🟢 |
@@ -38,7 +38,7 @@
 | everstake | 🟢 |
 | exfs_team | 🔴 |
 | exodus | 🟢 |
-| falcon | 🔴 |
+| falcon | 🟢 |
 | genesis | 🔴 |
 | global_secret_group | 🟢 |
 | gorgona | 🟢 |
@@ -62,7 +62,7 @@
 | nightspire | 🔴 |
 | nitrogen | 🟢 |
 | obsoft | 🟢 |
-| osiris2026 | 🔴 |
+| osiris2026 | 🟢 |
 | panzer | 🟢 |
 | paradox | 🟢 |
 | payload | 🟢 |
@@ -75,7 +75,7 @@
 | rhysida | 🟢 |
 | rooklocker | 🟢 |
 | run_some_wares | 🟢 |
-| rx00rx | 🔴 |
+| rx00rx | 🟢 |
 | safepay | 🔴 |
 | samurai | 🟢 |
 | sanguis | 🟢 |
