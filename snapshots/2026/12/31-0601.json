@@ -1,0 +1,627 @@
+{
+ "date": "2026-12-31",
+ "count": 41,
+ "items": [
+  {
+   "victim": "Origin Cranes Group Pty Ltd (Australia)",
+   "group": "nullset",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "N.A.B Accounting and Tax Services Texas USA",
+   "group": "nullset",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Openly",
+   "group": "cuckleaks",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Sotheby's",
+   "group": "cuckleaks",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "arnamarketing.com",
+   "group": "brain cipher",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "US Conec",
+   "group": "rhysida",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Inner Net",
+   "group": "qilin",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Berger Logistik",
+   "group": "qilin",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Amerilodge Group",
+   "group": "qilin",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "National Beverage",
+   "group": "qilin",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "RJ-016 Exodus",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Waller County Sheriff Office",
+   "group": "rhysida",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Carmel Catholic High School",
+   "group": "qilin",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "RJ-007 Redacted",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "RJ-013 Redacted",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "RJ-014 Redacted",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "RJ-015 Redacted",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "RJ-008 Profex",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "RJ-009 Chiesi",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "RJ-010 AstraZeneca",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "RJ-011 Takeda",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "RJ-012 Sanofi",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "moveciti.com",
+   "group": "kodot",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "interior.gov.kh",
+   "group": "kodot",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "mpwt.gov.kh",
+   "group": "kodot",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Softok2",
+   "group": "exodus",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "UNIS LLC (part 1)",
+   "group": "majinahanashi",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "CommonSpirit",
+   "group": "obsoft",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Blue Cross and Blue Shield of Illinois",
+   "group": "n0n",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Dieckhoff Textilsysteme",
+   "group": "payload",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Süße Schachtel Manufaktur",
+   "group": "payload",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "arnamarketing.com",
+   "group": "braincipher",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Exodus",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Origin Cranes Group Pty Ltd",
+   "group": "nullset",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "N.A.B Accounting and Tax Services",
+   "group": "nullset",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Profex",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Chiesi",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "AstraZeneca",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Takeda",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "Sanofi",
+   "group": "red john",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-31 06:01"
+  },
+  {
+   "victim": "MIBA College",
+   "group": "nothing",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-31 06:01"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "abyss-data": true,
+   "ailock": true,
+   "alduin": true,
+   "ammit": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "atlas": true,
+   "aurora": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "blackout": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "cuckleaks": true,
+   "dark_project": true,
+   "direwolf": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "exfs_team": false,
+   "exodus": true,
+   "falcon": true,
+   "global_secret_group": true,
+   "gunra": false,
+   "hyflock": true,
+   "inc_ransom": true,
+   "insomnia": true,
+   "interlock": false,
+   "ivy_glimmer": true,
+   "kn0tt": true,
+   "kodot": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": false,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "mimori": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "nitrogen": true,
+   "nullset": true,
+   "obsoft": true,
+   "osiris2026": false,
+   "panzer": true,
+   "paradox": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "red_john": true,
+   "redwire": true,
+   "rhysida": true,
+   "rooklocker": true,
+   "run_some_wares": true,
+   "rx00rx": false,
+   "safepay": false,
+   "samurai": false,
+   "sanguis": true,
+   "shiba": true,
+   "silentvault": true,
+   "space_bears": true,
+   "spirals": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "team13": true,
+   "tempest": true,
+   "the_gentlemen": true,
+   "vantacore": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "wasp": true,
+   "whitearmor": false,
+   "x_corp": true
+  }
+ }
+}

@@ -1,4 +1,4 @@
-# Status 2026-12-30
+# Status 2026-12-31
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -28,6 +28,7 @@
 | brain_cipher | 🟢 |
 | bravox | 🟢 |
 | climax | 🟢 |
+| cuckleaks | 🟢 |
 | dark_project | 🟢 |
 | direwolf | 🟢 |
 | doommageddon | 🟢 |
@@ -39,9 +40,7 @@
 | exfs_team | 🔴 |
 | exodus | 🟢 |
 | falcon | 🟢 |
-| genesis | 🔴 |
 | global_secret_group | 🟢 |
-| gorgona | 🟢 |
 | gunra | 🔴 |
 | hyflock | 🟢 |
 | inc_ransom | 🟢 |
@@ -49,9 +48,10 @@
 | interlock | 🔴 |
 | ivy_glimmer | 🟢 |
 | kn0tt | 🟢 |
+| kodot | 🟢 |
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
-| m3rx | 🟢 |
+| m3rx | 🔴 |
 | memory_hole | 🟢 |
 | metaencryptor | 🟢 |
 | mimori | 🟢 |
@@ -61,8 +61,9 @@
 | netrunner | 🟢 |
 | nightspire | 🔴 |
 | nitrogen | 🟢 |
+| nullset | 🟢 |
 | obsoft | 🟢 |
-| osiris2026 | 🟢 |
+| osiris2026 | 🔴 |
 | panzer | 🟢 |
 | paradox | 🟢 |
 | payload | 🟢 |
@@ -71,13 +72,14 @@
 | play | 🟢 |
 | qilin | 🔴 |
 | ransomhouse | 🟢 |
+| red_john | 🟢 |
 | redwire | 🟢 |
 | rhysida | 🟢 |
 | rooklocker | 🟢 |
 | run_some_wares | 🟢 |
-| rx00rx | 🟢 |
+| rx00rx | 🔴 |
 | safepay | 🔴 |
-| samurai | 🟢 |
+| samurai | 🔴 |
 | sanguis | 🟢 |
 | shiba | 🟢 |
 | silentvault | 🟢 |
@@ -88,7 +90,6 @@
 | takeover | 🟢 |
 | team13 | 🟢 |
 | tempest | 🟢 |
-| termite | 🟢 |
 | the_gentlemen | 🟢 |
 | vantacore | 🟢 |
 | ven0m | 🟢 |
