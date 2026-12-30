@@ -1,0 +1,354 @@
+{
+ "date": "2026-12-30",
+ "count": 19,
+ "items": [
+  {
+   "victim": "Blue Cross Blue Shield of Arizona",
+   "group": "n0n",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "studiodechiara.eu",
+   "group": "lockbit5",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Fujifilm",
+   "group": "climax",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Co-op Kyushu",
+   "group": "wasp",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "mccabes.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "gpdgroup.com",
+   "group": "2027 dataleaks",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "S___ L__",
+   "group": "sub-rosa",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Blue Cross and Blue Shield of Texas",
+   "group": "n0n",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Blue Cross Blue Shield of Oklahoma",
+   "group": "n0n",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Blue Cross and Blue Shield of Montana",
+   "group": "n0n",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Fujifilm",
+   "group": "climax inc",
+   "date": "2026-12-30",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "blendresorts.com",
+   "group": "m3rx",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Oliva & Associates CPAs",
+   "group": "insomnia",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Howard McCray",
+   "group": "dark project",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Dorsey Trailer",
+   "group": "dark project",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Greater Miami Convention & Visitors Bureau",
+   "group": "rhysida",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Vertex",
+   "group": "qilin",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Company #11www.**b*.com",
+   "group": "obsoft",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2026-12-30 10:14"
+  },
+  {
+   "victim": "Company #11",
+   "group": "obsoft",
+   "date": "2026-12-29",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2026-12-30 10:14"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "abyss-data": true,
+   "ailock": true,
+   "alduin": true,
+   "ammit": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "atlas": true,
+   "aurora": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "blackout": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "dark_project": true,
+   "direwolf": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "exfs_team": false,
+   "exodus": true,
+   "falcon": true,
+   "genesis": false,
+   "global_secret_group": true,
+   "gorgona": true,
+   "gunra": false,
+   "hyflock": true,
+   "inc_ransom": true,
+   "insomnia": true,
+   "interlock": false,
+   "ivy_glimmer": true,
+   "kn0tt": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "mimori": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "nitrogen": true,
+   "obsoft": true,
+   "osiris2026": true,
+   "panzer": true,
+   "paradox": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "redwire": true,
+   "rhysida": true,
+   "rooklocker": true,
+   "run_some_wares": true,
+   "rx00rx": true,
+   "safepay": false,
+   "samurai": false,
+   "sanguis": true,
+   "shiba": true,
+   "silentvault": true,
+   "space_bears": true,
+   "spirals": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "team13": true,
+   "tempest": true,
+   "termite": true,
+   "the_gentlemen": true,
+   "vantacore": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "wasp": true,
+   "whitearmor": false,
+   "x_corp": true
+  }
+ }
+}
