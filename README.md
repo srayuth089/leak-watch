@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2026/12/31-1019.md](snapshots/2026/12/31-1019.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2027/01/01-0123.md](snapshots/2027/01/01-0123.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2026-12-31 10:19 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2027-01-01 01:23 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -30,13 +30,15 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ddosecrets** via `clearnet`
 - ✅ **ransomlook** via `clearnet`
 - ✅ **ransomware.live** via `clearnet`
-- ✅ **leak-sites**
+- ❌ **leak-sites**
 
-## This run (4 new)
+## This run (6 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | Mr.Hi Smart+ | everest | 2026-12-31 | ransomlook |
-|  | health and life AG | everest | 2026-12-31 | ransomlook, ransomware.live |
-|  | Palm Beach County | wasp | 2026-12-31 | ransomlook, ransomware.live |
-|  | N.A.B Accounting and Tax Services Texas USA (Access Code:SQKW6Z32) | nullset | 2026-12-31 | ransomlook, ransomware.live |
+|  | medsimple.com | kodot | 2026-12-31 | ransomlook, ransomware.live |
+|  | Thrustmaster | whitearmor | 2026-12-31 | ransomlook |
+|  | WorkWell | spirals | 2026-12-31 | ransomlook, ransomware.live |
+|  | profileproducts.com.au | m3rx | 2026-12-31 | ransomlook, ransomware.live |
+|  | tdk.com | brain cipher | 2026-12-31 | ransomlook |
+|  | tdk.com | braincipher | 2026-12-31 | ransomware.live |

@@ -1,101 +1,13 @@
-# Status 2026-12-31
+# Status 2027-01-01
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
 - ✅ **ransomlook** via `clearnet`
 - ✅ **ransomware.live** via `clearnet`
-- ✅ **leak-sites**
+- ❌ **leak-sites**
 
 ## Leak sites (top active groups)
 
 | Group | Online |
 |---|---|
-| 2027_dataleaks | 🟢 |
-| abyss-data | 🟢 |
-| ailock | 🟢 |
-| alduin | 🟢 |
-| ammit | 🟢 |
-| anubis | 🟢 |
-| aoqin_leaks | 🟢 |
-| atlas | 🟢 |
-| aurora | 🟢 |
-| barracuda | 🟢 |
-| bavacai | 🟢 |
-| black_nevas | 🟢 |
-| black_x | 🟢 |
-| blackout | 🟢 |
-| booba_team | 🟢 |
-| brain_cipher | 🟢 |
-| bravox | 🟢 |
-| climax | 🟢 |
-| cuckleaks | 🟢 |
-| dark_project | 🟢 |
-| direwolf | 🟢 |
-| doommageddon | 🟢 |
-| eclipse | 🟢 |
-| emperador | 🟢 |
-| endzone | 🟢 |
-| everest | 🔴 |
-| everstake | 🟢 |
-| exfs_team | 🔴 |
-| exodus | 🟢 |
-| falcon | 🟢 |
-| global_secret_group | 🟢 |
-| gunra | 🔴 |
-| hyflock | 🟢 |
-| inc_ransom | 🟢 |
-| insomnia | 🟢 |
-| interlock | 🔴 |
-| ivy_glimmer | 🟢 |
-| kn0tt | 🟢 |
-| kodot | 🟢 |
-| leaknet | 🟢 |
-| lockbit5 | 🟢 |
-| m3rx | 🟢 |
-| memory_hole | 🟢 |
-| metaencryptor | 🟢 |
-| mimori | 🟢 |
-| money_message | 🟢 |
-| morpheus | 🟢 |
-| n0n | 🟢 |
-| netrunner | 🟢 |
-| nightspire | 🔴 |
-| nitrogen | 🟢 |
-| nullset | 🟢 |
-| obsoft | 🟢 |
-| osiris2026 | 🟢 |
-| panzer | 🟢 |
-| paradox | 🟢 |
-| payload | 🟢 |
-| payoutsking | 🟢 |
-| pear | 🟢 |
-| play | 🟢 |
-| qilin | 🔴 |
-| ransomhouse | 🟢 |
-| red_john | 🟢 |
-| redwire | 🟢 |
-| rhysida | 🟢 |
-| rooklocker | 🟢 |
-| run_some_wares | 🟢 |
-| rx00rx | 🔴 |
-| safepay | 🔴 |
-| samurai | 🔴 |
-| sanguis | 🟢 |
-| shiba | 🟢 |
-| silentvault | 🟢 |
-| space_bears | 🟢 |
-| spirals | 🟢 |
-| syntax | 🟢 |
-| takahashi | 🟢 |
-| takeover | 🟢 |
-| team13 | 🟢 |
-| tempest | 🟢 |
-| the_gentlemen | 🟢 |
-| vantacore | 🟢 |
-| ven0m | 🟢 |
-| vexy | 🟢 |
-| vortex | 🟢 |
-| wallstreet | 🟢 |
-| wasp | 🟢 |
-| whitearmor | 🟢 |
-| x_corp | 🟢 |
+

@@ -1,0 +1,101 @@
+{
+ "date": "2027-01-01",
+ "count": 6,
+ "items": [
+  {
+   "victim": "medsimple.com",
+   "group": "kodot",
+   "date": "2026-12-31",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2027-01-01 01:23"
+  },
+  {
+   "victim": "Thrustmaster",
+   "group": "whitearmor",
+   "date": "2026-12-31",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2027-01-01 01:23"
+  },
+  {
+   "victim": "WorkWell",
+   "group": "spirals",
+   "date": "2026-12-31",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2027-01-01 01:23"
+  },
+  {
+   "victim": "profileproducts.com.au",
+   "group": "m3rx",
+   "date": "2026-12-31",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 2,
+   "seen": "2027-01-01 01:23"
+  },
+  {
+   "victim": "tdk.com",
+   "group": "brain cipher",
+   "date": "2026-12-31",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2027-01-01 01:23"
+  },
+  {
+   "victim": "tdk.com",
+   "group": "braincipher",
+   "date": "2026-12-31",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2027-01-01 01:23"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": false
+   }
+  },
+  "gangs_online": {}
+ }
+}
