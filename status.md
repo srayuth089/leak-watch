@@ -51,7 +51,7 @@
 | kodot | 🟢 |
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
-| m3rx | 🔴 |
+| m3rx | 🟢 |
 | memory_hole | 🟢 |
 | metaencryptor | 🟢 |
 | mimori | 🟢 |
@@ -63,7 +63,7 @@
 | nitrogen | 🟢 |
 | nullset | 🟢 |
 | obsoft | 🟢 |
-| osiris2026 | 🔴 |
+| osiris2026 | 🟢 |
 | panzer | 🟢 |
 | paradox | 🟢 |
 | payload | 🟢 |
@@ -97,5 +97,5 @@
 | vortex | 🟢 |
 | wallstreet | 🟢 |
 | wasp | 🟢 |
-| whitearmor | 🔴 |
+| whitearmor | 🟢 |
 | x_corp | 🟢 |
