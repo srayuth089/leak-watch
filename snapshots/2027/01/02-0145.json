@@ -1,0 +1,548 @@
+{
+ "date": "2027-01-02",
+ "count": 34,
+ "items": [
+  {
+   "victim": "AXA Sigorta",
+   "group": "wasp",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "islandsmilesdental.com",
+   "group": "lockbit5",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "tokengroup.com",
+   "group": "lockbit5",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "posteitaliane.it",
+   "group": "lockbit5",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "elmobadara.com",
+   "group": "lockbit5",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "4633517D196712BB",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "7E9DD91DDB8AAF78",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "A3D8FD4BC8938BA6",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "E4342E54E11C9AA7",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "mi***ru",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "B9822EE71B488F56",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "wa***nl",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "ws***al",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "gr***al",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "cr***al",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "ba***om",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "TD***RU",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "hy***al",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "Rishabh Instruments Pvt",
+   "group": "eclipse",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "YTI",
+   "group": "eclipse",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "Yingli Green Energy Spain, S.L.U",
+   "group": "osiris2026",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "Carrington Colleges Group",
+   "group": "osiris2026",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "API Healthcare (Symplr)",
+   "group": "wasp",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "DFD Russell Medical",
+   "group": "inc ransom",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "FPM Heat Treating",
+   "group": "anubis",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "Aircraft Finance Germany",
+   "group": "termite",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "National Food NW",
+   "group": "termite",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "Bottomley Evergreens and Farms",
+   "group": "termite",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "sportbet.ru",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "seccosistemi.it",
+   "group": "redpipe",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "T**",
+   "group": "paradox",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "T***",
+   "group": "paradox",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "DFD Russell Medical",
+   "group": "incransom",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  },
+  {
+   "victim": "Carrington Colleges Group",
+   "group": "osiris",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2027-01-02 01:45"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "abyss-data": true,
+   "alduin": true,
+   "ammit": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "atlas": true,
+   "aurora": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "blackledger": true,
+   "blackout": true,
+   "bluewhale": true,
+   "booba_team": true,
+   "brain_cipher": false,
+   "bravox": true,
+   "climax": true,
+   "cuckleaks": true,
+   "dark_project": true,
+   "direwolf": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "exfs_team": false,
+   "exodus": true,
+   "falcon": true,
+   "global_secret_group": true,
+   "gunra": false,
+   "handsome_boy_hacking_club": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "insomnia": true,
+   "interlock": false,
+   "ivy_glimmer": true,
+   "kn0tt": true,
+   "kodot": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "majinahanashi": false,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "mimori": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nightspire": false,
+   "nitrogen": true,
+   "nullset": true,
+   "obsoft": true,
+   "osiris2026": false,
+   "panzer": true,
+   "paradox": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": false,
+   "red_john": true,
+   "redpipe": true,
+   "redwire": true,
+   "rhysida": true,
+   "rooklocker": true,
+   "run_some_wares": true,
+   "rx00rx": false,
+   "safepay": false,
+   "samurai": false,
+   "sanguis": false,
+   "shiba": true,
+   "silentvault": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "team13": true,
+   "tempest": true,
+   "the_gentlemen": true,
+   "vantacore": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "wasp": true,
+   "whitearmor": true,
+   "x_corp": true
+  }
+ }
+}

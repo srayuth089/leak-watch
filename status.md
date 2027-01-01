@@ -1,4 +1,4 @@
-# Status 2027-01-01
+# Status 2027-01-02
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -26,7 +26,7 @@
 | blackout | 🟢 |
 | bluewhale | 🟢 |
 | booba_team | 🟢 |
-| brain_cipher | 🟢 |
+| brain_cipher | 🔴 |
 | bravox | 🟢 |
 | climax | 🟢 |
 | cuckleaks | 🟢 |
@@ -40,9 +40,10 @@
 | everstake | 🟢 |
 | exfs_team | 🔴 |
 | exodus | 🟢 |
-| falcon | 🔴 |
+| falcon | 🟢 |
 | global_secret_group | 🟢 |
 | gunra | 🔴 |
+| handsome_boy_hacking_club | 🟢 |
 | hyflock | 🟢 |
 | iah647 | 🟢 |
 | inc_ransom | 🟢 |
@@ -54,7 +55,8 @@
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
 | m3rx | 🟢 |
-| memory_hole | 🔴 |
+| majinahanashi | 🔴 |
+| memory_hole | 🟢 |
 | metaencryptor | 🟢 |
 | mimori | 🟢 |
 | money_message | 🟢 |
@@ -65,16 +67,17 @@
 | nitrogen | 🟢 |
 | nullset | 🟢 |
 | obsoft | 🟢 |
-| osiris2026 | 🟢 |
+| osiris2026 | 🔴 |
 | panzer | 🟢 |
 | paradox | 🟢 |
-| payload | 🔴 |
+| payload | 🟢 |
 | payoutsking | 🟢 |
 | pear | 🟢 |
 | play | 🟢 |
 | qilin | 🔴 |
-| ransomhouse | 🟢 |
+| ransomhouse | 🔴 |
 | red_john | 🟢 |
+| redpipe | 🟢 |
 | redwire | 🟢 |
 | rhysida | 🟢 |
 | rooklocker | 🟢 |
@@ -82,7 +85,7 @@
 | rx00rx | 🔴 |
 | safepay | 🔴 |
 | samurai | 🔴 |
-| sanguis | 🟢 |
+| sanguis | 🔴 |
 | shiba | 🟢 |
 | silentvault | 🟢 |
 | space_bears | 🟢 |
