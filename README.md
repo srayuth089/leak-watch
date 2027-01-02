@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2027/01/02-0145.md](snapshots/2027/01/02-0145.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2027/01/02-1006.md](snapshots/2027/01/02-1006.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2027-01-02 01:45 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2027-01-02 10:06 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,41 +32,19 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (34 new)
+## This run (12 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | AXA Sigorta | wasp | 2027-01-01 | ransomlook |
-|  | islandsmilesdental.com | lockbit5 | 2027-01-01 | ransomlook, ransomware.live |
-|  | tokengroup.com | lockbit5 | 2027-01-01 | ransomlook, ransomware.live |
-|  | posteitaliane.it | lockbit5 | 2027-01-01 | ransomlook, ransomware.live |
-|  | elmobadara.com | lockbit5 | 2027-01-01 | ransomlook, ransomware.live |
-|  | 4633517D196712BB | redpipe | 2027-01-01 | ransomlook, ransomware.live |
-|  | 7E9DD91DDB8AAF78 | redpipe | 2027-01-01 | ransomlook, ransomware.live |
-|  | A3D8FD4BC8938BA6 | redpipe | 2027-01-01 | ransomlook |
-|  | E4342E54E11C9AA7 | redpipe | 2027-01-01 | ransomlook |
-|  | mi***ru | redpipe | 2027-01-01 | ransomlook, ransomware.live |
-|  | B9822EE71B488F56 | redpipe | 2027-01-01 | ransomlook, ransomware.live |
-|  | wa***nl | redpipe | 2027-01-01 | ransomlook, ransomware.live |
-|  | ws***al | redpipe | 2027-01-01 | ransomlook, ransomware.live |
-|  | gr***al | redpipe | 2027-01-01 | ransomlook, ransomware.live |
-|  | cr***al | redpipe | 2027-01-01 | ransomlook, ransomware.live |
-|  | ba***om | redpipe | 2027-01-01 | ransomlook, ransomware.live |
-|  | TD***RU | redpipe | 2027-01-01 | ransomlook, ransomware.live |
-|  | hy***al | redpipe | 2027-01-01 | ransomlook, ransomware.live |
-|  | Rishabh Instruments Pvt | eclipse | 2027-01-01 | ransomlook, ransomware.live |
-|  | YTI | eclipse | 2027-01-01 | ransomlook, ransomware.live |
-|  | Yingli Green Energy Spain, S.L.U | osiris2026 | 2027-01-01 | ransomlook |
-|  | Carrington Colleges Group | osiris2026 | 2027-01-01 | ransomlook |
-|  | API Healthcare (Symplr) | wasp | 2027-01-01 | ransomlook, ransomware.live |
-|  | DFD Russell Medical | inc ransom | 2027-01-01 | ransomlook |
-|  | FPM Heat Treating | anubis | 2027-01-01 | ransomlook |
-|  | Aircraft Finance Germany | termite | 2027-01-01 | ransomware.live |
-|  | National Food NW | termite | 2027-01-01 | ransomware.live |
-|  | Bottomley Evergreens and Farms | termite | 2027-01-01 | ransomware.live |
-|  | sportbet.ru | redpipe | 2027-01-01 | ransomware.live |
-|  | seccosistemi.it | redpipe | 2027-01-01 | ransomware.live |
-|  | T** | paradox | 2027-01-01 | ransomware.live |
-|  | T*** | paradox | 2027-01-01 | ransomware.live |
-|  | DFD Russell Medical | incransom | 2027-01-01 | ransomware.live |
-|  | Carrington Colleges Group | osiris | 2027-01-01 | ransomware.live |
+|  | Clayton Homes | whitearmor | 2027-01-02 | ransomlook |
+|  | GreenFi | cuckleaks | 2027-01-02 | ransomlook, ransomware.live |
+|  | Movement Mortgage | the gentlemen | 2027-01-02 | ransomlook |
+|  | Sovos | whitearmor | 2027-01-02 | ransomlook, ransomware.live |
+|  | Y.CO (moodboard PII + gated inventory exposure) | h4x0r laab | 2027-01-02 | ransomlook, ransomware.live |
+|  | Sanlorenzoyacht.com (Appdealer customer records + Staff) | h4x0r laab | 2027-01-02 | ransomlook, ransomware.live |
+|  | ISOGROUPE | payload | 2027-01-01 | ransomlook, ransomware.live |
+|  | RUMP STRAHLANLAGEN GmbH & Co. KG | payload | 2027-01-01 | ransomlook, ransomware.live |
+|  | Springer GmbH | payload | 2027-01-01 | ransomlook, ransomware.live |
+|  | Chartwell Law | paradox | 2027-01-01 | ransomlook, ransomware.live |
+|  | rupp.edu.kh | kodot | 2027-01-01 | ransomlook, ransomware.live |
+|  | *****.gouv.fr | kodot | 2027-01-01 | ransomlook, ransomware.live |

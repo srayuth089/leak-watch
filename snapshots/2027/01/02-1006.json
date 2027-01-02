@@ -1,0 +1,275 @@
+{
+ "date": "2027-01-02",
+ "count": 12,
+ "items": [
+  {
+   "victim": "Clayton Homes",
+   "group": "whitearmor",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-02 10:06"
+  },
+  {
+   "victim": "GreenFi",
+   "group": "cuckleaks",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 10:06"
+  },
+  {
+   "victim": "Movement Mortgage",
+   "group": "the gentlemen",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomlook"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-02 10:06"
+  },
+  {
+   "victim": "Sovos",
+   "group": "whitearmor",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2027-01-02 10:06"
+  },
+  {
+   "victim": "Y.CO (moodboard PII + gated inventory exposure)",
+   "group": "h4x0r laab",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 10:06"
+  },
+  {
+   "victim": "Sanlorenzoyacht.com (Appdealer customer records + Staff)",
+   "group": "h4x0r laab",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 10:06"
+  },
+  {
+   "victim": "ISOGROUPE",
+   "group": "payload",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 10:06"
+  },
+  {
+   "victim": "RUMP STRAHLANLAGEN GmbH & Co. KG",
+   "group": "payload",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 10:06"
+  },
+  {
+   "victim": "Springer GmbH",
+   "group": "payload",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 10:06"
+  },
+  {
+   "victim": "Chartwell Law",
+   "group": "paradox",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2027-01-02 10:06"
+  },
+  {
+   "victim": "rupp.edu.kh",
+   "group": "kodot",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 10:06"
+  },
+  {
+   "victim": "*****.gouv.fr",
+   "group": "kodot",
+   "date": "2027-01-01",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-02 10:06"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "abyss-data": true,
+   "alduin": true,
+   "ammit": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "atlas": true,
+   "aurora": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "blackledger": true,
+   "blackout": true,
+   "bluewhale": false,
+   "booba_team": true,
+   "brain_cipher": false,
+   "bravox": true,
+   "climax": true,
+   "cuckleaks": true,
+   "dark_project": true,
+   "direwolf": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "exfs_team": false,
+   "exodus": true,
+   "falcon": true,
+   "global_secret_group": true,
+   "gunra": false,
+   "h4x0r_laab": true,
+   "handsome_boy_hacking_club": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "insomnia": true,
+   "interlock": false,
+   "ivy_glimmer": true,
+   "kn0tt": true,
+   "kodot": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": false,
+   "majinahanashi": false,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "mimori": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nitrogen": true,
+   "nullset": true,
+   "obsoft": true,
+   "osiris2026": false,
+   "panzer": true,
+   "paradox": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "red_john": true,
+   "redpipe": false,
+   "redwire": true,
+   "rhysida": true,
+   "rooklocker": true,
+   "run_some_wares": true,
+   "rx00rx": false,
+   "safepay": false,
+   "samurai": false,
+   "sanguis": true,
+   "shiba": true,
+   "silentvault": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "team13": true,
+   "the_gentlemen": true,
+   "vantacore": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "wasp": true,
+   "whitearmor": true,
+   "x_corp": true
+  }
+ }
+}

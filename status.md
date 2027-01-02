@@ -24,7 +24,7 @@
 | black_x | 🟢 |
 | blackledger | 🟢 |
 | blackout | 🟢 |
-| bluewhale | 🟢 |
+| bluewhale | 🔴 |
 | booba_team | 🟢 |
 | brain_cipher | 🔴 |
 | bravox | 🟢 |
@@ -43,6 +43,7 @@
 | falcon | 🟢 |
 | global_secret_group | 🟢 |
 | gunra | 🔴 |
+| h4x0r_laab | 🟢 |
 | handsome_boy_hacking_club | 🟢 |
 | hyflock | 🟢 |
 | iah647 | 🟢 |
@@ -54,7 +55,7 @@
 | kodot | 🟢 |
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
-| m3rx | 🟢 |
+| m3rx | 🔴 |
 | majinahanashi | 🔴 |
 | memory_hole | 🟢 |
 | metaencryptor | 🟢 |
@@ -63,7 +64,6 @@
 | morpheus | 🟢 |
 | n0n | 🟢 |
 | netrunner | 🟢 |
-| nightspire | 🔴 |
 | nitrogen | 🟢 |
 | nullset | 🟢 |
 | obsoft | 🟢 |
@@ -75,9 +75,9 @@
 | pear | 🟢 |
 | play | 🟢 |
 | qilin | 🔴 |
-| ransomhouse | 🔴 |
+| ransomhouse | 🟢 |
 | red_john | 🟢 |
-| redpipe | 🟢 |
+| redpipe | 🔴 |
 | redwire | 🟢 |
 | rhysida | 🟢 |
 | rooklocker | 🟢 |
@@ -85,7 +85,7 @@
 | rx00rx | 🔴 |
 | safepay | 🔴 |
 | samurai | 🔴 |
-| sanguis | 🔴 |
+| sanguis | 🟢 |
 | shiba | 🟢 |
 | silentvault | 🟢 |
 | space_bears | 🟢 |
@@ -95,7 +95,6 @@
 | takahashi | 🟢 |
 | takeover | 🟢 |
 | team13 | 🟢 |
-| tempest | 🟢 |
 | the_gentlemen | 🟢 |
 | vantacore | 🟢 |
 | ven0m | 🟢 |
