@@ -1,4 +1,4 @@
-# Status 2027-01-02
+# Status 2027-01-03
 
 ## Pipes
 - ✅ **ddosecrets** via `clearnet`
@@ -24,9 +24,9 @@
 | black_x | 🟢 |
 | blackledger | 🟢 |
 | blackout | 🟢 |
-| bluewhale | 🔴 |
+| bluewhale | 🟢 |
 | booba_team | 🟢 |
-| brain_cipher | 🔴 |
+| brain_cipher | 🟢 |
 | bravox | 🟢 |
 | climax | 🟢 |
 | cuckleaks | 🟢 |
@@ -55,7 +55,7 @@
 | kodot | 🟢 |
 | leaknet | 🟢 |
 | lockbit5 | 🟢 |
-| m3rx | 🔴 |
+| m3rx | 🟢 |
 | majinahanashi | 🔴 |
 | memory_hole | 🟢 |
 | metaencryptor | 🟢 |
@@ -77,7 +77,7 @@
 | qilin | 🔴 |
 | ransomhouse | 🟢 |
 | red_john | 🟢 |
-| redpipe | 🔴 |
+| redpipe | 🟢 |
 | redwire | 🟢 |
 | rhysida | 🟢 |
 | rooklocker | 🟢 |

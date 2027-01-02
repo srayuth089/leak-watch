@@ -18,9 +18,9 @@ criminal sites are linked. Data is collected automatically and provided "as is",
 Not security, legal or investment advice. Listed organisations can request a correction or removal by
 [opening an issue](https://github.com/srayuth089/leak-watch/issues/new).
 
-- Latest: [snapshots/2027/01/02-1006.md](snapshots/2027/01/02-1006.md) · Status: [status.md](status.md)
+- Latest: [snapshots/2027/01/03-0020.md](snapshots/2027/01/03-0020.md) · Status: [status.md](status.md)
 - Sources: [RansomLook](https://www.ransomlook.io), [ransomware.live](https://www.ransomware.live), [DDoSecrets](https://ddosecrets.org), leak-site front pages via Tor
-- Updated: 2027-01-02 10:06 (Bangkok) — twice daily, 06:00 and 18:00
+- Updated: 2027-01-03 00:20 (Bangkok) — twice daily, 06:00 and 18:00
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/srayuth)
 
@@ -32,19 +32,15 @@ If this feed is useful to you, you can support the running costs at **[buymeacof
 - ✅ **ransomware.live** via `clearnet`
 - ✅ **leak-sites**
 
-## This run (12 new)
+## This run (8 new)
 
 | | Victim | Group | Claimed | Seen via |
 |---|---|---|---|---|
-|  | Clayton Homes | whitearmor | 2027-01-02 | ransomlook |
-|  | GreenFi | cuckleaks | 2027-01-02 | ransomlook, ransomware.live |
-|  | Movement Mortgage | the gentlemen | 2027-01-02 | ransomlook |
-|  | Sovos | whitearmor | 2027-01-02 | ransomlook, ransomware.live |
-|  | Y.CO (moodboard PII + gated inventory exposure) | h4x0r laab | 2027-01-02 | ransomlook, ransomware.live |
-|  | Sanlorenzoyacht.com (Appdealer customer records + Staff) | h4x0r laab | 2027-01-02 | ransomlook, ransomware.live |
-|  | ISOGROUPE | payload | 2027-01-01 | ransomlook, ransomware.live |
-|  | RUMP STRAHLANLAGEN GmbH & Co. KG | payload | 2027-01-01 | ransomlook, ransomware.live |
-|  | Springer GmbH | payload | 2027-01-01 | ransomlook, ransomware.live |
-|  | Chartwell Law | paradox | 2027-01-01 | ransomlook, ransomware.live |
-|  | rupp.edu.kh | kodot | 2027-01-01 | ransomlook, ransomware.live |
-|  | *****.gouv.fr | kodot | 2027-01-01 | ransomlook, ransomware.live |
+|  | The Evaluation Company | shiba | 2027-01-02 | ransomlook, ransomware.live |
+|  | ne***al | redpipe | 2027-01-02 | ransomlook, ransomware.live |
+|  | MarineMax.com & Boatyard.com \| PII exposure | h4x0r laab | 2027-01-02 | ransomlook, ransomware.live |
+|  | in***ru | redpipe | 2027-01-02 | ransomware.live |
+|  | Experto Electrical Installations | panzer | 2027-01-02 | ransomware.live |
+|  | UNIS LLC | majinahanashi | 2027-01-02 | ransomware.live |
+|  | B****. | payoutsking | 2027-01-02 | ransomware.live |
+|  | Movement Mortgage | thegentlemen | 2027-01-02 | ransomware.live |

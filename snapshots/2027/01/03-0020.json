@@ -1,0 +1,220 @@
+{
+ "date": "2027-01-03",
+ "count": 8,
+ "items": [
+  {
+   "victim": "The Evaluation Company",
+   "group": "shiba",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 2,
+   "seen": "2027-01-03 00:20"
+  },
+  {
+   "victim": "ne***al",
+   "group": "redpipe",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-03 00:20"
+  },
+  {
+   "victim": "MarineMax.com & Boatyard.com | PII exposure",
+   "group": "h4x0r laab",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomlook",
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 3,
+   "seen": "2027-01-03 00:20"
+  },
+  {
+   "victim": "in***ru",
+   "group": "redpipe",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": true,
+   "confirm": 2,
+   "seen": "2027-01-03 00:20"
+  },
+  {
+   "victim": "Experto Electrical Installations",
+   "group": "panzer",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-03 00:20"
+  },
+  {
+   "victim": "UNIS LLC",
+   "group": "majinahanashi",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": null,
+   "confirm": 1,
+   "seen": "2027-01-03 00:20"
+  },
+  {
+   "victim": "B****.",
+   "group": "payoutsking",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-03 00:20"
+  },
+  {
+   "victim": "Movement Mortgage",
+   "group": "thegentlemen",
+   "date": "2027-01-02",
+   "sources": [
+    "ransomware.live"
+   ],
+   "thai": false,
+   "onsite": false,
+   "confirm": 1,
+   "seen": "2027-01-03 00:20"
+  }
+ ],
+ "health": {
+  "pipes": {
+   "ddosecrets": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomlook": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "ransomware.live": {
+    "ok": true,
+    "via": "clearnet"
+   },
+   "leak-sites": {
+    "ok": true
+   }
+  },
+  "gangs_online": {
+   "2027_dataleaks": true,
+   "abyss-data": true,
+   "alduin": true,
+   "ammit": true,
+   "anubis": true,
+   "aoqin_leaks": true,
+   "atlas": true,
+   "aurora": true,
+   "barracuda": true,
+   "bavacai": true,
+   "black_nevas": true,
+   "black_x": true,
+   "blackledger": true,
+   "blackout": true,
+   "bluewhale": true,
+   "booba_team": true,
+   "brain_cipher": true,
+   "bravox": true,
+   "climax": true,
+   "cuckleaks": true,
+   "dark_project": true,
+   "direwolf": true,
+   "doommageddon": true,
+   "eclipse": true,
+   "emperador": true,
+   "endzone": true,
+   "everest": false,
+   "everstake": true,
+   "exfs_team": false,
+   "exodus": true,
+   "falcon": true,
+   "global_secret_group": true,
+   "gunra": false,
+   "h4x0r_laab": true,
+   "handsome_boy_hacking_club": true,
+   "hyflock": true,
+   "iah647": true,
+   "inc_ransom": true,
+   "insomnia": true,
+   "interlock": false,
+   "ivy_glimmer": true,
+   "kn0tt": true,
+   "kodot": true,
+   "leaknet": true,
+   "lockbit5": true,
+   "m3rx": true,
+   "majinahanashi": false,
+   "memory_hole": true,
+   "metaencryptor": true,
+   "mimori": true,
+   "money_message": true,
+   "morpheus": true,
+   "n0n": true,
+   "netrunner": true,
+   "nitrogen": true,
+   "nullset": true,
+   "obsoft": true,
+   "osiris2026": false,
+   "panzer": true,
+   "paradox": true,
+   "payload": true,
+   "payoutsking": true,
+   "pear": true,
+   "play": true,
+   "qilin": false,
+   "ransomhouse": true,
+   "red_john": true,
+   "redpipe": true,
+   "redwire": true,
+   "rhysida": true,
+   "rooklocker": true,
+   "run_some_wares": true,
+   "rx00rx": false,
+   "safepay": false,
+   "samurai": false,
+   "sanguis": true,
+   "shiba": true,
+   "silentvault": true,
+   "space_bears": true,
+   "spirals": true,
+   "sub-rosa": true,
+   "syntax": true,
+   "takahashi": true,
+   "takeover": true,
+   "team13": true,
+   "the_gentlemen": true,
+   "vantacore": true,
+   "ven0m": true,
+   "vexy": true,
+   "vortex": true,
+   "wallstreet": true,
+   "wasp": true,
+   "whitearmor": true,
+   "x_corp": true
+  }
+ }
+}
